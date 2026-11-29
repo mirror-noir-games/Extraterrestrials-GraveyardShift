@@ -1,0 +1,9 @@
+{
+  "description": "Pixel art game sprite of a single weapon seen from directly above (true top-down, bird's-eye), lying flat, pointing right, centred, crisp single-colour dark outline, clear readable silhouette, gritty military sci-fi, no hands, no person, no background. A flamethrower: a dark steel tube with a wide flared nozzle at the right, a bright orange fuel tank with a hazard stripe slung under it, a thin hose looping from the tank to the tube, a tiny blue pilot flame at the nozzle tip, a pistol grip and short stock at the left.",
+  "image_size": {
+    "width": 24,
+    "height": 16
+  },
+  "no_background": true,
+  "seed": 9303
+}

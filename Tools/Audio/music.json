@@ -1,0 +1,40 @@
+{
+  "_note": "Music generated with ElevenLabs Music (Tools/Audio/generate_music.py). Instrumental. The two night layers play together and crossfade as the night builds.",
+  "tracks": [
+    {
+      "id": "day",
+      "length_ms": 120000,
+      "prompt": "Calm but uneasy ambient sci-fi soundtrack for managing a remote frontier mining colony by day. Slow warm analog synth pads, sparse muted electric piano, soft low drones, distant metallic textures, a faint sense of dread underneath. 70 BPM, minimal percussion, no vocals, loopable, steady mood with no big ending."
+    },
+    {
+      "id": "night_tense",
+      "length_ms": 120000,
+      "prompt": "Dark tense sci-fi horror soundtrack for a night watch on an overrun colony. Low pulsing synth bass, a slow deep heartbeat-like pulse, eerie high string drones, metallic scrapes, building suspense without release. No ticking, no clock sounds, no hi-hats. 100 BPM, no vocals, loopable, steady intensity with no big ending."
+    },
+    {
+      "id": "night_combat",
+      "length_ms": 120000,
+      "prompt": "Driving mid-intensity sci-fi horror combat music: the fight at the colony has started. A steady pounding industrial kick and floor toms on every beat, a pulsing distorted synth bass ostinato in eighth notes, urgent staccato low strings, metallic percussion hits, a dark rising synth line. Clearly more energetic and rhythmic than ambient suspense music, but held back compared to an all-out battle: no brass, no choir, no hi-hats, no ticking. 100 BPM, no vocals, loopable, constant energy with no big ending."
+    },
+    {
+      "id": "night_intense",
+      "length_ms": 120000,
+      "prompt": "Driving intense action sci-fi horror soundtrack for fighting off an alien swarm at night. Pounding industrial drums, aggressive distorted synth bass ostinato, urgent staccato strings, brass stabs, relentless energy. 100 BPM, no vocals, loopable, constant high intensity with no big ending."
+    },
+    {
+      "id": "title",
+      "length_ms": 90000,
+      "prompt": "Main title theme for a dark sci-fi horror survival game about marines holding a frontier colony through the night. Slow brooding opening with deep analog synth drones and a lonely distant brass motif, building into a heavy determined theme with low strings and slow war drums, then settling back. 80 BPM, no vocals, loopable."
+    },
+    {
+      "id": "game_over",
+      "length_ms": 40000,
+      "prompt": "Short somber game over music for a sci-fi horror game: the colony has fallen. Slow mournful low strings and a solitary muted trumpet over a dark synth drone, fading out at the end. 60 BPM, no vocals, no drums."
+    },
+    {
+      "id": "evacuation",
+      "length_ms": 90000,
+      "prompt": "Ending music for a sci-fi horror survival game: after ten nights the evacuation ship lands at dawn and the survivors are lifted off. Starts quiet and weary with soft synth pads and a gentle piano, swells into a hopeful bittersweet theme with warm strings and brass as the ship takes off, ends calm. 75 BPM, no vocals."
+    }
+  ]
+}

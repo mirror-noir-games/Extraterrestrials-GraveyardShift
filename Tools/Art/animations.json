@@ -1,0 +1,702 @@
+{
+  "_note": "Alien animations from PixelLab (Tools/Art/animate.py). The first frame is the sprite in the game; the game is true top-down, seen from directly above, with the alien facing right. Aliens have four looks each (<type>, <type>_2 to _4, 2026-11-09), every look with its own animations; the first set is kept as <id>_v1.",
+  "animations": [
+    {
+      "id": "runner_move",
+      "sprite": "Assets/Art/Sprites/runner.png",
+      "frames": 8,
+      "loop": true,
+      "fps": 12,
+      "seed": 9101,
+      "action": "seen from directly above: the six-legged alien scuttles forward to the right, legs moving in a fast alternating insect gait, body staying in place, top-down view"
+    },
+    {
+      "id": "runner_2_move",
+      "sprite": "Assets/Art/Sprites/runner_2.png",
+      "frames": 8,
+      "loop": true,
+      "fps": 12,
+      "seed": 9111,
+      "action": "seen from directly above: the six-legged alien scuttles forward to the right, legs moving in a fast alternating insect gait, body staying in place, top-down view"
+    },
+    {
+      "id": "runner_3_move",
+      "sprite": "Assets/Art/Sprites/runner_3.png",
+      "frames": 8,
+      "loop": true,
+      "fps": 12,
+      "seed": 9121,
+      "action": "seen from directly above: the six-legged alien scuttles forward to the right, legs moving in a fast alternating insect gait, body staying in place, top-down view"
+    },
+    {
+      "id": "runner_4_move",
+      "sprite": "Assets/Art/Sprites/runner_4.png",
+      "frames": 8,
+      "loop": true,
+      "fps": 12,
+      "seed": 9131,
+      "action": "seen from directly above: the six-legged alien scuttles forward to the right, legs moving in a fast alternating insect gait, body staying in place, top-down view"
+    },
+    {
+      "id": "runner_bite",
+      "sprite": "Assets/Art/Sprites/runner.png",
+      "frames": 6,
+      "fps": 12,
+      "seed": 9102,
+      "action": "seen from directly above: the alien lunges forward to the right and snaps its jaws in a vicious bite, then pulls back, top-down view"
+    },
+    {
+      "id": "runner_2_bite",
+      "sprite": "Assets/Art/Sprites/runner_2.png",
+      "frames": 6,
+      "fps": 12,
+      "seed": 9112,
+      "action": "seen from directly above: the alien lunges forward to the right and snaps its jaws in a vicious bite, then pulls back, top-down view"
+    },
+    {
+      "id": "runner_3_bite",
+      "sprite": "Assets/Art/Sprites/runner_3.png",
+      "frames": 6,
+      "fps": 12,
+      "seed": 9122,
+      "action": "seen from directly above: the alien lunges forward to the right and snaps its jaws in a vicious bite, then pulls back, top-down view"
+    },
+    {
+      "id": "runner_4_bite",
+      "sprite": "Assets/Art/Sprites/runner_4.png",
+      "frames": 6,
+      "fps": 12,
+      "seed": 9132,
+      "action": "seen from directly above: the alien lunges forward to the right and snaps its jaws in a vicious bite, then pulls back, top-down view"
+    },
+    {
+      "id": "crawler_move",
+      "sprite": "Assets/Art/Sprites/crawler.png",
+      "frames": 8,
+      "loop": true,
+      "fps": 12,
+      "seed": 9201,
+      "action": "seen from directly above: the tick-like alien crawls forward to the right, many short legs rippling in waves along both sides, body staying in place, top-down view"
+    },
+    {
+      "id": "crawler_2_move",
+      "sprite": "Assets/Art/Sprites/crawler_2.png",
+      "frames": 8,
+      "loop": true,
+      "fps": 12,
+      "seed": 9211,
+      "action": "seen from directly above: the tick-like alien crawls forward to the right, many short legs rippling in waves along both sides, body staying in place, top-down view"
+    },
+    {
+      "id": "crawler_3_move",
+      "sprite": "Assets/Art/Sprites/crawler_3.png",
+      "frames": 8,
+      "loop": true,
+      "fps": 12,
+      "seed": 9221,
+      "action": "seen from directly above: the tick-like alien crawls forward to the right, many short legs rippling in waves along both sides, body staying in place, top-down view"
+    },
+    {
+      "id": "crawler_4_move",
+      "sprite": "Assets/Art/Sprites/crawler_4.png",
+      "frames": 8,
+      "loop": true,
+      "fps": 12,
+      "seed": 9231,
+      "action": "seen from directly above: the tick-like alien crawls forward to the right, many short legs rippling in waves along both sides, body staying in place, top-down view"
+    },
+    {
+      "id": "crawler_bite",
+      "sprite": "Assets/Art/Sprites/crawler.png",
+      "frames": 6,
+      "fps": 12,
+      "seed": 9202,
+      "action": "seen from directly above: the alien rears its head forward to the right and bites with its mandibles, then pulls back, top-down view"
+    },
+    {
+      "id": "crawler_2_bite",
+      "sprite": "Assets/Art/Sprites/crawler_2.png",
+      "frames": 6,
+      "fps": 12,
+      "seed": 9212,
+      "action": "seen from directly above: the alien rears its head forward to the right and bites with its mandibles, then pulls back, top-down view"
+    },
+    {
+      "id": "crawler_3_bite",
+      "sprite": "Assets/Art/Sprites/crawler_3.png",
+      "frames": 6,
+      "fps": 12,
+      "seed": 9222,
+      "action": "seen from directly above: the alien rears its head forward to the right and bites with its mandibles, then pulls back, top-down view"
+    },
+    {
+      "id": "crawler_4_bite",
+      "sprite": "Assets/Art/Sprites/crawler_4.png",
+      "frames": 6,
+      "fps": 12,
+      "seed": 9232,
+      "action": "seen from directly above: the alien rears its head forward to the right and bites with its mandibles, then pulls back, top-down view"
+    },
+    {
+      "id": "brute_move",
+      "sprite": "Assets/Art/Sprites/brute.png",
+      "frames": 8,
+      "loop": true,
+      "fps": 8,
+      "seed": 9401,
+      "action": "seen from directly above: the huge armored beast lumbers forward to the right, heavy shoulders and clawed arms swinging in a slow stomping gait, body staying in place, top-down view"
+    },
+    {
+      "id": "brute_2_move",
+      "sprite": "Assets/Art/Sprites/brute_2.png",
+      "frames": 8,
+      "loop": true,
+      "fps": 8,
+      "seed": 9411,
+      "action": "seen from directly above: the huge armored beast lumbers forward to the right, heavy shoulders and clawed arms swinging in a slow stomping gait, body staying in place, top-down view"
+    },
+    {
+      "id": "brute_3_move",
+      "sprite": "Assets/Art/Sprites/brute_3.png",
+      "frames": 8,
+      "loop": true,
+      "fps": 8,
+      "seed": 9421,
+      "action": "seen from directly above: the huge armored beast lumbers forward to the right, heavy shoulders and clawed arms swinging in a slow stomping gait, body staying in place, top-down view"
+    },
+    {
+      "id": "brute_4_move",
+      "sprite": "Assets/Art/Sprites/brute_4.png",
+      "frames": 8,
+      "loop": true,
+      "fps": 8,
+      "seed": 9431,
+      "action": "seen from directly above: the huge armored beast lumbers forward to the right, heavy shoulders and clawed arms swinging in a slow stomping gait, body staying in place, top-down view"
+    },
+    {
+      "id": "brute_bite",
+      "sprite": "Assets/Art/Sprites/brute.png",
+      "frames": 6,
+      "fps": 10,
+      "seed": 9402,
+      "action": "seen from directly above: the beast lunges forward to the right, slams its claws down and bites with its massive jaws, then pulls back, top-down view"
+    },
+    {
+      "id": "brute_2_bite",
+      "sprite": "Assets/Art/Sprites/brute_2.png",
+      "frames": 6,
+      "fps": 10,
+      "seed": 9412,
+      "action": "seen from directly above: the beast lunges forward to the right, slams its claws down and bites with its massive jaws, then pulls back, top-down view"
+    },
+    {
+      "id": "brute_3_bite",
+      "sprite": "Assets/Art/Sprites/brute_3.png",
+      "frames": 6,
+      "fps": 10,
+      "seed": 9422,
+      "action": "seen from directly above: the beast lunges forward to the right, slams its claws down and bites with its massive jaws, then pulls back, top-down view"
+    },
+    {
+      "id": "brute_4_bite",
+      "sprite": "Assets/Art/Sprites/brute_4.png",
+      "frames": 6,
+      "fps": 10,
+      "seed": 9432,
+      "action": "seen from directly above: the beast lunges forward to the right, slams its claws down and bites with its massive jaws, then pulls back, top-down view"
+    },
+    {
+      "id": "snatcher_move",
+      "sprite": "Assets/Art/Sprites/snatcher.png",
+      "frames": 8,
+      "loop": true,
+      "fps": 12,
+      "seed": 9501,
+      "action": "seen from directly above: the long-limbed alien sprints forward to the right, spindly legs moving in a fast skittering gait, its two big hooked claws held forward, body staying in place, top-down view"
+    },
+    {
+      "id": "snatcher_2_move",
+      "sprite": "Assets/Art/Sprites/snatcher_2.png",
+      "frames": 8,
+      "loop": true,
+      "fps": 12,
+      "seed": 9511,
+      "action": "seen from directly above: the long-limbed alien sprints forward to the right, spindly legs moving in a fast skittering gait, its two big hooked claws held forward, body staying in place, top-down view"
+    },
+    {
+      "id": "snatcher_3_move",
+      "sprite": "Assets/Art/Sprites/snatcher_3.png",
+      "frames": 8,
+      "loop": true,
+      "fps": 12,
+      "seed": 9521,
+      "action": "seen from directly above: the long-limbed alien sprints forward to the right, spindly legs moving in a fast skittering gait, its two big hooked claws held forward, body staying in place, top-down view"
+    },
+    {
+      "id": "snatcher_4_move",
+      "sprite": "Assets/Art/Sprites/snatcher_4.png",
+      "frames": 8,
+      "loop": true,
+      "fps": 12,
+      "seed": 9531,
+      "action": "seen from directly above: the long-limbed alien sprints forward to the right, spindly legs moving in a fast skittering gait, its two big hooked claws held forward, body staying in place, top-down view"
+    },
+    {
+      "id": "snatcher_carry",
+      "sprite": "Assets/Art/Sprites/snatcher.png",
+      "frames": 8,
+      "loop": true,
+      "fps": 10,
+      "seed": 9502,
+      "action": "seen from directly above: the alien hurries forward to the right with its two hooked claws closed together in front of it, clutching something, legs scrambling, body staying in place, top-down view"
+    },
+    {
+      "id": "snatcher_2_carry",
+      "sprite": "Assets/Art/Sprites/snatcher_2.png",
+      "frames": 8,
+      "loop": true,
+      "fps": 10,
+      "seed": 9512,
+      "action": "seen from directly above: the alien hurries forward to the right with its two hooked claws closed together in front of it, clutching something, legs scrambling, body staying in place, top-down view"
+    },
+    {
+      "id": "snatcher_3_carry",
+      "sprite": "Assets/Art/Sprites/snatcher_3.png",
+      "frames": 8,
+      "loop": true,
+      "fps": 10,
+      "seed": 9522,
+      "action": "seen from directly above: the alien hurries forward to the right with its two hooked claws closed together in front of it, clutching something, legs scrambling, body staying in place, top-down view"
+    },
+    {
+      "id": "snatcher_4_carry",
+      "sprite": "Assets/Art/Sprites/snatcher_4.png",
+      "frames": 8,
+      "loop": true,
+      "fps": 10,
+      "seed": 9532,
+      "action": "seen from directly above: the alien hurries forward to the right with its two hooked claws closed together in front of it, clutching something, legs scrambling, body staying in place, top-down view"
+    },
+    {
+      "id": "fire_barrel",
+      "sprite": "Assets/Art/Sprites/fire_barrel.png",
+      "frames": 6,
+      "loop": true,
+      "fps": 10,
+      "seed": 9301,
+      "action": "seen from directly above: the fire inside the open oil drum flickers and dances, flames licking up and swaying, embers glowing and popping, the drum itself stays still, looping, top-down view"
+    },
+    {
+      "id": "marine_roll_a",
+      "sprite": "Assets/Art/Sprites/marine_1.png",
+      "frames": 8,
+      "fps": 20,
+      "seed": 9601,
+      "action": "seen from directly above: the soldier tucks into a tight forward somersault roll toward the right, curling into a ball and coming back up into the same pose, staying in place, top-down view"
+    },
+    {
+      "id": "marine_roll_b",
+      "sprite": "Assets/Art/Sprites/marine_1.png",
+      "frames": 8,
+      "fps": 20,
+      "seed": 9602,
+      "action": "seen from directly above: the soldier dives forward to the right with arms stretched out, hits the ground and rolls over the shoulder, then springs back up into the same pose, staying in place, top-down view"
+    },
+    {
+      "id": "marine_roll_a_2",
+      "sprite": "Assets/Art/Sprites/marine_2.png",
+      "frames": 8,
+      "fps": 20,
+      "seed": 9601,
+      "action": "seen from directly above: the soldier tucks into a tight forward somersault roll toward the right, curling into a ball and coming back up into the same pose, staying in place, top-down view"
+    },
+    {
+      "id": "marine_roll_a_3",
+      "sprite": "Assets/Art/Sprites/marine_3.png",
+      "frames": 8,
+      "fps": 20,
+      "seed": 9601,
+      "action": "seen from directly above: the soldier tucks into a tight forward somersault roll toward the right, curling into a ball and coming back up into the same pose, staying in place, top-down view"
+    },
+    {
+      "id": "marine_roll_a_4",
+      "sprite": "Assets/Art/Sprites/marine_4.png",
+      "frames": 8,
+      "fps": 20,
+      "seed": 9601,
+      "action": "seen from directly above: the soldier tucks into a tight forward somersault roll toward the right, curling into a ball and coming back up into the same pose, staying in place, top-down view"
+    },
+    {
+      "id": "marine_roll_a_5",
+      "sprite": "Assets/Art/Sprites/marine_5.png",
+      "frames": 8,
+      "fps": 20,
+      "seed": 9601,
+      "action": "seen from directly above: the soldier tucks into a tight forward somersault roll toward the right, curling into a ball and coming back up into the same pose, staying in place, top-down view"
+    },
+    {
+      "id": "marine_roll_a_6",
+      "sprite": "Assets/Art/Sprites/marine_6.png",
+      "frames": 8,
+      "fps": 20,
+      "seed": 9601,
+      "action": "seen from directly above: the soldier tucks into a tight forward somersault roll toward the right, curling into a ball and coming back up into the same pose, staying in place, top-down view"
+    },
+    {
+      "id": "marine_roll_a_7",
+      "sprite": "Assets/Art/Sprites/marine_7.png",
+      "frames": 8,
+      "fps": 20,
+      "seed": 9601,
+      "action": "seen from directly above: the soldier tucks into a tight forward somersault roll toward the right, curling into a ball and coming back up into the same pose, staying in place, top-down view"
+    },
+    {
+      "id": "marine_roll_a_8",
+      "sprite": "Assets/Art/Sprites/marine_8.png",
+      "frames": 8,
+      "fps": 20,
+      "seed": 9601,
+      "action": "seen from directly above: the soldier tucks into a tight forward somersault roll toward the right, curling into a ball and coming back up into the same pose, staying in place, top-down view"
+    },
+    {
+      "id": "marine_roll_a_9",
+      "sprite": "Assets/Art/Sprites/marine_9.png",
+      "frames": 8,
+      "fps": 20,
+      "seed": 9601,
+      "action": "seen from directly above: the soldier tucks into a tight forward somersault roll toward the right, curling into a ball and coming back up into the same pose, staying in place, top-down view"
+    },
+    {
+      "id": "spitter_move",
+      "sprite": "Assets/Art/Sprites/spitter.png",
+      "frames": 8,
+      "loop": true,
+      "fps": 12,
+      "seed": 9701,
+      "action": "seen from directly above: the bloated beetle-like alien crawls forward to the right, short legs paddling along both sides, its swollen acid sac pulsing gently, body staying in place, top-down view"
+    },
+    {
+      "id": "spitter_2_move",
+      "sprite": "Assets/Art/Sprites/spitter_2.png",
+      "frames": 8,
+      "loop": true,
+      "fps": 12,
+      "seed": 9711,
+      "action": "seen from directly above: the bloated beetle-like alien crawls forward to the right, short legs paddling along both sides, its swollen acid sac pulsing gently, body staying in place, top-down view"
+    },
+    {
+      "id": "spitter_3_move",
+      "sprite": "Assets/Art/Sprites/spitter_3.png",
+      "frames": 8,
+      "loop": true,
+      "fps": 12,
+      "seed": 9721,
+      "action": "seen from directly above: the bloated beetle-like alien crawls forward to the right, short legs paddling along both sides, its swollen acid sac pulsing gently, body staying in place, top-down view"
+    },
+    {
+      "id": "spitter_4_move",
+      "sprite": "Assets/Art/Sprites/spitter_4.png",
+      "frames": 8,
+      "loop": true,
+      "fps": 12,
+      "seed": 9731,
+      "action": "seen from directly above: the bloated beetle-like alien crawls forward to the right, short legs paddling along both sides, its swollen acid sac pulsing gently, body staying in place, top-down view"
+    },
+    {
+      "id": "spitter_bite",
+      "sprite": "Assets/Art/Sprites/spitter.png",
+      "frames": 6,
+      "fps": 12,
+      "seed": 9702,
+      "action": "seen from directly above: the alien swells up, rears its head forward to the right and spits a gob of green acid, then shrinks back, body staying in place, top-down view"
+    },
+    {
+      "id": "spitter_2_bite",
+      "sprite": "Assets/Art/Sprites/spitter_2.png",
+      "frames": 6,
+      "fps": 12,
+      "seed": 9712,
+      "action": "seen from directly above: the alien swells up, rears its head forward to the right and spits a gob of green acid, then shrinks back, body staying in place, top-down view"
+    },
+    {
+      "id": "spitter_3_bite",
+      "sprite": "Assets/Art/Sprites/spitter_3.png",
+      "frames": 6,
+      "fps": 12,
+      "seed": 9722,
+      "action": "seen from directly above: the alien swells up, rears its head forward to the right and spits a gob of green acid, then shrinks back, body staying in place, top-down view"
+    },
+    {
+      "id": "spitter_4_bite",
+      "sprite": "Assets/Art/Sprites/spitter_4.png",
+      "frames": 6,
+      "fps": 12,
+      "seed": 9732,
+      "action": "seen from directly above: the alien swells up, rears its head forward to the right and spits a gob of green acid, then shrinks back, body staying in place, top-down view"
+    },
+    {
+      "id": "leaper_move",
+      "sprite": "Assets/Art/Sprites/leaper.png",
+      "frames": 8,
+      "loop": true,
+      "fps": 12,
+      "seed": 9801,
+      "action": "seen from directly above: the long-legged insect alien skitters forward to the right, its big folded hind legs and thin front legs moving in a quick gait, body staying in place, top-down view"
+    },
+    {
+      "id": "leaper_2_move",
+      "sprite": "Assets/Art/Sprites/leaper_2.png",
+      "frames": 8,
+      "loop": true,
+      "fps": 12,
+      "seed": 9811,
+      "action": "seen from directly above: the long-legged insect alien skitters forward to the right, its big folded hind legs and thin front legs moving in a quick gait, body staying in place, top-down view"
+    },
+    {
+      "id": "leaper_3_move",
+      "sprite": "Assets/Art/Sprites/leaper_3.png",
+      "frames": 8,
+      "loop": true,
+      "fps": 12,
+      "seed": 9821,
+      "action": "seen from directly above: the long-legged insect alien skitters forward to the right, its big folded hind legs and thin front legs moving in a quick gait, body staying in place, top-down view"
+    },
+    {
+      "id": "leaper_4_move",
+      "sprite": "Assets/Art/Sprites/leaper_4.png",
+      "frames": 8,
+      "loop": true,
+      "fps": 12,
+      "seed": 9831,
+      "action": "seen from directly above: the long-legged insect alien skitters forward to the right, its big folded hind legs and thin front legs moving in a quick gait, body staying in place, top-down view"
+    },
+    {
+      "id": "leaper_bite",
+      "sprite": "Assets/Art/Sprites/leaper.png",
+      "frames": 6,
+      "fps": 12,
+      "seed": 9802,
+      "action": "seen from directly above: the alien pounces forward to the right, slams its front claws down and bites with its jaws, then pulls back, top-down view"
+    },
+    {
+      "id": "leaper_2_bite",
+      "sprite": "Assets/Art/Sprites/leaper_2.png",
+      "frames": 6,
+      "fps": 12,
+      "seed": 9812,
+      "action": "seen from directly above: the alien pounces forward to the right, slams its front claws down and bites with its jaws, then pulls back, top-down view"
+    },
+    {
+      "id": "leaper_3_bite",
+      "sprite": "Assets/Art/Sprites/leaper_3.png",
+      "frames": 6,
+      "fps": 12,
+      "seed": 9822,
+      "action": "seen from directly above: the alien pounces forward to the right, slams its front claws down and bites with its jaws, then pulls back, top-down view"
+    },
+    {
+      "id": "leaper_4_bite",
+      "sprite": "Assets/Art/Sprites/leaper_4.png",
+      "frames": 6,
+      "fps": 12,
+      "seed": 9832,
+      "action": "seen from directly above: the alien pounces forward to the right, slams its front claws down and bites with its jaws, then pulls back, top-down view"
+    },
+    {
+      "id": "marine_death_1",
+      "sprite": "Assets/Art/Sprites/marine_1.png",
+      "frames": 8,
+      "fps": 12,
+      "seed": 9901,
+      "action": "seen from directly above: the soldier is hit, staggers, drops the rifle and falls forward, ending lying flat face down on the ground, top-down view",
+      "last": "Assets/Art/Sprites/marine_dead_1.png"
+    },
+    {
+      "id": "marine_death_2",
+      "sprite": "Assets/Art/Sprites/marine_2.png",
+      "frames": 8,
+      "fps": 12,
+      "seed": 9902,
+      "action": "seen from directly above: the soldier is hit, staggers, drops the rifle and falls forward, ending lying flat face down on the ground, top-down view",
+      "last": "Assets/Art/Sprites/marine_dead_2.png"
+    },
+    {
+      "id": "marine_death_3",
+      "sprite": "Assets/Art/Sprites/marine_3.png",
+      "frames": 8,
+      "fps": 12,
+      "seed": 9903,
+      "action": "seen from directly above: the soldier is hit, staggers, drops the rifle and falls forward, ending lying flat face down on the ground, top-down view",
+      "last": "Assets/Art/Sprites/marine_dead_3.png"
+    },
+    {
+      "id": "marine_death_4",
+      "sprite": "Assets/Art/Sprites/marine_4.png",
+      "frames": 8,
+      "fps": 12,
+      "seed": 9904,
+      "action": "seen from directly above: the soldier is hit, staggers, drops the rifle and falls forward, ending lying flat face down on the ground, top-down view",
+      "last": "Assets/Art/Sprites/marine_dead_4.png"
+    },
+    {
+      "id": "marine_death_5",
+      "sprite": "Assets/Art/Sprites/marine_5.png",
+      "frames": 8,
+      "fps": 12,
+      "seed": 9905,
+      "action": "seen from directly above: the soldier is hit, staggers, drops the rifle and falls forward, ending lying flat face down on the ground, top-down view",
+      "last": "Assets/Art/Sprites/marine_dead_5.png"
+    },
+    {
+      "id": "marine_death_6",
+      "sprite": "Assets/Art/Sprites/marine_6.png",
+      "frames": 8,
+      "fps": 12,
+      "seed": 9906,
+      "action": "seen from directly above: the soldier is hit, staggers, drops the rifle and falls forward, ending lying flat face down on the ground, top-down view",
+      "last": "Assets/Art/Sprites/marine_dead_6.png"
+    },
+    {
+      "id": "marine_death_7",
+      "sprite": "Assets/Art/Sprites/marine_7.png",
+      "frames": 8,
+      "fps": 12,
+      "seed": 9907,
+      "action": "seen from directly above: the soldier is hit, staggers, drops the rifle and falls forward, ending lying flat face down on the ground, top-down view",
+      "last": "Assets/Art/Sprites/marine_dead_7.png"
+    },
+    {
+      "id": "marine_death_8",
+      "sprite": "Assets/Art/Sprites/marine_8.png",
+      "frames": 8,
+      "fps": 12,
+      "seed": 9908,
+      "action": "seen from directly above: the soldier is hit, staggers, drops the rifle and falls forward, ending lying flat face down on the ground, top-down view",
+      "last": "Assets/Art/Sprites/marine_dead_8.png"
+    },
+    {
+      "id": "marine_death_9",
+      "sprite": "Assets/Art/Sprites/marine_9.png",
+      "frames": 8,
+      "fps": 12,
+      "seed": 9909,
+      "action": "seen from directly above: the soldier is hit, staggers, drops the rifle and falls forward, ending lying flat face down on the ground, top-down view",
+      "last": "Assets/Art/Sprites/marine_dead_9.png"
+    },
+    {
+      "id": "fx_smoke",
+      "sprite": "Art/PixelLab/pro/fx_smoke_14.png",
+      "frames": 8,
+      "fps": 4,
+      "seed": 1113,
+      "action": "seen from directly above: the small puff of grey smoke slowly swells, loosens and thins out into wisps until it fades away, top-down view"
+    },
+    {
+      "id": "fx_spark",
+      "sprite": "Art/PixelLab/pro/fx_spark_37.png",
+      "frames": 6,
+      "fps": 16,
+      "seed": 1114,
+      "action": "seen from directly above: the electric spark flashes, its bright streaks fly outward and break into tiny glowing dots that fade out, top-down view"
+    },
+    {
+      "id": "windsock",
+      "sprite": "Art/PixelLab/pro/cp_windsock_26.png",
+      "frames": 6,
+      "loop": true,
+      "fps": 8,
+      "seed": 1115,
+      "action": "seen from directly above: the striped windsock flaps and ripples in a steady wind, its tail end fluttering, the pole and base stay still, looping, top-down view"
+    },
+    {
+      "id": "heatx_spin_1",
+      "sprite": "Art/PixelLab/pro/cp2_heatx_03.png",
+      "frames": 4,
+      "loop": true,
+      "fps": 12,
+      "seed": 1116,
+      "action": "seen from directly above: the two round fans spin fast inside their grilles, the blades turning, everything else stays perfectly still, looping, top-down view"
+    },
+    {
+      "id": "heatx_spin_2",
+      "sprite": "Art/PixelLab/pro/cp2_heatx_10.png",
+      "frames": 4,
+      "loop": true,
+      "fps": 12,
+      "seed": 1118,
+      "action": "seen from directly above: the two round fans spin fast inside their grilles, the blades turning, everything else stays perfectly still, looping, top-down view"
+    },
+    {
+      "id": "heatx_spin_3",
+      "sprite": "Art/PixelLab/pro/cp2_heatx_17.png",
+      "frames": 4,
+      "loop": true,
+      "fps": 12,
+      "seed": 1119,
+      "action": "seen from directly above: the two round fans spin fast inside their grilles, the blades turning, everything else stays perfectly still, looping, top-down view"
+    },
+    {
+      "id": "heatx_spin_4",
+      "sprite": "Art/PixelLab/pro/cp2_heatx_21.png",
+      "frames": 4,
+      "loop": true,
+      "fps": 12,
+      "seed": 1120,
+      "action": "seen from directly above: the two round fans spin fast inside their grilles, the blades turning, everything else stays perfectly still, looping, top-down view"
+    },
+    {
+      "id": "heatx_spin_5",
+      "sprite": "Art/PixelLab/pro/cp2_heatx_27.png",
+      "frames": 4,
+      "loop": true,
+      "fps": 12,
+      "seed": 1121,
+      "action": "seen from directly above: the two round fans spin fast inside their grilles, the blades turning, everything else stays perfectly still, looping, top-down view"
+    },
+    {
+      "id": "scrubber_spin_1",
+      "sprite": "Art/PixelLab/pro/cp2_scrubber_03.png",
+      "frames": 4,
+      "loop": true,
+      "fps": 12,
+      "seed": 1117,
+      "action": "seen from directly above: the round intake fan spins fast inside its grille, the blades turning, everything else stays perfectly still, looping, top-down view"
+    },
+    {
+      "id": "scrubber_spin_2",
+      "sprite": "Art/PixelLab/pro/cp2_scrubber_09.png",
+      "frames": 4,
+      "loop": true,
+      "fps": 12,
+      "seed": 1118,
+      "action": "seen from directly above: the round intake fan spins fast inside its grille, the blades turning, everything else stays perfectly still, looping, top-down view"
+    },
+    {
+      "id": "scrubber_spin_3",
+      "sprite": "Art/PixelLab/pro/cp2_scrubber_18.png",
+      "frames": 4,
+      "loop": true,
+      "fps": 12,
+      "seed": 1119,
+      "action": "seen from directly above: the round intake fan spins fast inside its grille, the blades turning, everything else stays perfectly still, looping, top-down view"
+    },
+    {
+      "id": "scrubber_spin_4",
+      "sprite": "Art/PixelLab/pro/cp2_scrubber_26.png",
+      "frames": 4,
+      "loop": true,
+      "fps": 12,
+      "seed": 1120,
+      "action": "seen from directly above: the round intake fan spins fast inside its grille, the blades turning, everything else stays perfectly still, looping, top-down view"
+    },
+    {
+      "id": "scrubber_spin_5",
+      "sprite": "Art/PixelLab/pro/cp2_scrubber_31.png",
+      "frames": 4,
+      "loop": true,
+      "fps": 12,
+      "seed": 1121,
+      "action": "seen from directly above: the round intake fan spins fast inside its grille, the blades turning, everything else stays perfectly still, looping, top-down view"
+    }
+  ]
+}

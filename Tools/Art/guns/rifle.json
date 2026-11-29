@@ -1,0 +1,9 @@
+{
+  "description": "Pixel art game sprite of a single weapon lying flat, pointing right, centred, crisp single-colour dark outline, clean readable silhouette, gritty military sci-fi, no hands, no person, no background. A long sleek military assault rifle: dark gunmetal body with clean straight lines, a long barrel with a muzzle brake at the right, a curved magazine, a small optic sight on top, an olive green handguard, a solid stock at the left. Few colours, sharp highlights on the metal edges.",
+  "image_size": {
+    "width": 28,
+    "height": 16
+  },
+  "no_background": true,
+  "seed": 9310
+}

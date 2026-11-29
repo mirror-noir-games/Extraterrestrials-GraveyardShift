@@ -1,0 +1,260 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb41e25ee98bc85dc962ffb8c8c181e7, type: 3}
+  m_Name: CampaignSettings
+  m_EditorClassIdentifier: Assembly-CSharp::GraveyardShift.Campaign.CampaignSettings
+  nights: 10
+  startMoney: 200
+  startColonists: 30
+  pacing: {fileID: 11400000, guid: f06bf4799d17607a38a046d2228886cd, type: 2}
+  spawnIncreasePerNight: 0.2
+  sunset:
+  - 20:26
+  - 20:13
+  - 20:02
+  - 19:49
+  - 19:37
+  - 19:26
+  - 19:13
+  - 19:01
+  - 18:49
+  - 18:37
+  sunrise:
+  - 05:34
+  - 05:43
+  - 05:51
+  - 06:01
+  - 06:09
+  - 06:18
+  - 06:27
+  - 06:37
+  - 06:46
+  - 06:57
+  nightSecondsBase: 180
+  incomePerColonist: 6
+  incomePerKill: 2
+  shelterDamagePerColonist: 50
+  repairCost: 40
+  repairAmount: 200
+  generatorRebuildCost: 200
+  restGeneratorFloor: 0.1
+  healCost: 60
+  hireCost: 150
+  turretCost: 150
+  shelterUpgradeCost: 300
+  shelterUpgradeHealth: 600
+  shelterPlating: 0.75
+  generatorUpgradeCost: 300
+  generatorUpgradeHealth: 600
+  generatorBatteryLine: 0.25
+  armory:
+  - {fileID: 11400000, guid: b70ae6a69bb76ead895db92079d8b7f6, type: 2}
+  - {fileID: 11400000, guid: 72fcfcce7dc2fc26ca6c0396f2e814b6, type: 2}
+  - {fileID: 11400000, guid: 798cd2336cea9aa0f9a2b031630fad6c, type: 2}
+  - {fileID: 11400000, guid: b373e99fc4a5cf62b80ad60acadc830f, type: 2}
+  startAmmo: 3000
+  ammoPackSize: 500
+  ammoPackCost: 60
+  fatiguePerNight: 35
+  restRecovery: 50
+  stimCost: 40
+  stimRecovery: 20
+  restBaseThreat: 0.6
+  restThreatPerAlien: 0.005
+  restSafeNights: 3
+  restTurretStrength: 0.6
+  restPenalty: 1.2
+  marineMaxHealth: 100
+  endlessBonus: 1500
+  endlessStartMoney: 2500
+  endlessGrowth: 0.12
+  endlessMaxCap: 1.6
+  scoring:
+    perNight: 250
+    perColonist: 100
+    perKill: 2
+    perMarine: 300
+    evacuated: 3000
+    perRetry: 500
+    perGeneratorLost: 250
+    questComplete: 1500
+  nightsPerStripe: 2
+  maxStripes: 3
+  stripeHealth: 0.05
+  stripeReload: 0.05
+  startingSquad:
+  - Sgt. Okafor
+  - Cpl. Lindqvist
+  - Pvt. Moreno
+  recruits:
+  - Pvt. Nakamura
+  - Pvt. Brandt
+  - Pvt. Achebe
+  - Pvt. Kowal
+  - Pvt. Silva
+  - Pvt. Doyle
+  looks:
+  - name: Sgt. Okafor
+    portrait: {fileID: 21300000, guid: c2292f0619b09f03d80ab3114f6ecb3a, type: 3}
+    look: 0
+  - name: Cpl. Lindqvist
+    portrait: {fileID: 21300000, guid: 2386326f836c7e82c94ea041169a7db8, type: 3}
+    look: 1
+  - name: Pvt. Moreno
+    portrait: {fileID: 21300000, guid: 1d22856642ef8907faad5f33111ef550, type: 3}
+    look: 2
+  - name: Pvt. Nakamura
+    portrait: {fileID: 21300000, guid: 1c506b2ad66a8651d8625d88fa908727, type: 3}
+    look: 3
+  - name: Pvt. Brandt
+    portrait: {fileID: 21300000, guid: 05a340d6982d35169a3f3c46411ece32, type: 3}
+    look: 4
+  - name: Pvt. Achebe
+    portrait: {fileID: 21300000, guid: 52d0a8da7c68d6062b820d4835eea109, type: 3}
+    look: 5
+  - name: Pvt. Kowal
+    portrait: {fileID: 21300000, guid: 6b82a24746a89429e8683e021758963d, type: 3}
+    look: 6
+  - name: Pvt. Silva
+    portrait: {fileID: 21300000, guid: d536b275aaf467fa189a18363486e472, type: 3}
+    look: 7
+  - name: Pvt. Doyle
+    portrait: {fileID: 21300000, guid: 389867f6e79de4095ae2b6bed569bcfa, type: 3}
+    look: 8
+  traits: {fileID: 11400000, guid: a9c448f92d7ce6b6db43b8a5a9867cef, type: 2}
+  flawChance: 0.5
+  difficulties:
+  - name: Easy
+    description: Fewer aliens that hit softer, more income.
+    aliens: 0.8
+    alienDamage: 0.8
+    income: 1.1
+    dayClockSeconds: 0
+  - name: Normal
+    description: The game as designed.
+    aliens: 1
+    alienDamage: 1
+    income: 1
+    dayClockSeconds: 0
+  - name: Hard
+    description: More aliens that hit harder, less income, and 90 seconds for each day shift.
+    aliens: 1.15
+    alienDamage: 1.25
+    income: 0.9
+    dayClockSeconds: 90
+  coopDifficulties:
+  - name: Easy
+    description: Fewer aliens that hit softer than solo Easy, more income.
+    aliens: 0.65
+    alienDamage: 0.65
+    income: 1.2
+    dayClockSeconds: 0
+  - name: Normal
+    description: 'One step easier than solo Normal: as solo Easy.'
+    aliens: 0.8
+    alienDamage: 0.8
+    income: 1.1
+    dayClockSeconds: 0
+  - name: Hard
+    description: As solo Normal, with 90 seconds for each day shift.
+    aliens: 1
+    alienDamage: 1
+    income: 1
+    dayClockSeconds: 90
+  badWeatherFrom: 3
+  badWeatherFirstChance: 0.25
+  badWeatherFullAt: 9
+  badWeatherLastChance: 0.6
+  rainShare: 0.45
+  fogShare: 0.35
+  stormShare: 0.2
+  fogIntensity: 10
+  fogWind: 4
+  stormFog: 10
+  fogSight: 9
+  fogRange: 0.75
+  rainAlienVolume: 0.4
+  rainHelpVolume: 0.6
+  restBadWeatherPenalty: 1.25
+  moons:
+  - brightness: 1
+    setsAt: 1
+  - brightness: 1
+    setsAt: 1
+  - brightness: 0.9
+    setsAt: 0.7
+  - brightness: 0.6
+    setsAt: 0.5
+  - brightness: 0.55
+    setsAt: 0.4
+  - brightness: 0.35
+    setsAt: 0.35
+  - brightness: 0
+    setsAt: 0
+  - brightness: 0.3
+    setsAt: 0.3
+  - brightness: 0.2
+    setsAt: 0.25
+  - brightness: 0
+    setsAt: 0
+  moonLight: 0.16
+  darkLight: 0.06
+  moonsetSeconds: 20
+  cloudCover: 0.3
+  darkSight: 0.85
+  powerCutSight: 0.7
+  hazardPay: 25
+  flarePackSize: 3
+  flarePackCost: 40
+  flareMax: 12
+  freeFlaresNight: 4
+  freeFlares: 3
+  powerCutFirstFrom: 6
+  powerCutFirstTo: 8
+  powerCutSecondChance: 0.5
+  powerCutLastNight: 10
+  powerCutFrom: 0.3
+  powerCutTo: 0.7
+  powerCutSeconds: 60
+  powerCutResetSeconds: 15
+  powerCutSpawns: 0.6
+  powerCutCalmSeconds: 8
+  powerCutMoney: 50
+  sideTaskFirstNight: 2
+  sideTaskFirstChance: 0.4
+  sideTaskLastChance: 0.6
+  sideTaskStartFrom: 0.25
+  sideTaskStartTo: 0.5
+  supplyAmmo: 300
+  supplyMoney: 100
+  strandedColonists: 3
+  breakerSeconds: 6
+  lightsOutMoney: 50
+  storyMeterSeconds: 4
+  storyCutSeconds: 10
+  storyBribe: 300
+  mastHealth: 600
+  burrowFirstNight: 5
+  burrowMaxOpen: 3
+  burrowsPerNight: 1
+  burrowDigSeconds: 6
+  burrowDiggerChance: 0.25
+  burrowRestChance: 0.5
+  burrowFillCost: 100
+  breachFirstNight: 3
+  breachMaxOpen: 4
+  breachSectionHealth: 400
+  breachMendCost: 80
+  snatcherFirstNight: 4
+  snatchersFirst: 1
+  snatchersLast: 3
+  carrySpeed: 0.6

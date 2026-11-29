@@ -1,0 +1,554 @@
+{
+  "_note": "Sound effects generated with ElevenLabs (Tools/Audio/generate_sfx.py). At most 2 versions per effect; where both were kept, the game picks one at random. versions: 1 marks effects where only the picked version was kept.",
+  "sounds": [
+    {
+      "id": "rifle_shot",
+      "influence": 0.7,
+      "prompt": "Assault rifle single gunshot, loud crisp crack, sharp transient, close-mic",
+      "versions": 1
+    },
+    {
+      "id": "shotgun_shot",
+      "prompt": "Real pump-action 12 gauge shotgun firing one shell outdoors, very loud deep blast with a sharp crack and a short rolling echo, realistic gunshot recording, no music",
+      "versions": 2,
+      "influence": 0.7
+    },
+    {
+      "id": "machinegun_shot",
+      "duration": 0.5,
+      "influence": 0.9,
+      "prompt": "Realistic gunshot sound effect: one single loud shot from a heavy machine gun, deep powerful bang with a short tail, close perspective, one shot only",
+      "versions": 1
+    },
+    {
+      "id": "flamethrower_loop",
+      "duration": 3.0,
+      "loop": true,
+      "prompt": "Continuous flamethrower jet, roaring hissing burst of fire with a gas whoosh, steady, seamless loop",
+      "versions": 1
+    },
+    {
+      "id": "reload",
+      "duration": 1.0,
+      "prompt": "Rifle reload, magazine pulled out and a fresh magazine slapped in, then a bolt charging handle racked, metallic clicks, close up",
+      "versions": 1
+    },
+    {
+      "id": "grenade_launch",
+      "duration": 0.7,
+      "influence": 0.9,
+      "prompt": "Loud grenade launcher firing sound effect: a punchy hollow thump as the grenade is launched from the tube, close perspective, no explosion",
+      "versions": 1
+    },
+    {
+      "id": "explosion",
+      "duration": 1.6,
+      "prompt": "Grenade explosion outdoors at night, punchy bass boom with crackling debris, medium distance",
+      "versions": 1
+    },
+    {
+      "id": "runner_attack",
+      "prompt": "Small fast alien creature lunging and biting, quick vicious hissing snap and a sharp claw slash, wet and fleshy, creature sound effect, no metal, no music",
+      "duration": 0.6,
+      "versions": 2
+    },
+    {
+      "id": "runner_death",
+      "duration": 0.7,
+      "prompt": "Small alien creature dying, short wet squeal and a squelch, gore splat, creature sound effect"
+    },
+    {
+      "id": "crawler_attack",
+      "duration": 0.7,
+      "prompt": "Insect-like alien crawler clicking its mandibles and biting, chittering clicks and a wet bite, creature sound effect"
+    },
+    {
+      "id": "crawler_death",
+      "duration": 0.7,
+      "prompt": "Insect-like alien creature crushed, crunchy carapace crack and a gooey squelch with a dying chitter"
+    },
+    {
+      "id": "brute_attack",
+      "prompt": "Huge heavy alien beast striking with a massive claw, deep guttural roaring grunt and a heavy dull fleshy thump impact, creature sound effect, no metal clang, no music",
+      "duration": 1.0,
+      "versions": 2
+    },
+    {
+      "id": "brute_death",
+      "duration": 1.6,
+      "prompt": "Huge alien beast dying, deep rumbling bellowing roar fading into a gurgle, heavy body thud on the ground"
+    },
+    {
+      "id": "alien_call",
+      "duration": 3.0,
+      "prompt": "Distant alien creature howling and shrieking far away in the night, eerie echoing unnatural call, reverb, very distant"
+    },
+    {
+      "id": "generator_hum",
+      "duration": 5.0,
+      "loop": true,
+      "influence": 0.8,
+      "prompt": "Steady low electrical hum of a large power generator, a deep continuous electric drone with a soft transformer buzz, smooth and constant, no engine knocking, no rhythmic pulses, no clicks, seamless loop",
+      "versions": 1
+    },
+    {
+      "id": "alarm_help",
+      "duration": 1.2,
+      "prompt": "Military radio distress beep, two quick urgent electronic alert tones through a crackly radio with a burst of static, no voice"
+    },
+    {
+      "id": "alarm_structure",
+      "duration": 1.5,
+      "influence": 0.8,
+      "prompt": "Soft facility warning alert: a low two-tone electronic chime played twice, calm but urgent, muted and short, not shrill, no siren",
+      "versions": 1
+    },
+    {
+      "id": "fire_loop",
+      "duration": 4.0,
+      "loop": true,
+      "prompt": "Crackling fire burning steadily in a metal barrel and a campfire, wood popping and hissing, close, seamless loop",
+      "versions": 1
+    },
+    {
+      "id": "snatcher_grab",
+      "influence": 0.6,
+      "duration": 1.2,
+      "versions": 2,
+      "prompt": "Alien creature shrieking screech as it snatches prey, wet chittering hiss, short and sharp, monster, no music"
+    },
+    {
+      "id": "snatcher_death",
+      "influence": 0.6,
+      "duration": 1.0,
+      "versions": 2,
+      "prompt": "Large alien creature death cry, guttural gurgling screech fading out, wet insectoid, no music"
+    },
+    {
+      "id": "alarm_abduction",
+      "influence": 0.7,
+      "duration": 1.5,
+      "versions": 1,
+      "prompt": "Harsh industrial klaxon alarm, three quick pulsing blasts, metallic and loud, emergency in a mining colony, no voice"
+    },
+    {
+      "id": "runner_move",
+      "prompt": "Many tiny insect feet scurrying quickly across dry ground, light rapid pitter-patter of small legs, very light animal footsteps, no voice, no music",
+      "versions": 2,
+      "duration": 1.0
+    },
+    {
+      "id": "crawler_move",
+      "prompt": "Insect-like alien crawling on the ground, many legs clicking and scraping, low chittering, creature sound effect, no music",
+      "duration": 1.2,
+      "versions": 1
+    },
+    {
+      "id": "brute_move",
+      "prompt": "Huge heavy alien beast stomping, two slow heavy footsteps thudding on the ground with a deep guttural breath, creature sound effect, no music",
+      "duration": 1.4,
+      "versions": 1
+    },
+    {
+      "id": "snatcher_move",
+      "prompt": "Light insect-like creature walking quickly on dirt, delicate rapid tapping of thin legs on the ground, small light animal footsteps, no voice, no music",
+      "versions": 2,
+      "duration": 1.0
+    },
+    {
+      "id": "swarm_loop",
+      "prompt": "Swarm of many alien creatures moving together in the dark, dense chittering, skittering claws and hisses, distant to medium, seamless loop, no music",
+      "duration": 5.0,
+      "loop": true,
+      "versions": 2
+    },
+    {
+      "id": "victory_sting",
+      "prompt": "Short victorious military music sting at dawn: a warm brass and snare fanfare rising to a hopeful resolved chord, cinematic sci-fi, weary but triumphant, clean ending, no vocals",
+      "duration": 6.0,
+      "influence": 0.6,
+      "versions": 1
+    },
+    {
+      "id": "fence_crash",
+      "prompt": "Heavy metal chain-link fence torn apart and crashing down, posts snapping, wire screeching and rattling, a big creature smashing through, outdoors at night, no music",
+      "duration": 2.0,
+      "versions": 2
+    },
+    {
+      "id": "marine_roll",
+      "prompt": "A soldier in body armor dives and rolls on concrete: a quick cloth rustle, gear and webbing rattling, a heavy thud and scrape, short, no voice",
+      "duration": 1.0,
+      "versions": 1
+    },
+    {
+      "id": "spitter_windup",
+      "prompt": "A wet alien creature rearing up and gathering acid in its throat: a rising gurgling hiss, bubbling liquid, menacing, short, no music",
+      "duration": 1.0,
+      "versions": 1
+    },
+    {
+      "id": "spitter_spit",
+      "prompt": "An alien creature spitting a big glob of acid: a sharp wet hork and a splattering whoosh, short, no music",
+      "duration": 0.7,
+      "versions": 1
+    },
+    {
+      "id": "acid_splash",
+      "prompt": "A glob of corrosive acid splashing on concrete and sizzling, wet splat then a short fizzing hiss, no music",
+      "duration": 1.2,
+      "versions": 1
+    },
+    {
+      "id": "spitter_death",
+      "prompt": "A bloated alien creature dying: a wet gurgling shriek and a burst acid sac splattering, short, no music",
+      "duration": 1.2,
+      "versions": 1
+    },
+    {
+      "id": "spitter_move",
+      "prompt": "A heavy wet alien creature skittering on thin legs over concrete with a sloshing bubbling belly, short, no music",
+      "duration": 1.2,
+      "versions": 1
+    },
+    {
+      "id": "leaper_windup",
+      "prompt": "An alien predator crouching to pounce: a low rising rattling growl and clicking claws scraping concrete, tense, short, no music",
+      "duration": 1.0,
+      "versions": 1
+    },
+    {
+      "id": "leaper_leap",
+      "prompt": "An alien creature launching itself into a jump: a sharp shriek and a fast whoosh, short, no music",
+      "duration": 0.6,
+      "versions": 1
+    },
+    {
+      "id": "leaper_attack",
+      "prompt": "A heavy alien creature landing hard on concrete after a leap and slashing with claws: thud, scrape and a vicious snarl, short, no music",
+      "duration": 0.8,
+      "versions": 1
+    },
+    {
+      "id": "leaper_death",
+      "prompt": "An agile alien predator dying: a high screech cut short and a body thudding down, short, no music",
+      "duration": 1.0,
+      "versions": 1
+    },
+    {
+      "id": "leaper_move",
+      "prompt": "Quick light alien claws clicking and scraping over concrete in short bursts, short, no music",
+      "duration": 1.0,
+      "versions": 1
+    },
+    {
+      "id": "ui_move",
+      "prompt": "A single tiny crisp mechanical click, like a small hard plastic switch, very short and dry, subtle but distinct, no beep, no music",
+      "duration": 0.5,
+      "versions": 1,
+      "_note": "The kept file is the first take of the ui_confirm prompt (the user swapped the two clicks)."
+    },
+    {
+      "id": "ui_confirm",
+      "prompt": "A single small firm mechanical click of a sturdy push button, very short, crisp and dry, a little heavier than a switch, no beep, no music",
+      "duration": 0.5,
+      "versions": 1,
+      "_note": "The kept file is the second take of the ui_move prompt (the user swapped the two clicks)."
+    },
+    {
+      "id": "ui_back",
+      "prompt": "A single small dry mechanical click-clack of a button being released, very short and crisp, slightly lower than a switch, no beep, no music",
+      "duration": 0.5,
+      "versions": 1
+    },
+    {
+      "id": "ui_page",
+      "prompt": "Two quick tiny crisp mechanical clicks like flipping a small hard toggle switch, very short and dry, no swoosh, no beep, no music",
+      "duration": 0.5,
+      "versions": 1
+    },
+    {
+      "id": "ui_buy",
+      "prompt": "An old mechanical cash register: the cha-ching bell and the coin drawer sliding open, short and satisfying, no music, no voice",
+      "duration": 0.8,
+      "versions": 1
+    },
+    {
+      "id": "ui_denied",
+      "prompt": "Access denied buzz on a military terminal, short low double buzz, clearly negative, no music, no voice",
+      "duration": 0.5,
+      "versions": 1
+    },
+    {
+      "id": "hit_alien",
+      "prompt": "A bullet tearing into soft alien flesh: a short wet meaty thwack and squelch, organic, no metal, no ricochet, very short, no music, no voice",
+      "duration": 0.5,
+      "versions": 1
+    },
+    {
+      "id": "hit_wall",
+      "prompt": "A bullet hitting a concrete wall with a small metallic ricochet ping and debris, very short, no music, no voice",
+      "duration": 0.5
+    },
+    {
+      "id": "dry_fire",
+      "prompt": "Empty assault rifle trigger click, dry metallic click of a gun out of ammo, single, close-mic, no music, no voice",
+      "duration": 0.5,
+      "versions": 1
+    },
+    {
+      "id": "weapon_swap",
+      "prompt": "A soldier switching weapons: unclipping one gun with a click, a quick cloth and strap rustle, then racking the charging handle of the other gun with a sharp metallic slide and clack, no music, no voice",
+      "duration": 0.6,
+      "versions": 1
+    },
+    {
+      "id": "grenade_bounce",
+      "prompt": "A metal grenade hitting concrete and bouncing once, a hard clink and roll, no music, no voice",
+      "duration": 0.5,
+      "versions": 1
+    },
+    {
+      "id": "low_ammo",
+      "prompt": "Low ammunition warning on a soldier's suit: two short urgent electronic beeps, no music, no voice",
+      "duration": 0.6,
+      "versions": 1
+    },
+    {
+      "id": "marine_hurt",
+      "prompt": "A tough male soldier grunting in pain as he is hit, short muffled grunt through a helmet, no words",
+      "duration": 0.5
+    },
+    {
+      "id": "marine_death",
+      "prompt": "A soldier's death: a choked cry cut short through a helmet, then a body in armour and gear falling heavily onto concrete, no words",
+      "duration": 1.4
+    },
+    {
+      "id": "heartbeat_loop",
+      "prompt": "Low heavy human heartbeat, slow and muffled, as heard when badly wounded, steady loop, no music, no voice",
+      "duration": 2.0,
+      "loop": true
+    },
+    {
+      "id": "alien_hurt",
+      "prompt": "A small alien creature shrieking in pain when shot, short sharp chittering screech, no music, no voice",
+      "duration": 0.5
+    },
+    {
+      "id": "crawler_dig",
+      "prompt": "An insect-like creature digging fast into packed earth and concrete with claws, frantic scratching and scraping, steady loop, no music, no voice",
+      "duration": 2.0,
+      "loop": true
+    },
+    {
+      "id": "burrow_emerge",
+      "prompt": "A creature bursting up out of the ground: dirt and rubble exploding upward with a wet hiss, no music, no voice",
+      "duration": 1.0,
+      "versions": 1
+    },
+    {
+      "id": "burrow_collapse",
+      "prompt": "A burrow tunnel collapsing: a deep thump and a short rumble of falling dirt and rocks, no music, no voice",
+      "duration": 1.2,
+      "versions": 1
+    },
+    {
+      "id": "shelter_hit",
+      "prompt": "A heavy blow against a concrete wall that cracks and crumbles: a dull thud with small chunks of plaster and rubble falling, no metal, no music, no voice",
+      "duration": 0.6
+    },
+    {
+      "id": "generator_damage",
+      "prompt": "A large power generator being damaged: crackling electrical sparks and an unsteady humming surge, no music, no voice",
+      "duration": 1.0,
+      "versions": 1
+    },
+    {
+      "id": "generator_down",
+      "prompt": "A large power generator failing: the hum winding down in pitch, a final electrical pop and a heavy clunk into silence, no music, no voice",
+      "duration": 2.2,
+      "versions": 1
+    },
+    {
+      "id": "light_flicker",
+      "prompt": "A large outdoor floodlight flickering: buzzing electrical hum cutting in and out with soft clicks, no music, no voice",
+      "duration": 1.0,
+      "versions": 1
+    },
+    {
+      "id": "turret_build",
+      "prompt": "An automated sentry gun being assembled: power drill, bolts tightening, servo motors whirring and a final lock-in clunk, no music, no voice",
+      "duration": 1.6,
+      "versions": 1
+    },
+    {
+      "id": "turret_destroyed",
+      "prompt": "A small automated gun turret exploding: a sharp blast, sparks and scattering metal debris, no music, no voice",
+      "duration": 1.5,
+      "versions": 1
+    },
+    {
+      "id": "night_start",
+      "prompt": "A dark ominous cinematic sting as night falls on a colony under siege: a low brass swell and a deep boom, short, no melody",
+      "duration": 3.0,
+      "versions": 1
+    },
+    {
+      "id": "wave_siren",
+      "prompt": "A single long World War air raid siren, one sustained wailing tone rising and slowly falling, warning of incoming bombers, distant over a town, no music, no voice",
+      "duration": 5.0,
+      "versions": 1
+    },
+    {
+      "id": "horde_horn",
+      "prompt": "A massive deep warning horn blaring across a colony as an alien horde approaches, low and terrifying, no music, no voice",
+      "duration": 3.0,
+      "versions": 1
+    },
+    {
+      "id": "defeat_sting",
+      "prompt": "A bleak dark cinematic defeat sting: a low descending brass and string chord fading into silence, mournful",
+      "duration": 4.0,
+      "versions": 1
+    },
+    {
+      "id": "night_ambience",
+      "prompt": "Clearly audible night ambience at a remote frontier colony: steady wind gusting between metal buildings, a loud constant low hum of machinery and generators, buzzing electric lamps, occasional distant eerie alien shrieks and clicks, tense, seamless loop, no music, no voice",
+      "duration": 20.0,
+      "loop": true
+    },
+    {
+      "id": "day_ambience",
+      "prompt": "Daytime ambience at a small frontier mining colony: distant machinery and generators, muffled work clanks, a faint radio far off, light wind, calm, seamless loop, no voices, no music",
+      "duration": 20.0,
+      "loop": true
+    },
+    {
+      "id": "shove",
+      "prompt": "Heavy rifle stock slamming into a creature, a dull meaty thud with a short grunt of effort and a rattle of gear, close, punchy, no music",
+      "duration": 0.6,
+      "versions": 2
+    },
+    {
+      "id": "mg_brace",
+      "prompt": "Heavy machine gun bipod legs snapping open and locking onto metal floor, a solid mechanical clunk and click, close, short, no music",
+      "duration": 0.7,
+      "versions": 2
+    },
+    {
+      "id": "fire_line",
+      "prompt": "Flamethrower spraying a burst of fuel that ignites along the ground with a whoosh and a roaring flare-up, then crackling, close, no music",
+      "duration": 1.5,
+      "versions": 2
+    },
+    {
+      "id": "ship_landing",
+      "prompt": "Huge cargo spaceship landing: deep rumbling thrusters roaring and slowly powering down, heavy landing gear thudding onto concrete, hydraulic hiss, cinematic, no music",
+      "duration": 6,
+      "versions": 2
+    },
+    {
+      "id": "supply_land",
+      "prompt": "Heavy metal supply crate lowered by a small cargo drone and dropped onto a concrete landing pad at night: short electric drone whine pulling away, a solid metallic thud and rattle as the crate settles, close, no music",
+      "duration": 2.0,
+      "versions": 1
+    },
+    {
+      "id": "supply_pickup",
+      "prompt": "Soldier grabbing and lifting a heavy metal supply crate by its handles: metal handles clanking, crate scraping off concrete, short, close, no voice, no music",
+      "duration": 0.9,
+      "versions": 1
+    },
+    {
+      "id": "supply_drop",
+      "prompt": "Heavy metal supply crate dropped hard onto concrete: loud thud, metallic rattle of the contents, short, close, no music",
+      "duration": 0.8,
+      "versions": 1
+    },
+    {
+      "id": "supply_delivered",
+      "prompt": "Heavy metal supply crate set down at a military shelter door, then a short pleasant two-tone confirmation beep from a terminal, close, no music",
+      "duration": 1.3,
+      "versions": 1
+    },
+    {
+      "id": "colonists_found",
+      "prompt": "A metal door creaking open in an abandoned colony building at night, then hurried relieved footsteps of a few people on concrete, no voices, close, no music",
+      "duration": 2.0,
+      "versions": 1
+    },
+    {
+      "id": "breaker_trip",
+      "prompt": "Electrical breaker tripping with a loud clunk, a spark crackle, and big floodlights powering down with a falling electric hum into silence, outdoors at night, no music",
+      "duration": 2.0,
+      "versions": 1
+    },
+    {
+      "id": "breaker_reset",
+      "prompt": "Heavy electrical breaker lever thrown back on with a clunk, then big floodlights powering up with a rising electric hum and a click, outdoors at night, no music",
+      "duration": 2.0,
+      "versions": 1
+    },
+    {
+      "id": "flare_ignite",
+      "prompt": "A road flare being struck and lit: a sharp scratch, a bright fizzing ignition whoosh, then a sputtering hiss, outdoors at night, no music",
+      "duration": 1.5,
+      "influence": 0.7,
+      "versions": 1
+    },
+    {
+      "id": "flare_burn",
+      "prompt": "A burning road flare: a steady crackling fizz and hiss of a magnesium flare, constant, no music, seamless loop",
+      "duration": 4.0,
+      "loop": true,
+      "influence": 0.7,
+      "versions": 1
+    },
+    {
+      "id": "power_down",
+      "prompt": "A whole base losing power: a heavy electrical clunk, a generator winding down, many big floodlights dying with a falling electric whine into silence, outdoors at night, no music",
+      "duration": 3.0,
+      "influence": 0.6,
+      "versions": 1
+    },
+    {
+      "id": "power_up",
+      "prompt": "A base getting power back: a heavy breaker lever clunk, a generator spinning up, and many big floodlights buzzing back on with a rising electric hum, outdoors at night, no music",
+      "duration": 3.0,
+      "influence": 0.6,
+      "versions": 1
+    },
+    {
+      "id": "generator_explode",
+      "prompt": "A huge industrial power generator exploding outdoors at night: a deep heavy blast, a violent electrical crack and sparks, metal panels tearing and clattering down, then the roar of fuel catching fire, no music, no voice",
+      "duration": 3.5,
+      "influence": 0.6,
+      "versions": 1
+    },
+    {
+      "id": "sparks",
+      "prompt": "Short burst of electrical sparks from a damaged power box: a sharp snapping crackle and fizz, brief arcing, no explosion, no music, no voice",
+      "duration": 0.8
+    },
+    {
+      "id": "fan_hum",
+      "prompt": "Steady whirr of a large industrial roof ventilation fan at night: soft spinning blades, a low motor hum and gentle air rush, constant, no rattling, no music, seamless loop",
+      "duration": 4.0,
+      "loop": true,
+      "influence": 0.7
+    },
+    {
+      "id": "vent_hiss",
+      "prompt": "A short release of steam from a ground vent grate: a soft pressurised hiss that rises and fades, no whistle, no music, no voice",
+      "duration": 1.5
+    },
+    {
+      "id": "windsock_flutter",
+      "prompt": "A fabric windsock flapping hard in a strong wind on an airfield: rapid cloth flutter and snapping, constant, no voices, no music, seamless loop",
+      "duration": 4.0,
+      "loop": true,
+      "influence": 0.7
+    }
+  ]
+}

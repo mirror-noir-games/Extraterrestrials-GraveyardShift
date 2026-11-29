@@ -1,0 +1,540 @@
+fileFormatVersion: 2
+guid: 9233ca37396e1b3f59942f76d7949b52
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8314266700062700553
+    second: terrain_props_2_0
+  - first:
+      213: -8963932626439895763
+    second: terrain_props_2_1
+  - first:
+      213: 5539394962275057463
+    second: terrain_props_2_2
+  - first:
+      213: 8572973910428337206
+    second: terrain_props_2_3
+  - first:
+      213: 7928226237071050519
+    second: terrain_props_2_4
+  - first:
+      213: 6226572844803938173
+    second: terrain_props_2_5
+  - first:
+      213: -600061872822924360
+    second: terrain_props_2_6
+  - first:
+      213: -8686530489883797426
+    second: terrain_props_2_7
+  - first:
+      213: 8917827311211299928
+    second: terrain_props_2_8
+  - first:
+      213: -1582706785068383672
+    second: terrain_props_2_9
+  - first:
+      213: -2513617804115099983
+    second: terrain_props_2_10
+  - first:
+      213: 6300650852047760572
+    second: terrain_props_2_11
+  - first:
+      213: 4974884858501796749
+    second: terrain_props_2_12
+  - first:
+      213: -8487770193655918525
+    second: terrain_props_2_13
+  - first:
+      213: -5909245991521099511
+    second: terrain_props_2_14
+  - first:
+      213: 2894960507420520390
+    second: terrain_props_2_15
+  - first:
+      213: 5619699254231753822
+    second: terrain_props_2_16
+  - first:
+      213: 8161997280416444974
+    second: terrain_props_2_17
+  - first:
+      213: -7329668200239958417
+    second: terrain_props_2_18
+  - first:
+      213: 3108967517168679838
+    second: terrain_props_2_19
+  - first:
+      213: 1862050121166412473
+    second: terrain_props_2_20
+  - first:
+      213: -6285094753987813405
+    second: terrain_props_2_21
+  - first:
+      213: -5439903117715635820
+    second: terrain_props_2_22
+  - first:
+      213: 4783772882710585161
+    second: terrain_props_2_23
+  - first:
+      213: -5655331678055214515
+    second: terrain_props_2_24
+  - first:
+      213: -1842838057323059826
+    second: terrain_props_2_25
+  - first:
+      213: -2041793497709982874
+    second: terrain_props_2_26
+  - first:
+      213: 7066507900929016019
+    second: terrain_props_2_27
+  - first:
+      213: 7140909065671787938
+    second: terrain_props_2_28
+  - first:
+      213: -1944640546571806941
+    second: terrain_props_2_29
+  - first:
+      213: 5983054483900093977
+    second: terrain_props_2_30
+  - first:
+      213: -4187313889637164268
+    second: terrain_props_2_31
+  - first:
+      213: -90169404339980160
+    second: terrain_props_2_32
+  - first:
+      213: -3560948820422989019
+    second: terrain_props_2_33
+  - first:
+      213: -4360681537755283527
+    second: terrain_props_2_34
+  - first:
+      213: -3390211484250436376
+    second: terrain_props_2_35
+  - first:
+      213: 1122914474175539565
+    second: terrain_props_2_36
+  - first:
+      213: 2338323456895299235
+    second: terrain_props_2_37
+  - first:
+      213: -6224013864283278999
+    second: terrain_props_2_38
+  - first:
+      213: -4748491924430761077
+    second: terrain_props_2_39
+  - first:
+      213: -5265701327136896323
+    second: terrain_props_2_40
+  - first:
+      213: -5712598082765697973
+    second: terrain_props_2_41
+  - first:
+      213: -6858156251977554331
+    second: terrain_props_2_42
+  - first:
+      213: -7678559703276829278
+    second: terrain_props_2_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rock_0
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 546
+        width: 51
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfc2baa6d5fffe6e7823e7b278e4aaf2
+      internalID: 347778576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_1
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 561
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b43455c1b8249d58db2b9ef51b11a422
+      internalID: -2142703996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_2
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 544
+        width: 67
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a143b49fa4813bdea9bf59cd2efaebb
+      internalID: 1346932860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_3
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 552
+        width: 52
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f65a55b108a912e5abebb6d9cc7c4a3
+      internalID: -1306513420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_4
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 130
+        width: 51
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e806cd5efaf0b27e81df5b78504ca22
+      internalID: -1619719397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_5
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 145
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad5f04f46c192dab3b6f68f3bdfd86f7
+      internalID: -2000604336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_6
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 136
+        width: 52
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cb1ec73750ecb91dbcb581111f2a282
+      internalID: 868891530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock_7
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 128
+        width: 67
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e896d7f6e628d3190a6a36daaf64844d
+      internalID: -1929054974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hole_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 473
+        width: 119
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e47df05762aead24955a4d915fa3ab0
+      internalID: -1259488586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hole_1
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 453
+        width: 97
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 590a240b06197a8e59f9e87229561413
+      internalID: -1779643622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hole_2
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 57
+        width: 119
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72d22a492428a504babcf73136158292
+      internalID: 965674517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hole_3
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 37
+        width: 97
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47a866ca8254ab83785f375d3450bbeb
+      internalID: 1787665884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 98b2bca132e4e692babe203bd73c9c8c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hole_0: -1259488586
+      hole_1: -1779643622
+      hole_2: 965674517
+      hole_3: 1787665884
+      rock_0: 347778576
+      rock_1: -2142703996
+      rock_2: 1346932860
+      rock_3: -1306513420
+      rock_4: -1619719397
+      rock_5: -2000604336
+      rock_6: 868891530
+      rock_7: -1929054974
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

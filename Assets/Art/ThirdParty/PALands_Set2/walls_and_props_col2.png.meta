@@ -1,0 +1,860 @@
+fileFormatVersion: 2
+guid: 4b4fecd3788627c5e99a26a59830aed9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7969669607577531355
+    second: walls_and_props_col2_0
+  - first:
+      213: 8549164998613992178
+    second: walls_and_props_col2_1
+  - first:
+      213: 3865677699532064839
+    second: walls_and_props_col2_2
+  - first:
+      213: -7597179903211765605
+    second: walls_and_props_col2_3
+  - first:
+      213: 6963463071459150730
+    second: walls_and_props_col2_4
+  - first:
+      213: 3340431813527579882
+    second: walls_and_props_col2_5
+  - first:
+      213: -5256024838773384767
+    second: walls_and_props_col2_6
+  - first:
+      213: 1503186784769255425
+    second: walls_and_props_col2_7
+  - first:
+      213: -7426653727836746053
+    second: walls_and_props_col2_8
+  - first:
+      213: 665198320030732808
+    second: walls_and_props_col2_9
+  - first:
+      213: 5411575045514904609
+    second: walls_and_props_col2_10
+  - first:
+      213: 5618352269816901958
+    second: walls_and_props_col2_11
+  - first:
+      213: 2647678099328370791
+    second: walls_and_props_col2_12
+  - first:
+      213: 5171596499067010443
+    second: walls_and_props_col2_13
+  - first:
+      213: 5888118546269118206
+    second: walls_and_props_col2_14
+  - first:
+      213: -3052301136078681248
+    second: walls_and_props_col2_15
+  - first:
+      213: -5945826033259644514
+    second: walls_and_props_col2_16
+  - first:
+      213: 3733164599433384141
+    second: walls_and_props_col2_17
+  - first:
+      213: 2891286290475761761
+    second: walls_and_props_col2_18
+  - first:
+      213: 6688241940762260539
+    second: walls_and_props_col2_19
+  - first:
+      213: -2842674014088177101
+    second: walls_and_props_col2_20
+  - first:
+      213: 8228401880472120559
+    second: walls_and_props_col2_21
+  - first:
+      213: -276677786515461178
+    second: walls_and_props_col2_22
+  - first:
+      213: 3584998434636259637
+    second: walls_and_props_col2_23
+  - first:
+      213: -1174302758464031300
+    second: walls_and_props_col2_24
+  - first:
+      213: -2695868664653724589
+    second: walls_and_props_col2_25
+  - first:
+      213: -6485490258599862935
+    second: walls_and_props_col2_26
+  - first:
+      213: -1407874440816340034
+    second: walls_and_props_col2_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: walls_and_props_col2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 79
+        width: 161
+        height: 305
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd3b2e07844f99e60800000000000000
+      internalID: 7969669607577531355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walls_and_props_col2_1
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 273
+        width: 66
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f20794554cb4a670800000000000000
+      internalID: 8549164998613992178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walls_and_props_col2_2
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 239
+        width: 88
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74802c0f265a5a530800000000000000
+      internalID: 3865677699532064839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walls_and_props_col2_3
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 323
+        width: 26
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b90835e2125619690800000000000000
+      internalID: -7597179903211765605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walls_and_props_col2_4
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 226
+        width: 161
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8b8fdcf4c033a060800000000000000
+      internalID: 6963463071459150730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walls_and_props_col2_5
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 260
+        width: 26
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeca9b939099b5e20800000000000000
+      internalID: 3340431813527579882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walls_and_props_col2_6
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 127
+        width: 66
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c9584ab149de07b0800000000000000
+      internalID: -5256024838773384767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walls_and_props_col2_7
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 127
+        width: 50
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 108ab31aa646cd410800000000000000
+      internalID: 1503186784769255425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walls_and_props_col2_8
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 95
+        width: 88
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbec57a58c93fe890800000000000000
+      internalID: -7426653727836746053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walls_and_props_col2_9
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 127
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8025e9209524b3900800000000000000
+      internalID: 665198320030732808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walls_and_props_col2_10
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 150
+        width: 65
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 124c84705d6c91b40800000000000000
+      internalID: 5411575045514904609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walls_and_props_col2_11
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 50
+        width: 75
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64132714f9568fd40800000000000000
+      internalID: 5618352269816901958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walls_and_props_col2_12
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 72
+        width: 45
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7688c0e04317eb420800000000000000
+      internalID: 2647678099328370791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walls_and_props_col2_13
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 50
+        width: 75
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8dfa889d9335c740800000000000000
+      internalID: 5171596499067010443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walls_and_props_col2_14
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 54
+        width: 41
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efe92c90f9cc6b150800000000000000
+      internalID: 5888118546269118206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walls_and_props_col2_15
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 54
+        width: 41
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06b428cd94c04a5d0800000000000000
+      internalID: -3052301136078681248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walls_and_props_col2_16
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 63
+        width: 55
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e99f94f99be2c7da0800000000000000
+      internalID: -5945826033259644514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walls_and_props_col2_17
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 63
+        width: 34
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc05a4d8c6ddec330800000000000000
+      internalID: 3733164599433384141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walls_and_props_col2_18
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 79
+        width: 44
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 160c3cfff89ef1820800000000000000
+      internalID: 2891286290475761761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walls_and_props_col2_19
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 15
+        width: 44
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b34f00bfb9861dc50800000000000000
+      internalID: 6688241940762260539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walls_and_props_col2_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 6
+        width: 49
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33a5a0a9b0bcc88d0800000000000000
+      internalID: -2842674014088177101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walls_and_props_col2_21
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 0
+        width: 49
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fec62b21ae7213270800000000000000
+      internalID: 8228401880472120559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walls_and_props_col2_22
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 0
+        width: 50
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cb2181e40b092cf0800000000000000
+      internalID: -276677786515461178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walls_and_props_col2_23
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 49
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53163d8051970c130800000000000000
+      internalID: 3584998434636259637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walls_and_props_col2_24
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 0
+        width: 66
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb57df6ecd904bfe0800000000000000
+      internalID: -1174302758464031300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walls_and_props_col2_25
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 15
+        width: 34
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 354453a9bb9569ad0800000000000000
+      internalID: -2695868664653724589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walls_and_props_col2_26
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 0
+        width: 55
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96d16eda8f8eef5a0800000000000000
+      internalID: -6485490258599862935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walls_and_props_col2_27
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 0
+        width: 34
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb35ac2c7a9367ce0800000000000000
+      internalID: -1407874440816340034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      walls_and_props_col2_0: 7969669607577531355
+      walls_and_props_col2_1: 8549164998613992178
+      walls_and_props_col2_10: 5411575045514904609
+      walls_and_props_col2_11: 5618352269816901958
+      walls_and_props_col2_12: 2647678099328370791
+      walls_and_props_col2_13: 5171596499067010443
+      walls_and_props_col2_14: 5888118546269118206
+      walls_and_props_col2_15: -3052301136078681248
+      walls_and_props_col2_16: -5945826033259644514
+      walls_and_props_col2_17: 3733164599433384141
+      walls_and_props_col2_18: 2891286290475761761
+      walls_and_props_col2_19: 6688241940762260539
+      walls_and_props_col2_2: 3865677699532064839
+      walls_and_props_col2_20: -2842674014088177101
+      walls_and_props_col2_21: 8228401880472120559
+      walls_and_props_col2_22: -276677786515461178
+      walls_and_props_col2_23: 3584998434636259637
+      walls_and_props_col2_24: -1174302758464031300
+      walls_and_props_col2_25: -2695868664653724589
+      walls_and_props_col2_26: -6485490258599862935
+      walls_and_props_col2_27: -1407874440816340034
+      walls_and_props_col2_3: -7597179903211765605
+      walls_and_props_col2_4: 6963463071459150730
+      walls_and_props_col2_5: 3340431813527579882
+      walls_and_props_col2_6: -5256024838773384767
+      walls_and_props_col2_7: 1503186784769255425
+      walls_and_props_col2_8: -7426653727836746053
+      walls_and_props_col2_9: 665198320030732808
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

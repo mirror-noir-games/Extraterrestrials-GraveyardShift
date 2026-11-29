@@ -1,0 +1,158 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3b49b8a1032d0d8c5b17752ab3fe2b81, type: 3}
+  m_Name: NightPacing
+  m_EditorClassIdentifier: Assembly-CSharp::GraveyardShift.Aliens.NightPacing
+  nights:
+  - waves: 0
+    calm: 0.085
+    wave: 0
+    maxAlive: 6
+    expectedAliens: 30
+    hordeFrom: 0
+    horde: 5
+    hordeMaxAlive: 280
+    bruisers: 1
+  - waves: 1
+    calm: 0.08
+    wave: 0.65
+    maxAlive: 14
+    expectedAliens: 60
+    hordeFrom: 0
+    horde: 5
+    hordeMaxAlive: 280
+    bruisers: 1
+  - waves: 1
+    calm: 0.199
+    wave: 0.85
+    maxAlive: 25
+    expectedAliens: 115
+    hordeFrom: 0
+    horde: 5
+    hordeMaxAlive: 280
+    bruisers: 1
+  - waves: 2
+    calm: 0.233
+    wave: 1.05
+    maxAlive: 40
+    expectedAliens: 160
+    hordeFrom: 0
+    horde: 5
+    hordeMaxAlive: 280
+    bruisers: 1
+  - waves: 2
+    calm: 0.329
+    wave: 1.25
+    maxAlive: 55
+    expectedAliens: 240
+    hordeFrom: 0
+    horde: 5
+    hordeMaxAlive: 280
+    bruisers: 1
+  - waves: 3
+    calm: 0.273
+    wave: 1.45
+    maxAlive: 70
+    expectedAliens: 275
+    hordeFrom: 0
+    horde: 5
+    hordeMaxAlive: 280
+    bruisers: 1
+  - waves: 3
+    calm: 0.282
+    wave: 1.65
+    maxAlive: 90
+    expectedAliens: 305
+    hordeFrom: 0
+    horde: 5
+    hordeMaxAlive: 280
+    bruisers: 0.8
+  - waves: 3
+    calm: 0.155
+    wave: 1.85
+    maxAlive: 92
+    expectedAliens: 330
+    hordeFrom: 0
+    horde: 5
+    hordeMaxAlive: 280
+    bruisers: 0.8
+  - waves: 4
+    calm: 0.295
+    wave: 2.05
+    maxAlive: 110
+    expectedAliens: 425
+    hordeFrom: 0
+    horde: 5
+    hordeMaxAlive: 280
+    bruisers: 0.8
+  - waves: 3
+    calm: 0.19
+    wave: 1.55
+    maxAlive: 120
+    expectedAliens: 420
+    hordeFrom: 0.68
+    horde: 1.05
+    hordeMaxAlive: 120
+    bruisers: 0.8
+  quietStart: 0.12
+  waveLength: 0.1
+  jitter: 0.03
+  cunning:
+  - 0
+  - 0.05
+  - 0.15
+  - 0.25
+  - 0.35
+  - 0.45
+  - 0.55
+  - 0.65
+  - 0.8
+  - 1
+  routing:
+    personalities: 8
+    blobCells: 14
+    detour: {x: 0.3, y: 3}
+    alleyCost: 1.5
+    alleyCells: 2
+    streetCells: 6
+    alleyAtZero: 0.4
+    crowd: {x: 0.3, y: 1}
+    crowdCap: 4
+    dangerFromCunning: 0.7
+    turretCost: 2
+    marineCost: 1.5
+    marineCells: 6
+    rush:
+      fromCunning: 0
+      weightThen: 1
+      weightAtFull: 0.35
+    spread:
+      fromCunning: 0
+      weightThen: 0.4
+      weightAtFull: 1
+    flank:
+      fromCunning: 0.5
+      weightThen: 0.3
+      weightAtFull: 1
+    probe:
+      fromCunning: 0.6
+      weightThen: 0.3
+      weightAtFull: 0.8
+    rushDetour: 0.3
+    spreadDetour: 1.6
+    probeDanger: 2.5
+    flankShare: 0.35
+    flankCells: 12
+    flankJitterCells: 3
+    flankSeconds: 40
+    hordeReplanSeconds: 60
+    chaseDetour: 0.3

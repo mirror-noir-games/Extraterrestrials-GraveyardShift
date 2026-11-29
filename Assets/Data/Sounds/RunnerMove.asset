@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ae91f6fe7f0b029fbab78f5818cac1b, type: 3}
+  m_Name: RunnerMove
+  m_EditorClassIdentifier: Assembly-CSharp::GraveyardShift.Sound.SoundEffect
+  clips:
+  - {fileID: 8300000, guid: 5daae8ad73020f91aa8ebff8d00220f8, type: 3}
+  - {fileID: 8300000, guid: a3be5702b968c18ba8194f8e116c8667, type: 3}
+  volume: 0.825
+  pitchVariance: 0.12
+  maxVoices: 4
+  minInterval: 0.12
+  falloff: 1
+  range: 15

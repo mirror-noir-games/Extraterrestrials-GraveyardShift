@@ -1,0 +1,95 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1444bbc8e2de0104b4c833638a45548, type: 3}
+  m_Name: SoundLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::GraveyardShift.Sound.SoundLibrary
+  reload: {fileID: 11400000, guid: faf5ca69c1b9f2fb08a084cfc3ec040e, type: 2}
+  grenadeLaunch: {fileID: 11400000, guid: 126679b1f0fcee38fa765e51eb441aee, type: 2}
+  explosion: {fileID: 11400000, guid: cc852974f6517eb88955a66a7e2d16c6, type: 2}
+  turretShot: {fileID: 11400000, guid: b5f015dbc134d18ecb9e079e3cf0fc82, type: 2}
+  alienCall: {fileID: 11400000, guid: ff79efc2baab665208c9b2193de9a138, type: 2}
+  alienCallInterval: {x: 7, y: 18}
+  generatorHum: {fileID: 11400000, guid: fc58584f092945501ad32087c3fa74d3, type: 2}
+  swarm: {fileID: 11400000, guid: 68e66ae86bc8033ddaa4827e21f1aee4, type: 2}
+  swarmFullCount: 20
+  fire: {fileID: 11400000, guid: 079d8d944fe116e9199560e369360b8d, type: 2}
+  alarmHelp: {fileID: 11400000, guid: 31ea8b1931d03c58099671199f16e7ee, type: 2}
+  alarmStructure: {fileID: 11400000, guid: 08e79328bffef74a68a85f0ea3943b75, type: 2}
+  alarmAbduction: {fileID: 11400000, guid: 902576eae783841eaa4c14182f27056e, type: 2}
+  victorySting: {fileID: 11400000, guid: c18d3a5cbf34313808df30698ae48c43, type: 2}
+  roll: {fileID: 11400000, guid: 3d9f86184aed567b8986f0351c7f1509, type: 2}
+  shove: {fileID: 11400000, guid: cccd1ec0b94e13991ba4965325361a78, type: 2}
+  brace: {fileID: 11400000, guid: 92fec9f554d625078833284c95740dc7, type: 2}
+  fireLine: {fileID: 11400000, guid: f6de1a2cfa9400e32bfb4357257c480b, type: 2}
+  shipLanding: {fileID: 11400000, guid: 6bfedbb13c557a28cbfc0a539bce196f, type: 2}
+  alarmStructureCooldown: 8
+  uiMove: {fileID: 11400000, guid: 37104d3aec8bfb1aab96ef1413add8dc, type: 2}
+  uiConfirm: {fileID: 11400000, guid: 1c5e9f6915220ad53b95daa7a763ea7f, type: 2}
+  uiBack: {fileID: 11400000, guid: 5ed60efdf20698df7bf0b6462cd48df2, type: 2}
+  uiPage: {fileID: 11400000, guid: fcf35314beb1f70bb91f7c9a80ca00c0, type: 2}
+  uiBuy: {fileID: 11400000, guid: 0379f078f40a6fd7ebe044180a3af9b7, type: 2}
+  uiDenied: {fileID: 11400000, guid: 91852045c9a0c36369699e41b28e77db, type: 2}
+  hitAlien: {fileID: 11400000, guid: b1c137090e6c0cb2181d4a29d99b9402, type: 2}
+  hitWall: {fileID: 11400000, guid: d6467b5af6aee306b85ecdac5dde39b1, type: 2}
+  dryFire: {fileID: 11400000, guid: 6db63c3ba8505359ca61e584ee4de661, type: 2}
+  weaponSwap: {fileID: 11400000, guid: 4273a9bc06fd9fefba0f2d0adc535962, type: 2}
+  grenadeBounce: {fileID: 11400000, guid: 1bb167d407d0cc4f793f4a9a47a80fba, type: 2}
+  lowAmmo: {fileID: 11400000, guid: 99e15d06b1818b76f91429a371bd34fd, type: 2}
+  lowAmmoAt: 300
+  marineHurt: {fileID: 11400000, guid: 32a584e0cc5552555b04675e84c8e56e, type: 2}
+  marineDeath: {fileID: 11400000, guid: c46239859575665eabd20f527fa53d98, type: 2}
+  heartbeat: {fileID: 11400000, guid: 62d94a118afd65e08adb08137c69e4ab, type: 2}
+  heartbeatBelow: 0.3
+  alienHurt: {fileID: 11400000, guid: a7fd1479e3815d64bae37a5854c06a93, type: 2}
+  crawlerDig: {fileID: 11400000, guid: 8fe08b3966fe0c1d9a74fe9bc634a7fd, type: 2}
+  burrowEmerge: {fileID: 11400000, guid: c005abc6b4e0b91968caa6ea32b134db, type: 2}
+  burrowCollapse: {fileID: 11400000, guid: 261667694786147328f8958beaea730a, type: 2}
+  shelterHit: {fileID: 11400000, guid: a4d96a76877b3ef44a3e9f84ddd9fbdd, type: 2}
+  generatorDamage: {fileID: 11400000, guid: c716900879a1591d39d0980b55121af8, type: 2}
+  generatorDown: {fileID: 11400000, guid: f7e2550834211365d82f5b69c24bf2a4, type: 2}
+  generatorExplode: {fileID: 11400000, guid: 700f74cc8b208e7f08eef2f28251c72f, type: 2}
+  lightFlicker: {fileID: 11400000, guid: 67347b797d38b834da72ab9fdea1b996, type: 2}
+  turretBuild: {fileID: 11400000, guid: 60879cc8c876477139321a177bf026be, type: 2}
+  turretDestroyed: {fileID: 11400000, guid: f3e7ba18b6ca896e89d8dec0f89e6d7f, type: 2}
+  supplyLand: {fileID: 11400000, guid: f0438bbdacb96adf8979262c0855a8b8, type: 2}
+  supplyPickup: {fileID: 11400000, guid: 89a2e260363fd7c00a406f82da3f24c8, type: 2}
+  supplyDrop: {fileID: 11400000, guid: 56e03fdb6ace8789e872f4bb1dd3049f, type: 2}
+  supplyDelivered: {fileID: 11400000, guid: fcf27937e7c7c8284aa75eff3ded2b70, type: 2}
+  colonistsFound: {fileID: 11400000, guid: f5f4ed89f7ebc243e945f6003b066a3e, type: 2}
+  breakerTrip: {fileID: 11400000, guid: 6a4b8970541c53ee9b1ad17f4d0661ef, type: 2}
+  breakerReset: {fileID: 11400000, guid: 015eac54a1650156f847937039d7ca08, type: 2}
+  flareIgnite: {fileID: 11400000, guid: d8ba7f479602f7f49b0813c66cdc35f2, type: 2}
+  flareBurn: {fileID: 11400000, guid: 2860f7579aeaf34c29b9adbea1526dc9, type: 2}
+  powerDown: {fileID: 11400000, guid: a7fafc75aa645ad2da1e1f929480b4e6, type: 2}
+  powerUp: {fileID: 11400000, guid: 6d0b0ed2a9dd9e7948076fa620bb4d2e, type: 2}
+  sparks: {fileID: 11400000, guid: 37df66e829e978bf88b07cac7604298e, type: 2}
+  fanHum: {fileID: 11400000, guid: 54178f0e72b0c49bea97dc096971d5d5, type: 2}
+  ventHiss: {fileID: 11400000, guid: affaff5e1c87660e5999dede7f7bab04, type: 2}
+  windsockFlutter: {fileID: 11400000, guid: 54347548fc9ae351790bbb5eab7da6e0, type: 2}
+  nightStart: {fileID: 11400000, guid: 486bf87b9c08caf16b35f076ce77a6dd, type: 2}
+  waveSiren: {fileID: 11400000, guid: b18faa5049928e4aab279e67464b2c15, type: 2}
+  hordeHorn: {fileID: 11400000, guid: e66bdfcd16308e305a458f0b60d74755, type: 2}
+  defeatSting: {fileID: 11400000, guid: 5e94e63ddb5379d81831423103ea13c9, type: 2}
+  nightAmbience: {fileID: 11400000, guid: 57f9bb5ba38b3f9348df834609b54de9, type: 2}
+  dayAmbience: {fileID: 11400000, guid: 7bf34f85c9725643a90418c779ef0e4d, type: 2}
+  dayMusic: {fileID: 8300000, guid: c94ad32450ec98089b6cc3a4f7971722, type: 3}
+  nightTense: {fileID: 8300000, guid: 6e1a432fca4837036a31b664dff20600, type: 3}
+  nightCombat: {fileID: 8300000, guid: 6d28139e2846afffbaf56330d87c6dd0, type: 3}
+  nightIntense: {fileID: 8300000, guid: 9e027cd82be20f34bb7235fefa100464, type: 3}
+  titleMusic: {fileID: 8300000, guid: 84e23741d7ba127d1be33ade73b587ad, type: 3}
+  gameOverMusic: {fileID: 8300000, guid: 6e16bd5bdae7460ef9fc0cc36a4a9ca7, type: 3}
+  evacuationMusic: {fileID: 8300000, guid: 513ae5fb31b7236cbad8310420337dff, type: 3}
+  musicVolume: 0.42
+  combatAt: 8
+  quietBelow: 4
+  intenseAt: 30
+  calmBelow: 18

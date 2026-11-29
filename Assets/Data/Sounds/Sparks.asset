@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ae91f6fe7f0b029fbab78f5818cac1b, type: 3}
+  m_Name: Sparks
+  m_EditorClassIdentifier: Assembly-CSharp::GraveyardShift.Sound.SoundEffect
+  clips:
+  - {fileID: 8300000, guid: 7bc89ba2156ace5bc834057bd5a6b988, type: 3}
+  - {fileID: 8300000, guid: dc391ae666e6faebc9010db897a4a48d, type: 3}
+  volume: 0.4
+  pitchVariance: 0.1
+  maxVoices: 3
+  minInterval: 0.15
+  falloff: 1
+  range: 15

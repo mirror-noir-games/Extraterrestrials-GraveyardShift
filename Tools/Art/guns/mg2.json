@@ -1,0 +1,25 @@
+{
+  "description": "Pixel art game sprite of a single weapon lying flat, pointing right, centred, crisp dark outline, bright clean readable silhouette with light metal highlights, gritty military sci-fi, no hands, no person, no background. A heavy belt-fed machine gun: bulky grey gunmetal receiver, a big olive green ammo box under it with a brass cartridge belt, a long thick barrel inside a perforated cooling jacket with round holes, a carry handle on top, a flash hider at the right, a short stock at the left.",
+  "image_size": {
+    "width": 28,
+    "height": 16
+  },
+  "no_background": true,
+  "seed": 9320,
+  "style_image": {
+    "image": {
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABgAAAAQCAYAAAAMJL+VAAABCklEQVR4nGNkZWVhoCVgoqnpDKMWEAFG44AgICYT/O9avQ9D8NiBIwxWDjY4Na3oLmA4d+oSI9gCbk7O/31FgSgK0luXMRT6WDHcFxLH0PzkzHKGDVNnM+yexwkXY2bnANN/f/5g+Pr9O4OohDiqD25cfIBiCMhwEFB89xLsWlQgC3IUAxMbJ8O/X98ZnLWU4DIsfJwM6/afYZASE2J4/eIlAyOoqAD5IM3ZEK7o4ddfIEWMMPG9V54wXHrwiBEUXAwMDIzYghGND1cD9sHX79/BmkEGf/vHzLDj4BmwAm4OiLfvvnzNgMdwFAPRATyIrn/+CzcYBvSVJRmuvPgAcwBZABxEtAQ0z8kAmL1WslnnwpcAAAAASUVORK5CYII="
+    },
+    "size": {
+      "width": 24,
+      "height": 16
+    },
+    "usage_description": "pixel art style: outline, shading, detail level and pixel scale only, not the subject"
+  },
+  "style_options": {
+    "color_palette": false,
+    "outline": true,
+    "detail": true,
+    "shading": true
+  }
+}

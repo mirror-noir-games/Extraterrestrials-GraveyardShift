@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512">
+  <!-- Mirror Noir Games studio mark: the M of Mirror on a horizon, its wrong reflection the N of Noir (flipped, fading). -->
+  <defs>
+    <linearGradient id="fade" x1="0" y1="62" x2="0" y2="94" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#DBE6F2" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#DBE6F2" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <polyline points="22,54 22,16 50,42 78,16 78,54" fill="none" stroke="#DBE6F2" stroke-width="4.5" stroke-linejoin="miter"/>
+  <line x1="12" y1="58" x2="88" y2="58" stroke="#DBE6F2" stroke-width="1.2"/>
+  <polyline points="22,62 22,94 78,62 78,94" fill="none" stroke="url(#fade)" stroke-width="4.5" stroke-linejoin="miter"/>
+</svg>

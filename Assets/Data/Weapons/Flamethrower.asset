@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e7b4505cce0f57977a655b7cca828625, type: 3}
+  m_Name: Flamethrower
+  m_EditorClassIdentifier: Assembly-CSharp::GraveyardShift.Combat.WeaponData
+  id: flamer
+  displayName: Flamethrower
+  icon: {fileID: 21300000, guid: 4c58a2ee861865f8c97b08c6e474e654, type: 3}
+  roundsPerSecond: 18
+  damage: 6
+  magazineSize: 150
+  reloadSeconds: 2.5
+  spreadDegrees: 22
+  projectileSpeed: 8
+  range: 5.5
+  pellets: 3
+  ammoPerShot: 1
+  projectileSprite: {fileID: 21300000, guid: 91c5953330aa4d351ad79384deb0531f, type: 3}
+  pierce: 3
+  startScale: 0.2
+  endScale: 0.7
+  fadeOut: 1
+  spinUpSeconds: 0
+  spinUpStartFraction: 0.35
+  moveSpeedWhileFiring: 1
+  heldSprite: {fileID: 21300000, guid: 487a4c34906ae2808b4f391dff3c8bb7, type: 3}
+  heldMuzzle: {x: 1.3125, y: 0.15625}
+  muzzleFlashes: []
+  flashStyle: 0
+  flashLightRadius: 0
+  flashLightIntensity: 0
+  fireSound: {fileID: 0}
+  fireLoop: {fileID: 11400000, guid: c8ec0e9ed5d9e9f9caee979ce8ba560b, type: 2}
+  price: 350
+  upgradeCost: 120
+  specialCost: 200
+  buyDay: 5
+  specialDay: 5
+  upgradeDamage: 1.25
+  upgradeMagazine: 1.5
+  special: 4
+  specialName: fire line and sticky fuel
+  grenadeDamage: 70
+  grenadeRadius: 2.5
+  grenadeCooldown: 3
+  grenadeAmmo: 10
+  knockback: 3
+  specialPierce: 2
+  braceRate: 1.4
+  braceSpread: 0.3
+  burnDamagePerSecond: 12
+  burnSeconds: 3
+  fireLineLength: 4.5
+  fireLineSeconds: 6
+  fireLineBurn: 16
+  fireLineAmmo: 40
+  fireLineCooldown: 8

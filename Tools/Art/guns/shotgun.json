@@ -1,0 +1,9 @@
+{
+  "description": "Pixel art game sprite of a single weapon seen from directly above (true top-down, bird's-eye), lying flat, pointing right, centred, crisp single-colour dark outline, clear readable silhouette, gritty military sci-fi, no hands, no person, no background. A pump-action combat shotgun: wide thick barrel with a tube magazine running beside it, a ribbed brown wooden pump grip, a dark steel receiver with a red shell loaded on the side, a short brown wooden stock at the left, a flared muzzle at the right.",
+  "image_size": {
+    "width": 24,
+    "height": 16
+  },
+  "no_background": true,
+  "seed": 9301
+}

@@ -1,0 +1,546 @@
+{
+ "_note": "Roof features of each building and colony prop sprite, in sprite pixels from the bottom-left (measured by eye, 2026-11-13). fans: [x, y, radius], animated by Tools/Art/fan_frames.py (on the roofs only the big warehouse fan and the generator's: the rest looked wrong spinning, Colony Dressing review 2026-11-13); smoke: chimney and exhaust tops; beacons: antenna and dish tips that get a red blinking light. Windows and small indicator lights are found from their colours (Tools/Art/building_glow.py). amber: an amber blinking light (vehicles); sparks: where sparks spit while the generator is hurt. A prop variant (prop_<kind>_<n>) has its own entry where it differs; otherwise the kind's entry applies.",
+ "buildings": {
+  "bld_barracks_08_01": {
+   "fans": [],
+   "smoke": [],
+   "beacons": [
+    [
+     134,
+     46
+    ]
+   ]
+  },
+  "bld_barracks_08_02": {
+   "fans": [],
+   "smoke": [],
+   "beacons": []
+  },
+  "bld_barracks_08_03": {
+   "fans": [],
+   "smoke": [],
+   "beacons": [
+    [
+     137,
+     66
+    ]
+   ]
+  },
+  "bld_barracks_08_04": {
+   "fans": [],
+   "smoke": [],
+   "beacons": [
+    [
+     143,
+     66
+    ]
+   ]
+  },
+  "bld_barracks_11_02": {
+   "fans": [],
+   "smoke": [],
+   "beacons": [
+    [
+     140,
+     74
+    ]
+   ]
+  },
+  "bld_barracks_11_03": {
+   "fans": [],
+   "smoke": [],
+   "beacons": []
+  },
+  "bld_barracks_11_04": {
+   "fans": [],
+   "smoke": [
+    [
+     24,
+     82
+    ],
+    [
+     36,
+     80
+    ],
+    [
+     45,
+     78
+    ]
+   ],
+   "beacons": [
+    [
+     147,
+     66
+    ]
+   ]
+  },
+  "bld_comms_13_01": {
+   "fans": [],
+   "smoke": [],
+   "beacons": [
+    [
+     62,
+     82
+    ],
+    [
+     75,
+     80
+    ]
+   ]
+  },
+  "bld_comms_13_02": {
+   "fans": [],
+   "smoke": [],
+   "beacons": [
+    [
+     65,
+     64
+    ]
+   ]
+  },
+  "bld_comms_13_03": {
+   "fans": [],
+   "smoke": [],
+   "beacons": [
+    [
+     72,
+     82
+    ],
+    [
+     82,
+     78
+    ]
+   ]
+  },
+  "bld_comms_13_04": {
+   "fans": [],
+   "smoke": [],
+   "beacons": [
+    [
+     82,
+     84
+    ]
+   ]
+  },
+  "bld_comms_19_01": {
+   "fans": [],
+   "smoke": [],
+   "beacons": [
+    [
+     67,
+     92
+    ]
+   ]
+  },
+  "bld_comms_19_02": {
+   "fans": [],
+   "smoke": [],
+   "beacons": [
+    [
+     13,
+     84
+    ],
+    [
+     30,
+     84
+    ]
+   ]
+  },
+  "bld_comms_19_03": {
+   "fans": [],
+   "smoke": [],
+   "beacons": [
+    [
+     58,
+     88
+    ]
+   ]
+  },
+  "bld_comms_19_04": {
+   "fans": [],
+   "smoke": [],
+   "beacons": [
+    [
+     64,
+     88
+    ]
+   ]
+  },
+  "bld_messhall_01_01": {
+   "fans": [],
+   "smoke": [
+    [
+     28,
+     104
+    ]
+   ],
+   "beacons": [
+    [
+     93,
+     88
+    ]
+   ]
+  },
+  "bld_messhall_01_02": {
+   "fans": [],
+   "smoke": [],
+   "beacons": []
+  },
+  "bld_messhall_01_03": {
+   "fans": [],
+   "smoke": [
+    [
+     22,
+     102
+    ]
+   ],
+   "beacons": []
+  },
+  "bld_messhall_01_04": {
+   "fans": [],
+   "smoke": [],
+   "beacons": []
+  },
+  "bld_messhall_04_01": {
+   "fans": [],
+   "smoke": [
+    [
+     20,
+     92
+    ]
+   ],
+   "beacons": []
+  },
+  "bld_messhall_04_02": {
+   "fans": [],
+   "smoke": [],
+   "beacons": []
+  },
+  "bld_messhall_04_03": {
+   "fans": [],
+   "smoke": [
+    [
+     82,
+     80
+    ],
+    [
+     14,
+     92
+    ],
+    [
+     24,
+     92
+    ]
+   ],
+   "beacons": []
+  },
+  "bld_messhall_04_04": {
+   "fans": [],
+   "smoke": [
+    [
+     22,
+     88
+    ]
+   ],
+   "beacons": []
+  },
+  "bld_workshop_02_01": {
+   "fans": [],
+   "smoke": [
+    [
+     18,
+     82
+    ]
+   ],
+   "beacons": []
+  },
+  "bld_workshop_02_02": {
+   "fans": [],
+   "smoke": [
+    [
+     98,
+     82
+    ]
+   ],
+   "beacons": []
+  },
+  "bld_workshop_02_03": {
+   "fans": [],
+   "smoke": [
+    [
+     73,
+     82
+    ]
+   ],
+   "beacons": []
+  },
+  "bld_workshop_02_04": {
+   "fans": [],
+   "smoke": [
+    [
+     19,
+     84
+    ],
+    [
+     30,
+     84
+    ],
+    [
+     40,
+     84
+    ],
+    [
+     107,
+     46
+    ]
+   ],
+   "beacons": []
+  },
+  "bld_workshop_14_01": {
+   "fans": [],
+   "smoke": [],
+   "beacons": []
+  },
+  "bld_workshop_14_02": {
+   "fans": [],
+   "smoke": [
+    [
+     87,
+     84
+    ]
+   ],
+   "beacons": []
+  },
+  "bld_workshop_14_03": {
+   "fans": [],
+   "smoke": [
+    [
+     25,
+     84
+    ]
+   ],
+   "beacons": []
+  },
+  "bld_workshop_14_04": {
+   "fans": [],
+   "smoke": [
+    [
+     25,
+     85
+    ]
+   ],
+   "beacons": []
+  },
+  "bld_warehouse_07": {
+   "fans": [
+    [
+     140,
+     76,
+     12
+    ]
+   ],
+   "smoke": [],
+   "beacons": []
+  },
+  "bld_warehouse_07_a": {
+   "fans": [],
+   "smoke": [],
+   "beacons": []
+  },
+  "bld_warehouse_07_b": {
+   "fans": [],
+   "smoke": [],
+   "beacons": []
+  },
+  "bld_warehouse_09": {
+   "fans": [],
+   "smoke": [],
+   "beacons": []
+  },
+  "bld_warehouse_09_a": {
+   "fans": [],
+   "smoke": [],
+   "beacons": []
+  },
+  "bld_warehouse_09_b": {
+   "fans": [],
+   "smoke": [],
+   "beacons": [
+    [
+     161,
+     107
+    ],
+    [
+     160,
+     60
+    ]
+   ]
+  },
+  "bld_machine_02": {
+   "fans": [],
+   "smoke": [
+    [
+     44,
+     50
+    ],
+    [
+     56,
+     50
+    ]
+   ],
+   "beacons": []
+  },
+  "bld_machine_03": {
+   "fans": [],
+   "smoke": [
+    [
+     50,
+     46
+    ],
+    [
+     58,
+     46
+    ]
+   ],
+   "beacons": []
+  },
+  "bld_machine_05": {
+   "fans": [],
+   "smoke": [
+    [
+     47,
+     40
+    ],
+    [
+     56,
+     40
+    ]
+   ],
+   "beacons": []
+  },
+  "bld_machine_06": {
+   "fans": [],
+   "smoke": [
+    [
+     49,
+     38
+    ],
+    [
+     56,
+     38
+    ]
+   ],
+   "beacons": []
+  },
+  "bld_machine_08": {
+   "fans": [],
+   "smoke": [
+    [
+     48,
+     50
+    ],
+    [
+     57,
+     50
+    ]
+   ],
+   "beacons": []
+  },
+  "generator": {
+   "fans": [
+    [
+     39,
+     36,
+     12
+    ]
+   ],
+   "smoke": [
+    [
+     60,
+     50
+    ],
+    [
+     72,
+     52
+    ]
+   ],
+   "beacons": []
+  },
+  "prop_drone": {
+   "fans": [],
+   "smoke": [],
+   "beacons": [
+    [
+     16,
+     17
+    ]
+   ]
+  },
+  "prop_hauler": {
+   "fans": [],
+   "smoke": [],
+   "beacons": [],
+   "amber": [
+    [
+     8,
+     27
+    ]
+   ]
+  },
+  "prop_junction": {
+   "fans": [],
+   "smoke": [],
+   "beacons": [],
+   "sparks": [
+    [
+     14,
+     15
+    ]
+   ]
+  },
+  "prop_weather_1": {
+   "fans": [
+    [
+     15,
+     21,
+     14
+    ]
+   ],
+   "smoke": [],
+   "beacons": []
+  },
+  "prop_weather_2": {
+   "fans": [
+    [
+     16,
+     16,
+     13
+    ]
+   ],
+   "smoke": [],
+   "beacons": []
+  },
+  "prop_weather_3": {
+   "fans": [
+    [
+     13,
+     20,
+     12
+    ]
+   ],
+   "smoke": [],
+   "beacons": []
+  },
+  "prop_weather_4": {
+   "fans": [
+    [
+     21,
+     14,
+     13
+    ]
+   ],
+   "smoke": [],
+   "beacons": []
+  }
+ }
+}

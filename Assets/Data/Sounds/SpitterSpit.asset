@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ae91f6fe7f0b029fbab78f5818cac1b, type: 3}
+  m_Name: SpitterSpit
+  m_EditorClassIdentifier: Assembly-CSharp::GraveyardShift.Sound.SoundEffect
+  clips:
+  - {fileID: 8300000, guid: a78f8820b61ec7f82a4b3586a402ce68, type: 3}
+  volume: 0.65
+  pitchVariance: 0.1
+  maxVoices: 4
+  minInterval: 0.05
+  falloff: 0.6

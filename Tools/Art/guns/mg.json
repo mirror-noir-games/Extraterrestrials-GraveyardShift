@@ -1,0 +1,9 @@
+{
+  "description": "Pixel art game sprite of a single weapon seen from directly above (true top-down, bird's-eye), lying flat, pointing right, centred, crisp single-colour dark outline, clear readable silhouette, gritty military sci-fi, no hands, no person, no background. A heavy belt-fed machine gun: bulky dark gunmetal receiver, a big olive ammo box on one side with a brass cartridge belt feeding in, a long thick barrel inside a perforated cooling jacket with round holes, a carry handle on top, a flash hider at the right, a short stock at the left.",
+  "image_size": {
+    "width": 28,
+    "height": 16
+  },
+  "no_background": true,
+  "seed": 9302
+}

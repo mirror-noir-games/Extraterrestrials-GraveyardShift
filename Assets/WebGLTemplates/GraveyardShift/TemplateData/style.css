@@ -1,0 +1,28 @@
+body { padding: 0; margin: 0 }
+#unity-container { position: absolute }
+#unity-container.unity-desktop { left: 50%; top: 50%; transform: translate(-50%, -50%) }
+#unity-container.unity-mobile { position: fixed; width: 100%; height: 100% }
+.unity-mobile #unity-fullscreen-container { width: 100%; height: 100% }
+#unity-fullscreen-container { position: relative; }
+#unity-canvas { position: absolute; width: 100%; height: 100%; background: {{{ BACKGROUND_COLOR }}} }
+#unity-loading-container { position: absolute; width: 100%; height: 100%; backdrop-filter: blur(5px); display: none; }
+#unity-loading-bar { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); }
+#unity-logo { width: 154px; height: 130px; background: url('unity-logo-{{{ SPLASH_SCREEN_STYLE.toLowerCase() }}}.png') no-repeat center }
+#unity-progress-bar-empty { width: 141px; height: 18px; margin-top: 10px; margin-left: 6.5px; background: url('progress-bar-empty-{{{ SPLASH_SCREEN_STYLE.toLowerCase() }}}.png') no-repeat center }
+#unity-progress-bar-full { width: 0%; height: 18px; margin-top: 10px; background: url('progress-bar-full-{{{ SPLASH_SCREEN_STYLE.toLowerCase() }}}.png') no-repeat center }
+#unity-footer { position: relative }
+.unity-mobile #unity-footer { display: none }
+#unity-logo-title-footer { float:left; width: 102px; height: 38px; background: url('unity-logo-title-footer.png') no-repeat center }
+#unity-build-title { float: right; margin-right: 10px; line-height: 38px; font-family: arial; font-size: 18px }
+#unity-fullscreen-button { cursor:pointer; float: right; width: 38px; height: 38px; background: url('fullscreen-button.png') no-repeat center }
+#unity-warning { position: absolute; left: 50%; top: 5%; transform: translate(-50%); background: white; padding: 10px; display: none }
+
+/* Graveyard Shift: the "graphics reset" screen over the canvas when the WebGL context is lost. */
+#gs-context-lost { position: absolute; left: 0; top: 0; right: 0; bottom: 0; z-index: 10; display: flex; align-items: center; justify-content: center; background: #101418; color: #d9e6e0; font-family: monospace; text-align: center }
+#gs-context-lost[hidden] { display: none }
+#gs-context-lost .gs-box { max-width: 640px; padding: 24px 32px; border: 4px solid #3c4a52; background: #1b2227 }
+#gs-context-lost h1 { margin: 0 0 16px; color: #f2bf66; font-size: 28px; letter-spacing: 2px }
+#gs-context-lost p { margin: 0 0 12px; font-size: 16px; line-height: 1.5 }
+#gs-context-lost .gs-hint { margin: 12px 0 0; color: #99a8a8; font-size: 13px }
+#gs-reload { margin-top: 8px; padding: 10px 32px; font: bold 18px monospace; color: #101418; background: #f2bf66; border: none; cursor: pointer }
+#gs-reload:focus { outline: 3px solid #d9e6e0; outline-offset: 2px }

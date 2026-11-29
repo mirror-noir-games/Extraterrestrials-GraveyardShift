@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8f217c1168481d62bc374e96afee02a, type: 3}
+  m_Name: Runner
+  m_EditorClassIdentifier: Assembly-CSharp::GraveyardShift.Aliens.AlienData
+  maxHealth: 20
+  moveSpeed: 4.2
+  speedVariance: 0.15
+  acceleration: 20
+  damage: 8
+  buildingDamage: 0.333
+  attackRange: 0.3
+  attackCooldown: 0.8
+  aggroRange: 10
+  targetsStructures: 0
+  nearerBuilding: 1
+  provokeDamage: 0
+  provokeWindow: 4
+  provokeRange: 0
+  provokeSeconds: 6
+  routeVariety: 0.8
+  alleyPreference: -0.6
+  escortKind: {fileID: 0}
+  escortFromNight: 5
+  escortCount: 4
+  escortMaxCount: 8
+  escortGap: 0.35
+  snatcher: 0
+  digs: 0
+  grabSound: {fileID: 0}
+  firstSightingHint: 
+  special: 0
+  specialRange: 7
+  windup: 0.6
+  specialCooldown: 3
+  specialDamage: 15
+  specialSpeed: 7
+  leapHitRadius: 0.8
+  recover: 0.8
+  puddleRadius: 0.9
+  puddleSeconds: 3
+  puddleDamagePerSecond: 12
+  globSprite: {fileID: 0}
+  puddleSprite: {fileID: 0}
+  windupSound: {fileID: 0}
+  specialSound: {fileID: 0}
+  splashSound: {fileID: 0}
+  attackSound: {fileID: 11400000, guid: 556c92715f13436e385fa335750bc2b7, type: 2}
+  deathSound: {fileID: 11400000, guid: 37f9defed982b5b15b454f2f59920a7d, type: 2}
+  moveSound: {fileID: 11400000, guid: efc16b22ee0382da9b71daa5ea7681bf, type: 2}
+  moveSoundInterval: {x: 2.5, y: 6}

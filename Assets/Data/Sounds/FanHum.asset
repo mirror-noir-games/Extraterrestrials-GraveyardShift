@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ae91f6fe7f0b029fbab78f5818cac1b, type: 3}
+  m_Name: FanHum
+  m_EditorClassIdentifier: Assembly-CSharp::GraveyardShift.Sound.SoundEffect
+  clips:
+  - {fileID: 8300000, guid: 9b600e10dde1352819c978a223d0b868, type: 3}
+  - {fileID: 8300000, guid: 4960f57845540ed9da5219b803b4da55, type: 3}
+  volume: 0.4
+  pitchVariance: 0
+  maxVoices: 6
+  minInterval: 0
+  falloff: 1
+  range: 15

@@ -1,0 +1,2139 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cca352309a76f18fd8c4b9655e46f543, type: 3}
+  m_Name: VoiceLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::GraveyardShift.Sound.VoiceLibrary
+  lines:
+  - id: n_start_1
+    group: n_start
+    text: Night shift's on. Eyes on the fence.
+    clips:
+    - {fileID: 8300000, guid: 3a1326b75530daa1582da0295a4b1030, type: 3}
+    - {fileID: 8300000, guid: 993437ff75c834a2589472463ef0904e, type: 3}
+    - {fileID: 8300000, guid: 29c6f2543eecb9a77ad042be41859f9a, type: 3}
+    - {fileID: 8300000, guid: f041e8bdadb3c72329e81745cdab31e9, type: 3}
+    - {fileID: 8300000, guid: 679395addbdb1531799f09fa79e39ed5, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_start_2
+    group: n_start
+    text: Here we go. Gates are locked.
+    clips:
+    - {fileID: 8300000, guid: f4274896183614b1696091fdc0523b1d, type: 3}
+    - {fileID: 8300000, guid: 077f3018332f417b5bee129e5e29bf54, type: 3}
+    - {fileID: 8300000, guid: 54afc879182d4c33baca248ff02781b9, type: 3}
+    - {fileID: 8300000, guid: d7be6953ef4a7e6eea1a83e3fa93efd3, type: 3}
+    - {fileID: 8300000, guid: 5de286e40feca40dfafc838f9fb413ce, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_start_3
+    group: n_start
+    text: Lights on, safeties off.
+    clips:
+    - {fileID: 8300000, guid: f732feb98e602ab8cbe8a9c96234944d, type: 3}
+    - {fileID: 8300000, guid: d555ddbdf71a84bc5aeaefd258d7b04b, type: 3}
+    - {fileID: 8300000, guid: bfde6bb66da63fe7794bb3395742bebc, type: 3}
+    - {fileID: 8300000, guid: e60f1bfb2337aa46899966f9a98f9935, type: 3}
+    - {fileID: 8300000, guid: c2ec023e6f1ab956d9d52eb5b1bbaed3, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_last_1
+    group: n_last
+    text: Last night. The ship lands at dawn. We hold.
+    clips:
+    - {fileID: 8300000, guid: 15f26eb31e500bd3784d3c130cafc204, type: 3}
+    - {fileID: 8300000, guid: bf4ac14962534e6199d10303869ef128, type: 3}
+    - {fileID: 8300000, guid: 1fe46228023b28879aca1143b1c5e35f, type: 3}
+    - {fileID: 8300000, guid: 7f46dbc298319aa3895e6f3b16201d50, type: 3}
+    - {fileID: 8300000, guid: 958728c32fdef2ed5a1d69d3905ca041, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_last_2
+    group: n_last
+    text: One more night, then we're gone. Make it count.
+    clips:
+    - {fileID: 8300000, guid: 339caba48825897f091c6d8d0fadb0ff, type: 3}
+    - {fileID: 8300000, guid: caeb553f5e8ef24ccaff54475ac0c690, type: 3}
+    - {fileID: 8300000, guid: b85dfd543a579a82bb2e661980aafb69, type: 3}
+    - {fileID: 8300000, guid: 0f44c82c3723bc0b799d714be7708593, type: 3}
+    - {fileID: 8300000, guid: 167356b328d048a9e8ef611186356735, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_wave_1
+    group: n_wave
+    text: Movement on the perimeter!
+    clips:
+    - {fileID: 8300000, guid: cfcdbed39a89e32d29638b53bd1e7251, type: 3}
+    - {fileID: 8300000, guid: ef7ac633c6d7d0ca7812f63389b5cf7c, type: 3}
+    - {fileID: 8300000, guid: 88d9f1691f24fab76a0001a28881b8ed, type: 3}
+    - {fileID: 8300000, guid: 87948063bd71d6903b1a5d5b8429f435, type: 3}
+    - {fileID: 8300000, guid: 3abfdfebe07ad4ee5b0c4f4e94a3e828, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_wave_2
+    group: n_wave
+    text: Here they come again!
+    clips:
+    - {fileID: 8300000, guid: fb3d8467f06f59059a25964a6c65a6e8, type: 3}
+    - {fileID: 8300000, guid: ec749f1908ea8d6558cd3fc181466f93, type: 3}
+    - {fileID: 8300000, guid: c0d2214b5b94ba5b698761f14ec6fd99, type: 3}
+    - {fileID: 8300000, guid: 0d258772b2a4ac648b3aa0e5327a8f17, type: 3}
+    - {fileID: 8300000, guid: 859eff3def1590052a6ceb21ecae111e, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_wave_3
+    group: n_wave
+    text: Motion all along the fence line!
+    clips:
+    - {fileID: 8300000, guid: f99bf8ebfc50551469be74fae1447437, type: 3}
+    - {fileID: 8300000, guid: fd39a626cbd9551f7a060c3732c1c99f, type: 3}
+    - {fileID: 8300000, guid: e98408cba58598355ba45fff361af2d9, type: 3}
+    - {fileID: 8300000, guid: e1593f499be0c708dac666b8d53031f3, type: 3}
+    - {fileID: 8300000, guid: d9a688dc3745417d5a31b733ed8c25d5, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_wave_4
+    group: n_wave
+    text: Contacts at the wire!
+    clips:
+    - {fileID: 8300000, guid: 8a847c0b208555955a518d9c4bfd6f08, type: 3}
+    - {fileID: 8300000, guid: 4ac9e5fce804bb296adcc02e008a86bf, type: 3}
+    - {fileID: 8300000, guid: 0eec5532859070a3f8846ff6be8d23f8, type: 3}
+    - {fileID: 8300000, guid: 4ca30473353f9275f9ef29feb510c384, type: 3}
+    - {fileID: 8300000, guid: b6d9003d4bcf2c6a2b73dcd4de212168, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_help_1
+    group: n_help
+    text: Need backup at my post, now!
+    clips:
+    - {fileID: 8300000, guid: 421910b3e88bf72bcac9cd8dd6e93143, type: 3}
+    - {fileID: 8300000, guid: 0482762e49a3d8a4b86bc242bf4a40e8, type: 3}
+    - {fileID: 8300000, guid: 0ef06f98fc8e7564495d58e93491626b, type: 3}
+    - {fileID: 8300000, guid: 662905a59e16c0b409b9a544ab204b94, type: 3}
+    - {fileID: 8300000, guid: 7ac1bfa2f23ec012f98090af253441c9, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_help_2
+    group: n_help
+    text: They're on top of me! Anyone!
+    clips:
+    - {fileID: 8300000, guid: a71aca30942d85c429e1d5072060518d, type: 3}
+    - {fileID: 8300000, guid: 358baf552e17086779b0b573b7253dc9, type: 3}
+    - {fileID: 8300000, guid: 869869f85c91e767bad41e6c5b8bb804, type: 3}
+    - {fileID: 8300000, guid: 84a69a79d72528fb688d49f2c9eacd6c, type: 3}
+    - {fileID: 8300000, guid: 35a68fe6839eba82287525a99499264a, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_help_3
+    group: n_help
+    text: I can't hold them alone, get over here!
+    clips:
+    - {fileID: 8300000, guid: b0bc4deb20c84943c8da5acac0b80fcd, type: 3}
+    - {fileID: 8300000, guid: 2995b6c1c9431196a998df684335bb08, type: 3}
+    - {fileID: 8300000, guid: 504ad6b7c9a2b5df988af113f80fc4c2, type: 3}
+    - {fileID: 8300000, guid: 5276bfa1dbfc747bbb56a9e3ab4811d1, type: 3}
+    - {fileID: 8300000, guid: 465d569095f10fe7289b616781ece06c, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_help_post_1
+    group: n_help_post
+    text: Heavy contact at the east gate!
+    clips:
+    - {fileID: 8300000, guid: a0f8464c81ff0045991f845d798a8bd8, type: 3}
+    - {fileID: 8300000, guid: 87d2a56cbf45f0629bcb0dc442468a61, type: 3}
+    - {fileID: 8300000, guid: f84371a3b96fc3e15ba4fa2d7e01c299, type: 3}
+    - {fileID: 8300000, guid: 27a021cda6c01a5589c0bf8b92b7e592, type: 3}
+    - {fileID: 8300000, guid: 84de7e1eafc231f13ba5c0cd46132cc6, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_help_post_2
+    group: n_help_post
+    text: North gate's overrun, I need help!
+    clips:
+    - {fileID: 8300000, guid: 5fa744d6a70bfee37884bbca751bf04e, type: 3}
+    - {fileID: 8300000, guid: 46abe81022e9a7d5082d084907d0c51c, type: 3}
+    - {fileID: 8300000, guid: 10cfc1a17f95d63ed8d5f3b4567dd62b, type: 3}
+    - {fileID: 8300000, guid: ae5a35566773cc83bb16138576edc628, type: 3}
+    - {fileID: 8300000, guid: 91c1192bd42836430bd960a85c4d237f, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_help_post_3
+    group: n_help_post
+    text: They're swarming the south gate!
+    clips:
+    - {fileID: 8300000, guid: 1fce2daa1b5fdf9e9b1627f990efe660, type: 3}
+    - {fileID: 8300000, guid: 5a2d575b7a1c77c3bb001fea85fa7ef8, type: 3}
+    - {fileID: 8300000, guid: dd9cc6f46238746c69f772778685d2ba, type: 3}
+    - {fileID: 8300000, guid: 53748ea7998b6c323af3f20f7a854541, type: 3}
+    - {fileID: 8300000, guid: eef697dc6ede025efa5077b58f6628a3, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_saved_1
+    group: n_saved
+    text: Good to see you.
+    clips:
+    - {fileID: 8300000, guid: d6c9544ee5e78d853aa5d5ca6d423210, type: 3}
+    - {fileID: 8300000, guid: b229c30d59dae1fb5b4874e3ccef7b8e, type: 3}
+    - {fileID: 8300000, guid: 632c34ad97e5723809346fa5b08bbf5c, type: 3}
+    - {fileID: 8300000, guid: 5f4a1afd1b9723424ba597d29d74a150, type: 3}
+    - {fileID: 8300000, guid: 589f6c706c05b8050bfdd2900629339c, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_saved_2
+    group: n_saved
+    text: About time!
+    clips:
+    - {fileID: 8300000, guid: b667d49c29bccf25caf0634186c9b2c0, type: 3}
+    - {fileID: 8300000, guid: b348e2cde28e61695b6b47499eb7263c, type: 3}
+    - {fileID: 8300000, guid: 0f08d610232c008b1aef0005acf23284, type: 3}
+    - {fileID: 8300000, guid: 38dce47da29d60064a18f478b9a3cb05, type: 3}
+    - {fileID: 8300000, guid: 2105909f5922e03fb95bfb49eb59a41c, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_saved_3
+    group: n_saved
+    text: Thanks. I owe you one.
+    clips:
+    - {fileID: 8300000, guid: 8ad477eafa3a36a10a48c8eb547841ee, type: 3}
+    - {fileID: 8300000, guid: 2e035cb6c22f3ba4190274b73e1aa2ba, type: 3}
+    - {fileID: 8300000, guid: e3c44252afb0b8b9c9f1d2ccc64212d9, type: 3}
+    - {fileID: 8300000, guid: ad7cf31fe5f96a7afac6b1c55dde2cde, type: 3}
+    - {fileID: 8300000, guid: 544c072741a58e0ffb830999659a2ec0, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_switch_1
+    group: n_switch
+    text: On it.
+    clips:
+    - {fileID: 8300000, guid: b067f563e63a15da69534f5edba0a3b7, type: 3}
+    - {fileID: 8300000, guid: 4e1ad458b6ba08b08b1a5d3d2590ddc3, type: 3}
+    - {fileID: 8300000, guid: 6c1dee7173caea2f9b52b7cbf06712e2, type: 3}
+    - {fileID: 8300000, guid: 7004b9365ac9f9457b56e9ff6bf0f536, type: 3}
+    - {fileID: 8300000, guid: 4234e58d8cdd2706eae6139203a3b614, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_switch_2
+    group: n_switch
+    text: Got it.
+    clips:
+    - {fileID: 8300000, guid: ff4c816b18b42769c928862de851ca97, type: 3}
+    - {fileID: 8300000, guid: cadc774dabff2aad7bf5604ac3545407, type: 3}
+    - {fileID: 8300000, guid: ce2f02f4b202868c2b48d5da81e09e88, type: 3}
+    - {fileID: 8300000, guid: 2a0ed7adcf53fa27387521e7845cba5e, type: 3}
+    - {fileID: 8300000, guid: a56160b6f6a1c6d92b55c8f39c25e272, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_switch_3
+    group: n_switch
+    text: Moving.
+    clips:
+    - {fileID: 8300000, guid: 87913e9068579cd018a632b9e4c1a328, type: 3}
+    - {fileID: 8300000, guid: 53cf53a16ef87a7d28f8cc1422e4afb1, type: 3}
+    - {fileID: 8300000, guid: b7a3610ca2336f942b65fc80d700698c, type: 3}
+    - {fileID: 8300000, guid: fa156e0da9e9debdba46fa73316659c8, type: 3}
+    - {fileID: 8300000, guid: 0b421cc7526f38182a20ffcde2bb2198, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_breach_1
+    group: n_breach
+    text: They're inside the fence!
+    clips:
+    - {fileID: 8300000, guid: c4edc0f25efa44ab8ae07de952fb4a0c, type: 3}
+    - {fileID: 8300000, guid: f03f17be3731939e99149568f5e127b5, type: 3}
+    - {fileID: 8300000, guid: 958448738e8f4d640a2b3afa8c3414c4, type: 3}
+    - {fileID: 8300000, guid: 72b73fe378d4e930aa699d5fa4ae82ed, type: 3}
+    - {fileID: 8300000, guid: 13de19c21df51e0f0ba366782b9724fa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_breach_2
+    group: n_breach
+    text: Breach! They're in the colony!
+    clips:
+    - {fileID: 8300000, guid: 3c7e319838a47b613b4a33037086b85d, type: 3}
+    - {fileID: 8300000, guid: 5b77fff32b95c7e1da4876258d8ec299, type: 3}
+    - {fileID: 8300000, guid: 99c02995bfca068b5af34ea02726dfc4, type: 3}
+    - {fileID: 8300000, guid: be897ab7d6014aa859ba1f3bbdd721a2, type: 3}
+    - {fileID: 8300000, guid: e01f91c0b883cf6fe9d2bf04a5348ccf, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_fence_north_1
+    group: n_fence_north
+    text: They're through the fence on the north side!
+    clips:
+    - {fileID: 8300000, guid: c0bdb074742661ee19ad015b025593e5, type: 3}
+    - {fileID: 8300000, guid: e9b1b8caf1c5633aab30e4519027cb42, type: 3}
+    - {fileID: 8300000, guid: 39833697bd0715626ba26ae12fca2822, type: 3}
+    - {fileID: 8300000, guid: 6b7fddf27f52bde76b63e2893a9bef19, type: 3}
+    - {fileID: 8300000, guid: 56e506a13545dbd5899274139bc7b2dc, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_fence_east_1
+    group: n_fence_east
+    text: East fence is down, they're coming through!
+    clips:
+    - {fileID: 8300000, guid: d62ea5b8fad79526ca89c9fb88b1e1b1, type: 3}
+    - {fileID: 8300000, guid: 0fc900ea0f065b4a685b4639aa0e6c60, type: 3}
+    - {fileID: 8300000, guid: 323d8848e4a5fb5a6b126c90d05f0bbb, type: 3}
+    - {fileID: 8300000, guid: aef88adfa3056d3e597af2b955de3b69, type: 3}
+    - {fileID: 8300000, guid: ed0c8e4c9ebd5496c90009cea839c089, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_fence_south_1
+    group: n_fence_south
+    text: They broke the fence on the south side!
+    clips:
+    - {fileID: 8300000, guid: 05633f743b06aaa15a3fb592bb33f5db, type: 3}
+    - {fileID: 8300000, guid: beacf10d352a8d1c18a3ee4afa835036, type: 3}
+    - {fileID: 8300000, guid: 19fa5424aa8df3fe1aca3e0c3bd6137f, type: 3}
+    - {fileID: 8300000, guid: d6c8e515c2fed06fd9cef7f103d782b7, type: 3}
+    - {fileID: 8300000, guid: f0080a5d42948026495a90a6812d15cf, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_fence_west_1
+    group: n_fence_west
+    text: West fence is gone, they're pouring in!
+    clips:
+    - {fileID: 8300000, guid: 6f3d0c365c8862a2fb2941cdd60a2989, type: 3}
+    - {fileID: 8300000, guid: 6bee36d43771da945b2164c92118cc6d, type: 3}
+    - {fileID: 8300000, guid: 3ed67689dcc0c8989b931d455ea91f82, type: 3}
+    - {fileID: 8300000, guid: cdba0bed9ab4d574b9e54a7a2a67d5f9, type: 3}
+    - {fileID: 8300000, guid: 565902d2c88b14d05bf954a273946f85, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_flank_north_1
+    group: n_flank_north
+    text: They're splitting up, some are swinging round to the north!
+    clips:
+    - {fileID: 8300000, guid: 7db8493ef7454672fb7a30baecb59e2d, type: 3}
+    - {fileID: 8300000, guid: 113463d351347015987393129306afd8, type: 3}
+    - {fileID: 8300000, guid: f7204d628357e321fa38e99a3e25254d, type: 3}
+    - {fileID: 8300000, guid: 2fa72cb12dce1f49d983c643b1117acf, type: 3}
+    - {fileID: 8300000, guid: a407a387a1c706d2bbab597764b86c7e, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_flank_east_1
+    group: n_flank_east
+    text: A group's breaking off, heading round the east side!
+    clips:
+    - {fileID: 8300000, guid: 571b23e3d2f9dc8a0bc9c08eba226884, type: 3}
+    - {fileID: 8300000, guid: 57e09eaa8fa9a883c805ec20b246e4fd, type: 3}
+    - {fileID: 8300000, guid: 8fe1e12503d27bd8fb714ab9ac52f948, type: 3}
+    - {fileID: 8300000, guid: 71e63d85171a7b23aaba465872412a8d, type: 3}
+    - {fileID: 8300000, guid: 277aa0ebb54ddab31a46889137460e39, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_flank_south_1
+    group: n_flank_south
+    text: Some of them are circling round to the south!
+    clips:
+    - {fileID: 8300000, guid: 778b4659801c6a09cb4b8262c1ca78eb, type: 3}
+    - {fileID: 8300000, guid: c549b5209e06f296ab396418300d3efd, type: 3}
+    - {fileID: 8300000, guid: ce57312532d5563bb953dbee5a7ae38a, type: 3}
+    - {fileID: 8300000, guid: 791fab4fea4063fe5816bcabe80902e7, type: 3}
+    - {fileID: 8300000, guid: 4df05dc48fa2b726ea005e8bf003aab6, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_flank_west_1
+    group: n_flank_west
+    text: They're going wide, coming round the west side!
+    clips:
+    - {fileID: 8300000, guid: bbc109e00e23898ab9af27bc5a846184, type: 3}
+    - {fileID: 8300000, guid: 7d644c10e264ef318acd096a1b362376, type: 3}
+    - {fileID: 8300000, guid: b5b1b41641ede58f9af3a4ffaeca412a, type: 3}
+    - {fileID: 8300000, guid: 490e53d58ec89720ba60b53eeee55899, type: 3}
+    - {fileID: 8300000, guid: 10935ef8feee2743fba7004a83c001e9, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_probe_1
+    group: n_probe
+    text: They're steering clear of the turrets!
+    clips:
+    - {fileID: 8300000, guid: 8d0fde6c7d5db8faf944173f43968d90, type: 3}
+    - {fileID: 8300000, guid: e7363e44af29dc5a7bf68958e9bb3417, type: 3}
+    - {fileID: 8300000, guid: 03aecbb9d292c15909ff10b36a7757c3, type: 3}
+    - {fileID: 8300000, guid: a0c364b6643e695a185c1ce995a800d2, type: 3}
+    - {fileID: 8300000, guid: ac30b9830a79d3b9ab1dd4c37cb62222, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_probe_2
+    group: n_probe
+    text: They're looking for a gap. Watch the quiet side!
+    clips:
+    - {fileID: 8300000, guid: 7e33a10ae5f6ec1548c82e825a1d9b2e, type: 3}
+    - {fileID: 8300000, guid: b5ed4ee2f33c777e1bbe2d1ae9b212dc, type: 3}
+    - {fileID: 8300000, guid: 277f4e0420be5c435bd6e0005d2e1579, type: 3}
+    - {fileID: 8300000, guid: f954cf775f41265659e3915fd60326cd, type: 3}
+    - {fileID: 8300000, guid: a19b742c566b0b5b8a16227e8125f66d, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_probe_3
+    group: n_probe
+    text: They're avoiding our guns, probing for a weak spot!
+    clips:
+    - {fileID: 8300000, guid: e134d4396ba7bd1b5a0476d859c9f71a, type: 3}
+    - {fileID: 8300000, guid: 7622f35c4cf680c979697baa4452e0e6, type: 3}
+    - {fileID: 8300000, guid: a28c960fed0bfebe39f0bf893d114a08, type: 3}
+    - {fileID: 8300000, guid: 3c647294ea6379c3fb844400241f86dc, type: 3}
+    - {fileID: 8300000, guid: 6aeaf192e763c29129d31fde62d42a14, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_shelter_1
+    group: n_shelter
+    text: They're tearing at the shelter!
+    clips:
+    - {fileID: 8300000, guid: 22d8a1af517336dfd9104172514807d6, type: 3}
+    - {fileID: 8300000, guid: 446da29efdb7ddc3db19ade7c3201008, type: 3}
+    - {fileID: 8300000, guid: a4ec36a9722d4795aa1f70df228a1996, type: 3}
+    - {fileID: 8300000, guid: 0a6ecc2e8c9c3017399aef6fc9e58ac0, type: 3}
+    - {fileID: 8300000, guid: 3661448f58bceca43a753825cbce23b4, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_shelter_2
+    group: n_shelter
+    text: Shelter's taking hits, get them off it!
+    clips:
+    - {fileID: 8300000, guid: 4076d234beb2217adbac98025d2b039c, type: 3}
+    - {fileID: 8300000, guid: e8c762f363bf2f8eca8cf024372379ac, type: 3}
+    - {fileID: 8300000, guid: 4ca240de9a83e1211a11650d17362643, type: 3}
+    - {fileID: 8300000, guid: f4044d9843596f6e8880545e286f75ba, type: 3}
+    - {fileID: 8300000, guid: 7bc1d1392bf73bfa8ab15c7e0ec5e4b3, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_shelter_low_1
+    group: n_shelter_low
+    text: The shelter won't take much more!
+    clips:
+    - {fileID: 8300000, guid: 0b9fd01e90bd677d8bd36c9bfc69c25f, type: 3}
+    - {fileID: 8300000, guid: 3a5e956c51d9d09b0ba69758604de06f, type: 3}
+    - {fileID: 8300000, guid: 33d3cf8f5f984cb15ba4d7b7087d32c5, type: 3}
+    - {fileID: 8300000, guid: f9d0aa08b8777a2df902f6f1616289b0, type: 3}
+    - {fileID: 8300000, guid: a970dc04edea7b47bb3e06bbb610082f, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_generator_1
+    group: n_generator
+    text: Something's chewing on the generator!
+    clips:
+    - {fileID: 8300000, guid: 566848e6d34cce6fcb8cc1344cd98234, type: 3}
+    - {fileID: 8300000, guid: 415e6dd25996f02beb41d076449755d2, type: 3}
+    - {fileID: 8300000, guid: da9b134ca10b5177196cf14ef0917884, type: 3}
+    - {fileID: 8300000, guid: 5ec9d6a2e22d004fb8eeb662f63ca83a, type: 3}
+    - {fileID: 8300000, guid: 4e0e99e2ce8b6e5ae8e167ee1c4e86b1, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_generator_2
+    group: n_generator
+    text: Generator's under attack!
+    clips:
+    - {fileID: 8300000, guid: a6c85d9014c688994ae047c331275bb3, type: 3}
+    - {fileID: 8300000, guid: fb7c137bd035bbe70821e117efad707f, type: 3}
+    - {fileID: 8300000, guid: 36d32310f38cd7bdf82b841c8448771b, type: 3}
+    - {fileID: 8300000, guid: f49e645eb66c52712bf614e6ee8452b9, type: 3}
+    - {fileID: 8300000, guid: 889b71afeff56aa6a88bc74382c1e686, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_power_low_1
+    group: n_power_low
+    text: Power's dropping, the lights are going!
+    clips:
+    - {fileID: 8300000, guid: 4f0d9d4d9c1eee453971a0255597be1a, type: 3}
+    - {fileID: 8300000, guid: 0baf932e8b3141e7dbba7abedaa5e156, type: 3}
+    - {fileID: 8300000, guid: 3cb9d4c800926ece783f1d8b00be7574, type: 3}
+    - {fileID: 8300000, guid: 14d2f172cfdc58d08813be6ccc5a3e80, type: 3}
+    - {fileID: 8300000, guid: a8235d8c9d72ac1dfa7bd90669ceb158, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_generator_lost_1
+    group: n_generator_lost
+    text: Generator's gone! We're blind out here!
+    clips:
+    - {fileID: 8300000, guid: bf74aa044d65805ed87a846570c62ea2, type: 3}
+    - {fileID: 8300000, guid: 8255040985c8e6b0385736302d376ca8, type: 3}
+    - {fileID: 8300000, guid: ff7b2423e7fe0732e923047ae0c93879, type: 3}
+    - {fileID: 8300000, guid: cf6bbc6a09a19a8d99f77c8aa06dbcf3, type: 3}
+    - {fileID: 8300000, guid: 5e4d4250f478ff950960e62cdd8287fe, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_generator_lost_2
+    group: n_generator_lost
+    text: That was the generator. Lights are out!
+    clips:
+    - {fileID: 8300000, guid: f336568311c2c7f9cb08f1c8ce744a5b, type: 3}
+    - {fileID: 8300000, guid: 7be9db814bddec763a57f1f71b1cef6c, type: 3}
+    - {fileID: 8300000, guid: e4c3950b42e36f416ae2082b4d7b8693, type: 3}
+    - {fileID: 8300000, guid: 95bfc44cad401a450a08b07cd456116a, type: 3}
+    - {fileID: 8300000, guid: b2a48dcc00968b961aab25bd61f5245f, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_brute_1
+    group: n_brute
+    text: Big one! Focus fire!
+    clips:
+    - {fileID: 8300000, guid: a80a0b3cd290fff6d9e2442c24da10c4, type: 3}
+    - {fileID: 8300000, guid: 7966aad595517e1a4abafcfcda0fb513, type: 3}
+    - {fileID: 8300000, guid: 0b952c5878a38783ab13843139f2104b, type: 3}
+    - {fileID: 8300000, guid: 2b8d53d610a88b7c0aa3d29fbfc78604, type: 3}
+    - {fileID: 8300000, guid: c4c4a9f345315b821885fb1bf7f03df0, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_brute_2
+    group: n_brute
+    text: That's a Bruiser. Hit it with everything!
+    clips:
+    - {fileID: 8300000, guid: 8b0e3fa0aa632dd9b85d70e74bc0d2f3, type: 3}
+    - {fileID: 8300000, guid: fc6bbcf32b12f16ae9c2f341ce86f0af, type: 3}
+    - {fileID: 8300000, guid: a7fe9932c854ccade8c7d588167ad953, type: 3}
+    - {fileID: 8300000, guid: c0ccb5384e6b0b088a468d01c2d44531, type: 3}
+    - {fileID: 8300000, guid: 5ead6c2ea5a5962668d79592567266eb, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_grab_1
+    group: n_grab
+    text: It's got a colonist! Stop it!
+    clips:
+    - {fileID: 8300000, guid: 3df16ae922286944ab7a908d2837cb84, type: 3}
+    - {fileID: 8300000, guid: e97f23ece66f5ba6aa16cbbe94685a22, type: 3}
+    - {fileID: 8300000, guid: 02e6e31280667341b867b609ac5f33d9, type: 3}
+    - {fileID: 8300000, guid: 456cbf94e9744d079888f851ee0dc54a, type: 3}
+    - {fileID: 8300000, guid: 45332ff2bf0c3f777ae9a96a0c95d0eb, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_grab_2
+    group: n_grab
+    text: Grabber heading for the fence!
+    clips:
+    - {fileID: 8300000, guid: 1c5aa46e8bcad3612bbea9380e8b1182, type: 3}
+    - {fileID: 8300000, guid: 48b027b720481bebf811a06b94e5398b, type: 3}
+    - {fileID: 8300000, guid: 227ceaf49ffe600ec94041b21993b892, type: 3}
+    - {fileID: 8300000, guid: 75b62033e123831e0b52a988d2f430ac, type: 3}
+    - {fileID: 8300000, guid: 6c5bbd00e3956c9e78b8ddb95220acf4, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_grab_3
+    group: n_grab
+    text: They took one of ours! Cut it off!
+    clips:
+    - {fileID: 8300000, guid: e8476cb9223556067a5e0f431ed83819, type: 3}
+    - {fileID: 8300000, guid: 4fc4653580345f16094a1978df3c2d5a, type: 3}
+    - {fileID: 8300000, guid: 55c75201f802b87c68ce03c40a3170c3, type: 3}
+    - {fileID: 8300000, guid: 9eddb7aea7aa3fac1b7ab139898e1b34, type: 3}
+    - {fileID: 8300000, guid: f9bf262944f46b94686724e31c086812, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_rescued_1
+    group: n_rescued
+    text: Got them back!
+    clips:
+    - {fileID: 8300000, guid: 5b765ff5a21e2ae5a8dfd24f20cf406d, type: 3}
+    - {fileID: 8300000, guid: 97ccded08ccbb882a97f3b075e7feb62, type: 3}
+    - {fileID: 8300000, guid: 983722eb524d00adaaa3da9947f96ca6, type: 3}
+    - {fileID: 8300000, guid: 6e1b285dfd2414fbab1e03dc50727bc4, type: 3}
+    - {fileID: 8300000, guid: b75467ea3fa8d1b4297468767886e2bf, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_rescued_2
+    group: n_rescued
+    text: Colonist's free. Get inside!
+    clips:
+    - {fileID: 8300000, guid: 8b1e832246ffadb68be9080f6c885910, type: 3}
+    - {fileID: 8300000, guid: f49735541d0eb4035aecbafdaab0b7e0, type: 3}
+    - {fileID: 8300000, guid: e9715d7cdb258ab1885462be7ea5545b, type: 3}
+    - {fileID: 8300000, guid: 4f2aa7c8e1e589936a55fe371dbd5968, type: 3}
+    - {fileID: 8300000, guid: 407bf67e803f2804d92996517aaab8d9, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_lost_1
+    group: n_lost
+    text: It got away with one.
+    clips:
+    - {fileID: 8300000, guid: 377646365857d565f96ebe8386766999, type: 3}
+    - {fileID: 8300000, guid: af372975d21d14ce699e0a7b3a2d0ced, type: 3}
+    - {fileID: 8300000, guid: 9d6477d29ba201e4aba65c8e00271438, type: 3}
+    - {fileID: 8300000, guid: 16f6359929e82e078ba333a77b1a9a38, type: 3}
+    - {fileID: 8300000, guid: 858bab140f548ebfd843ead5301c2acb, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_lost_2
+    group: n_lost
+    text: We lost a colonist.
+    clips:
+    - {fileID: 8300000, guid: 6d4d989df3365c466acaf73064628f92, type: 3}
+    - {fileID: 8300000, guid: 227690a17f51328fcbdbd784a1b20f09, type: 3}
+    - {fileID: 8300000, guid: f3da79416f80d1bd59b3c481eab95109, type: 3}
+    - {fileID: 8300000, guid: 4cef38188766175e4906276043dd818c, type: 3}
+    - {fileID: 8300000, guid: 7b6de482b81d0319cb7941db443f4171, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_down_1
+    group: n_down
+    text: Man down! We lost one!
+    clips:
+    - {fileID: 8300000, guid: 9cdde4aac49c526ae8bfec6ef4301d1b, type: 3}
+    - {fileID: 8300000, guid: ca4c0189da47d57c48dedea2d78a42ba, type: 3}
+    - {fileID: 8300000, guid: 79c7399dc02abc167bd17120bf4196ad, type: 3}
+    - {fileID: 8300000, guid: 6e8d23e4250403b48b698189a7594992, type: 3}
+    - {fileID: 8300000, guid: eb3d3aa6a3fe03247bd1560a19b57bf2, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_down_2
+    group: n_down
+    text: They got one of us!
+    clips:
+    - {fileID: 8300000, guid: 9202dad697bea45e59e69c47870db3d4, type: 3}
+    - {fileID: 8300000, guid: 11c2f05b10edbd993b38d1cdd8fb4f25, type: 3}
+    - {fileID: 8300000, guid: 5ecbc589026bbb4a5abfdfe1d8af1ac8, type: 3}
+    - {fileID: 8300000, guid: 64d89b1f3f17248359b85b46c7df709e, type: 3}
+    - {fileID: 8300000, guid: af34dfb508e317e9c9203761098bd838, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_down_name_1
+    group: n_down_name
+    text: Okafor's down!
+    clips:
+    - {fileID: 8300000, guid: e9d139946f6203bf38040b4cd70fb975, type: 3}
+    - {fileID: 8300000, guid: 66e775e9b709b39d4b49f09ef0650fe1, type: 3}
+    - {fileID: 8300000, guid: 864c761f2d6641886a283c9714a653af, type: 3}
+    - {fileID: 8300000, guid: 7ae89e4d020bf0ff7b76c2733b09611e, type: 3}
+    - {fileID: 8300000, guid: 889ded23d646c452ab1e1aba6e586054, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_down_name_2
+    group: n_down_name
+    text: Lindqvist's down!
+    clips:
+    - {fileID: 8300000, guid: df865368b59e84cf98a1ababb3d0a223, type: 3}
+    - {fileID: 8300000, guid: 9ffb17b34a84cce3db7d5fba26ca9273, type: 3}
+    - {fileID: 8300000, guid: be5beb5387767be1ab6020b793c043a2, type: 3}
+    - {fileID: 8300000, guid: 086a21972379e1bf9b24f5fa9ecc99af, type: 3}
+    - {fileID: 8300000, guid: 75600d18c0579f7c8b4f5f365d46da21, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_down_name_3
+    group: n_down_name
+    text: Moreno's down!
+    clips:
+    - {fileID: 8300000, guid: 309f57f1789ccc4a585eccec27a6deca, type: 3}
+    - {fileID: 8300000, guid: 903511187e2a4cddd9acd88d2972db2a, type: 3}
+    - {fileID: 8300000, guid: 975f5eaeaf3cccf4fad269420c8b94ea, type: 3}
+    - {fileID: 8300000, guid: c9353561361fbf91fa234ec4e914e287, type: 3}
+    - {fileID: 8300000, guid: 96a3e43191c731f17b91d83df544f7aa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_down_name_4
+    group: n_down_name
+    text: Nakamura's down!
+    clips:
+    - {fileID: 8300000, guid: d0320ec17e152aedbb16de77ecb2490b, type: 3}
+    - {fileID: 8300000, guid: 7d1af39ad8df411509a0d77ea1027bca, type: 3}
+    - {fileID: 8300000, guid: d4ed2cb6cd3183241a5b657d3f89a343, type: 3}
+    - {fileID: 8300000, guid: 4b23d64f3b5bbd23d8e81cf5a1619e55, type: 3}
+    - {fileID: 8300000, guid: b0eb088c6b0e7fc4ebc0807fcb3f507a, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_down_name_5
+    group: n_down_name
+    text: Brandt's down!
+    clips:
+    - {fileID: 8300000, guid: a9e817daabfd0916a8a8c6d72b417bc6, type: 3}
+    - {fileID: 8300000, guid: 24d12d8f04f6cde018fc8f104188a541, type: 3}
+    - {fileID: 8300000, guid: f8817794e84435bc8bd1cc9a2f5f1d94, type: 3}
+    - {fileID: 8300000, guid: 1867c88ce043517278161f47580f5b96, type: 3}
+    - {fileID: 8300000, guid: 1b178ba600ed9b995bc536e2612d376a, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_down_name_6
+    group: n_down_name
+    text: Achebe's down!
+    clips:
+    - {fileID: 8300000, guid: 0e2439d47e9291aa4bed833b5ae5ef76, type: 3}
+    - {fileID: 8300000, guid: 0dfba0c7e797141909a20065ca21ad69, type: 3}
+    - {fileID: 8300000, guid: 72f2398bf8b75b9ec9e995020c181e6e, type: 3}
+    - {fileID: 8300000, guid: c4bb622c2425d1c4f9dfd13b1620ae57, type: 3}
+    - {fileID: 8300000, guid: 09a0fef03bc91f85ca3e54c60df6e945, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_down_name_7
+    group: n_down_name
+    text: Kowal's down!
+    clips:
+    - {fileID: 8300000, guid: 8f49da0bb15c893d2ae6226a5f70cb33, type: 3}
+    - {fileID: 8300000, guid: 89bc70fbf8fd715279322127b401b143, type: 3}
+    - {fileID: 8300000, guid: c206a27c54211058787d6496ea4b3438, type: 3}
+    - {fileID: 8300000, guid: b4b21e28716f8c42490036873bcffbd5, type: 3}
+    - {fileID: 8300000, guid: 954525324804297f9918d84b7789ac31, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_down_name_8
+    group: n_down_name
+    text: Silva's down!
+    clips:
+    - {fileID: 8300000, guid: e2f5a6fe5cfefcaf08bdf2f4fbeff7c9, type: 3}
+    - {fileID: 8300000, guid: b5641c5bbcc11be219e8e5dc9f64b212, type: 3}
+    - {fileID: 8300000, guid: aef8cf71a6422ea9e902545ccda1d3b5, type: 3}
+    - {fileID: 8300000, guid: c3f3f86d4b31495b2b0c195d714e9677, type: 3}
+    - {fileID: 8300000, guid: bc6fb82ae741877c186c32f12bced685, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_down_name_9
+    group: n_down_name
+    text: Doyle's down!
+    clips:
+    - {fileID: 8300000, guid: 131515129132564ae8b13a593458a46f, type: 3}
+    - {fileID: 8300000, guid: 91f276e9a5f26983f920381085094ea7, type: 3}
+    - {fileID: 8300000, guid: e8d4d48a99de70327bc7eafc4e476fc7, type: 3}
+    - {fileID: 8300000, guid: 91340b8d802ecadcf993566981e341ea, type: 3}
+    - {fileID: 8300000, guid: ad47da5a5ff5172a4b69363a6d6fc549, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_turret_1
+    group: n_turret
+    text: We lost a turret!
+    clips:
+    - {fileID: 8300000, guid: 8adf3039b0fc025dc82c5d5549c7f570, type: 3}
+    - {fileID: 8300000, guid: c3dcb9ea6bfb8a54e989d3065614f79a, type: 3}
+    - {fileID: 8300000, guid: 6fe3229bb9525b149919db33b3ae05b4, type: 3}
+    - {fileID: 8300000, guid: 7053c1e601f62b9d1b6c075927f82f2b, type: 3}
+    - {fileID: 8300000, guid: 81ae38cf3791f22668be7e64f73e03a5, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_turret_2
+    group: n_turret
+    text: Turret's down!
+    clips:
+    - {fileID: 8300000, guid: a6f2d3b8191f6b859ad9883a01eefcf5, type: 3}
+    - {fileID: 8300000, guid: b5b8df9dddac8a9de9449d559235ef60, type: 3}
+    - {fileID: 8300000, guid: 928bd23ea20cc5b018ba0b4de528d781, type: 3}
+    - {fileID: 8300000, guid: 62029cd3062094776b30b14681994b24, type: 3}
+    - {fileID: 8300000, guid: b011009b9d36ef3abb11a3ad81a3cc70, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_reload_1
+    group: n_reload
+    text: Reloading!
+    clips:
+    - {fileID: 8300000, guid: ce34fabb9fd1c6898a53ada9776d1006, type: 3}
+    - {fileID: 8300000, guid: 4c0cfd844b398869b9a36a0405bcaf7d, type: 3}
+    - {fileID: 8300000, guid: aa3f427a760675a71ade92d4fa00ed5b, type: 3}
+    - {fileID: 8300000, guid: 4b4f846dca92185f5a32b7a63e623af7, type: 3}
+    - {fileID: 8300000, guid: ddfdb34ec68df44658b32e9e37507c3b, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_reload_2
+    group: n_reload
+    text: Changing mags!
+    clips:
+    - {fileID: 8300000, guid: 8b94071aabb0b0956820732191cdbec7, type: 3}
+    - {fileID: 8300000, guid: b88e5916e32c253bda64352cc35b2f3c, type: 3}
+    - {fileID: 8300000, guid: d1c07e53e960274f49bb636f50608a3b, type: 3}
+    - {fileID: 8300000, guid: 7f09fdee9c80fe21ab76a31a0c9d8c7c, type: 3}
+    - {fileID: 8300000, guid: 1e1e8398214cea391bbf86b62778f00e, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_low_ammo_1
+    group: n_low_ammo
+    text: Ammo's running low!
+    clips:
+    - {fileID: 8300000, guid: bc8604eb7a833d1f7a6a13f01db7317e, type: 3}
+    - {fileID: 8300000, guid: 15e7191c9374df127a88ec48f5bc7759, type: 3}
+    - {fileID: 8300000, guid: 6c2224930a7cb2a03a7c0c37e9ae43f4, type: 3}
+    - {fileID: 8300000, guid: d2f63f65d218fd832a63a3dac4fa5c3a, type: 3}
+    - {fileID: 8300000, guid: f7461b94b485a1e53898ea741acd097f, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_low_ammo_2
+    group: n_low_ammo
+    text: We're nearly dry!
+    clips:
+    - {fileID: 8300000, guid: 8c158aa5a3c46d23996d650b1bef7ecc, type: 3}
+    - {fileID: 8300000, guid: 65c4e5fdb0c115416912e24eff3282fc, type: 3}
+    - {fileID: 8300000, guid: ca5a84762287a033fbc52864b6e2a0ea, type: 3}
+    - {fileID: 8300000, guid: e16328e6a04009aac98b366d392d2585, type: 3}
+    - {fileID: 8300000, guid: 0bcc0c533421499b3a4774a8e14c34bf, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_empty_1
+    group: n_empty
+    text: I'm out! No more rounds!
+    clips:
+    - {fileID: 8300000, guid: 26a993d573709c0db8f0d3d5279fffff, type: 3}
+    - {fileID: 8300000, guid: af76c5dd4ff6934569c03bd48233b831, type: 3}
+    - {fileID: 8300000, guid: 9c7651eb7be3262a881a19e1a67af01d, type: 3}
+    - {fileID: 8300000, guid: 84806e4fe7800fe5ebb66e1e42d6d0ee, type: 3}
+    - {fileID: 8300000, guid: 32b499a52793f3277b1d05dcd4469ceb, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_grenade_1
+    group: n_grenade
+    text: Grenade out!
+    clips:
+    - {fileID: 8300000, guid: b59f94933114ff3769b4590c0ea34fd4, type: 3}
+    - {fileID: 8300000, guid: f5a020444dce42f848a6d95812c9366b, type: 3}
+    - {fileID: 8300000, guid: 1a70bf70980dae99eaf4172539ccfe65, type: 3}
+    - {fileID: 8300000, guid: 291e117707536e022ba3c8e63dae5b2a, type: 3}
+    - {fileID: 8300000, guid: d693db4a1de8a8f50a13552736730c76, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_grenade_2
+    group: n_grenade
+    text: Fire in the hole!
+    clips:
+    - {fileID: 8300000, guid: bf7348dec83ed51e29cd09e630bde01e, type: 3}
+    - {fileID: 8300000, guid: f042a3d8c0d924a6db76dda81dfd1170, type: 3}
+    - {fileID: 8300000, guid: 1cd39326cc720418e8b6b0580529b41b, type: 3}
+    - {fileID: 8300000, guid: d80a3245df3cd00d89ad06cc2943d27c, type: 3}
+    - {fileID: 8300000, guid: f4a8dc4b8c94d24dd91eba0746bcdefa, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_calm_1
+    group: n_calm
+    text: Quiet again. Stay sharp.
+    clips:
+    - {fileID: 8300000, guid: d86673a104c59ca9c8506444686c279a, type: 3}
+    - {fileID: 8300000, guid: d24aa6debaa57698bb2f884fef1b668c, type: 3}
+    - {fileID: 8300000, guid: 069975b5bf5c38529baa6044ffa106dc, type: 3}
+    - {fileID: 8300000, guid: ae06a21bf2290f23abaedebc6c6441ca, type: 3}
+    - {fileID: 8300000, guid: 1a55a6b051846fa9c8db3b8ac8205f3b, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_calm_2
+    group: n_calm
+    text: That's the last of them. For now.
+    clips:
+    - {fileID: 8300000, guid: b2ed0d80d28ab28d18ab33ca7ff1a439, type: 3}
+    - {fileID: 8300000, guid: 31f259078a19493cb88bc30733e182d8, type: 3}
+    - {fileID: 8300000, guid: aa60b1a2f02bc8115a38ca06daad6dda, type: 3}
+    - {fileID: 8300000, guid: e9e4bde408ccc08f183521c537c0e325, type: 3}
+    - {fileID: 8300000, guid: e0e8b6ae6b5c5f2c9bd5d97f4e0c76ce, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_dawn_1
+    group: n_dawn
+    text: Sun's coming up. We made it.
+    clips:
+    - {fileID: 8300000, guid: 33aa5ed12630a08909148d9abb64eaa6, type: 3}
+    - {fileID: 8300000, guid: 2355c1458c792633f898f06abb2cb1b6, type: 3}
+    - {fileID: 8300000, guid: be7ba0f5fca626b2da577df2841cfc43, type: 3}
+    - {fileID: 8300000, guid: 4171506c89ba3f85c9375b69da8aa443, type: 3}
+    - {fileID: 8300000, guid: 8983aca520e9e7631af711b27caf3a9f, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_dawn_2
+    group: n_dawn
+    text: Dawn. Never been so glad to see it.
+    clips:
+    - {fileID: 8300000, guid: fedca2a5bd4c3f29491ce49f89bddc1e, type: 3}
+    - {fileID: 8300000, guid: f2fb81dd39fa3eaf1b008702f5013c59, type: 3}
+    - {fileID: 8300000, guid: 5dd907e36ccbc7609bbd292922d8d18d, type: 3}
+    - {fileID: 8300000, guid: 784a91ad73b737f1692c76227f909034, type: 3}
+    - {fileID: 8300000, guid: 39316a2fb4d0ae0308096a0919535367, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_mopup_1
+    group: n_mopup
+    text: Sun's up. Let's finish the rest.
+    clips:
+    - {fileID: 8300000, guid: 9e8faf6593e52fb50957b1fa7afba813, type: 3}
+    - {fileID: 8300000, guid: 91685cdf474f2aec2a79f7e0628d970b, type: 3}
+    - {fileID: 8300000, guid: de05d0ebdd52a7f2e8b0cded8e8ac336, type: 3}
+    - {fileID: 8300000, guid: b231be990f486fd48ba653c97bbe5c19, type: 3}
+    - {fileID: 8300000, guid: b17dab6ce6ed54f98877d9f50a1da271, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_mopup_2
+    group: n_mopup
+    text: No more coming. Clean them out.
+    clips:
+    - {fileID: 8300000, guid: fc43630b667bcf97cb8fd3d0bf90e296, type: 3}
+    - {fileID: 8300000, guid: e757d51657c2588b08c77ba489521743, type: 3}
+    - {fileID: 8300000, guid: a561267b6a998c94aad60777440fd81f, type: 3}
+    - {fileID: 8300000, guid: fe0c670551f1e59aca2cb0e994a1d202, type: 3}
+    - {fileID: 8300000, guid: 15ed8370676cf36be80cca20ae6ba434, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: n_mopup_3
+    group: n_mopup
+    text: Last few. Don't let them get comfortable.
+    clips:
+    - {fileID: 8300000, guid: d58dfb86ba51464f38de87616af500f0, type: 3}
+    - {fileID: 8300000, guid: 5a50ef33e386d53dcbd3d3721cd4e8d9, type: 3}
+    - {fileID: 8300000, guid: 0c15a47a2cc817baa80db020f5eb9a0b, type: 3}
+    - {fileID: 8300000, guid: bdd3895463eb8a269abbd7e3f71abd3c, type: 3}
+    - {fileID: 8300000, guid: c9d7280a529822c198d984da0f5f7c55, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_morning_1
+    group: d_morning
+    text: Morning, marines. Night report's on the board.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: cb602ac0cc49dd90b9ae9f5215c893d3, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_morning_2
+    group: d_morning
+    text: Another night down. Here's how it went.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: caaf2b122a17c24ce80fd6e26daa7cfd, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_first_1
+    group: d_first
+    text: Welcome to Tessaly-9. Ten days until the ship. Spend the wages well.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: eced6b43d0dad3e08807a8b5dffe600f, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_turret_1
+    group: d_turret
+    text: Turret's online at the east gate.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: d2d61052dd62300a8851a56298925e8a, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_turret_2
+    group: d_turret
+    text: North gate turret is up.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: db153a68a7abf2f32881929cf49c1084, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_turret_3
+    group: d_turret
+    text: South gate turret is up.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: b4753b4ddcbdd06968c21671494dc615, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_turret_4
+    group: d_turret
+    text: Turret by the shelter is live.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: df8db2f166bb007ec9ebb19ffdd14eec, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_turret_5
+    group: d_turret
+    text: Yard turret is up and tracking.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: ec8d94f8ac9907d66a12fb94b27cb57a, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_repair_shelter_1
+    group: d_repair_shelter
+    text: Crews are patching the shelter.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 3ea9066bf9ad53cf3bb9c4489e539e28, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_repair_generator_1
+    group: d_repair_generator
+    text: Generator's back up to spec.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 81c461969f1801ec5b7febf8ecd6dcd6, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_generator_down_1
+    group: d_generator_down
+    text: The generator's a wreck. We need it rebuilt before dark.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: d065b321e8e84bb809562376d4cd9665, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_generator_rebuilt_1
+    group: d_generator_rebuilt
+    text: Generator's back online. Keep it standing this time.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 3b36a2e960e45c1bb85a92547d29abd5, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_heal_1
+    group: d_heal
+    text: Medic's done. Everyone's back on their feet.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: d9f14c27d0182719b9fa6799f02c8ce5, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_stims_1
+    group: d_stims
+    text: Fresh coffee and stims. That'll keep your eyes open.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 65f112b689803cd9da09c52630119b64, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_ammo_1
+    group: d_ammo
+    text: More rounds in the locker.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 54d796aacc677b7aba1051e77f2eaf19, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_weapon_1
+    group: d_weapon
+    text: Shotgun's in the armory.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: a2ded880aa38f3d37b0192da761f8a04, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_weapon_2
+    group: d_weapon
+    text: Machine gun's in the armory.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 5e0ab27297558c6efbd41830167a5a40, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_weapon_3
+    group: d_weapon
+    text: Flamethrower's in the armory. Careful with it.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 89303fe72a2f43adea0b1d3da5b966af, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_upgrade_1
+    group: d_upgrade
+    text: Upgrade fitted.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 6a4f516676f824f88b9344f34e3cf564, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_upgrade_2
+    group: d_upgrade
+    text: The armory's done with it. Should hit harder now.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: d4fb62f8970248418a2531a0de0fbe2b, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_hire_1
+    group: d_hire
+    text: Private Nakamura, reporting for duty.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 5cec643e0f8768a2094ea87c9f0cec07, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_hire_2
+    group: d_hire
+    text: Private Brandt, reporting for duty.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 233c34e8c2befe033b5479af71770b45, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_hire_3
+    group: d_hire
+    text: Private Achebe, reporting.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 35a28e9bc0bcf6c21bb0890831ed4d3b, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_hire_4
+    group: d_hire
+    text: Private Kowal, ready when you are.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 0e47a74c8c1538b86912f7bc1aff0ac1, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_hire_5
+    group: d_hire
+    text: Private Silva, reporting for duty.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 880c69b4d5553f9119214795a6b754c4, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_hire_6
+    group: d_hire
+    text: Private Doyle. Where do you want me?
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: daed5e13ef3569b78883324f757794cf, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_post_1
+    group: d_post
+    text: Moving to the east gate.
+    clips:
+    - {fileID: 8300000, guid: 49e34765ea506a9999b9ae0ae2bb5519, type: 3}
+    - {fileID: 8300000, guid: 1fefe8e0378f2382cbde1af3e698ac0f, type: 3}
+    - {fileID: 8300000, guid: 01dbb9ba8d0f3e81c990d9c9b4ebcbaa, type: 3}
+    - {fileID: 8300000, guid: 5752502aaab40849881da8503b0e7293, type: 3}
+    - {fileID: 8300000, guid: 0b5699b1736bdaac78125d6f4f93f019, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_post_2
+    group: d_post
+    text: Taking the north gate.
+    clips:
+    - {fileID: 8300000, guid: e07b2266115400fcbb932cb36a972770, type: 3}
+    - {fileID: 8300000, guid: 0f89ac98ad814863bbdda7603a5af52a, type: 3}
+    - {fileID: 8300000, guid: 135e9bcde4babdbd08c8a7fa2813b70e, type: 3}
+    - {fileID: 8300000, guid: f644282be8499c42e83089776b75cb17, type: 3}
+    - {fileID: 8300000, guid: 08a7b61449060d6e09eb459b7d0fc715, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_post_3
+    group: d_post
+    text: I've got the south gate.
+    clips:
+    - {fileID: 8300000, guid: 1842b947ecfce79bbb23f539fb6d4770, type: 3}
+    - {fileID: 8300000, guid: 004af8f73e12bd966acbe99bb0463b6e, type: 3}
+    - {fileID: 8300000, guid: 1d0d8f3fb349f75f89a181e88bdd6d7b, type: 3}
+    - {fileID: 8300000, guid: 2d4cdb1df8758b9b587bb8e05c0591d9, type: 3}
+    - {fileID: 8300000, guid: 20f39db4d22286e2e89b4d23b8d08948, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_loadout_1
+    group: d_loadout
+    text: Good choice.
+    clips:
+    - {fileID: 8300000, guid: bcded928fef6a4b848a6ac5c89450f4c, type: 3}
+    - {fileID: 8300000, guid: d48af6c1088e3b168927bbf3e7289c1f, type: 3}
+    - {fileID: 8300000, guid: 9737e14e0228a74558b79481b37d7a56, type: 3}
+    - {fileID: 8300000, guid: cf5466aa1cfe925e5b7dd8f85d92dee2, type: 3}
+    - {fileID: 8300000, guid: dddbcf39ebefa6f588cc775daae250f4, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_loadout_2
+    group: d_loadout
+    text: I'll take it.
+    clips:
+    - {fileID: 8300000, guid: 87a0e69adad33817397eb87eeab3991a, type: 3}
+    - {fileID: 8300000, guid: ac1758092bc7c8e698ce74a8d0550273, type: 3}
+    - {fileID: 8300000, guid: d45e53279a20ed2f4aedc11a3bbd95af, type: 3}
+    - {fileID: 8300000, guid: 150cc36b0b661cc12aa201df41714fab, type: 3}
+    - {fileID: 8300000, guid: 2c061693e56f6f134ab6a8a516e6c9c3, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_loadout_3
+    group: d_loadout
+    text: That works.
+    clips:
+    - {fileID: 8300000, guid: f28dd7878dceb701bb02278a01a3e50c, type: 3}
+    - {fileID: 8300000, guid: 209709c8ecde4f18d9c746431afc9d10, type: 3}
+    - {fileID: 8300000, guid: 8365b972823d2552890ccf2677b0c465, type: 3}
+    - {fileID: 8300000, guid: 3567a9ae659797df1ab12418aa0f41b9, type: 3}
+    - {fileID: 8300000, guid: 04e79ce01cd3b088fa2b7d1825b27ee5, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_broke_1
+    group: d_broke
+    text: We can't afford that yet.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 8d62890711f358c63b57d4ab755d6ecf, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_broke_2
+    group: d_broke
+    text: Not enough in the budget.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 5f289fd4ce141c80aad40f9dea776731, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_rest_1
+    group: d_rest
+    text: Get some sleep. The turrets have the night.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 5d01ce03575df526e8b4e228f5063a94, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_exhausted_1
+    group: d_exhausted
+    text: They're dead on their feet. They need a night off.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: f11b912919c45d09cbed31bc7fb087b6, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_start_1
+    group: d_start
+    text: Night shift, gear up.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 60bb9991d3131f586b863757f5f50872, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: d_start_2
+    group: d_start
+    text: Gates close at dark. Move out.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 2219513f4ae216ff6abddb1196402e43, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: o_post_1
+    group: o_post
+    text: Back to my post.
+    clips:
+    - {fileID: 8300000, guid: 1f01402b2b3c82fbca1a8514db5263d5, type: 3}
+    - {fileID: 8300000, guid: bfe41d7affbca2e838ec35f617c6bdb2, type: 3}
+    - {fileID: 8300000, guid: 191fc20b66c3c46ba8963ff406a99f19, type: 3}
+    - {fileID: 8300000, guid: cbe59649e9a73986e80e302395f307f6, type: 3}
+    - {fileID: 8300000, guid: 49aef9e107639c5548aa6fd59d63fc04, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: o_post_2
+    group: o_post
+    text: Returning to the gate.
+    clips:
+    - {fileID: 8300000, guid: 275372fc77a4be6378cde32b07c19ce5, type: 3}
+    - {fileID: 8300000, guid: 7695056016f1dfedba5fb2f2b9ca36fd, type: 3}
+    - {fileID: 8300000, guid: 7b15e864c0af6f1918e6d9548c6dae81, type: 3}
+    - {fileID: 8300000, guid: 5b01231b78bc68249825aaf62522ec18, type: 3}
+    - {fileID: 8300000, guid: e1fb5e1a4e7638dba9a5bc55487db8c6, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: o_shelter_1
+    group: o_shelter
+    text: Moving to the shelter.
+    clips:
+    - {fileID: 8300000, guid: 3619818242df5f582ba939fec4304dbb, type: 3}
+    - {fileID: 8300000, guid: 8ffe60524f1affe888e425fae82a40dd, type: 3}
+    - {fileID: 8300000, guid: b50f83db641f0d99f8d380f8f13ef94d, type: 3}
+    - {fileID: 8300000, guid: cf356c00189b84970badaa9a3b2a30c3, type: 3}
+    - {fileID: 8300000, guid: c9f11e693760c048583bf793343412b0, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: o_shelter_2
+    group: o_shelter
+    text: On my way to the shelter.
+    clips:
+    - {fileID: 8300000, guid: cde0ba750d5cd9d7b948aae01682f751, type: 3}
+    - {fileID: 8300000, guid: 9ffef6fc1e70cecbabc33f1881eeb197, type: 3}
+    - {fileID: 8300000, guid: ffb6f5ea3b5eb10bab0533e78f3cf955, type: 3}
+    - {fileID: 8300000, guid: c7f486e018b70d231bc545dc299636ce, type: 3}
+    - {fileID: 8300000, guid: 440a2a59d1319717ca36855bf551264b, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: o_generator_1
+    group: o_generator
+    text: On the generator.
+    clips:
+    - {fileID: 8300000, guid: 7e814ee3f93bd59d997d1be09114cff5, type: 3}
+    - {fileID: 8300000, guid: 204e3f42bdb3cd2f2b889f38c521b303, type: 3}
+    - {fileID: 8300000, guid: c74342b25692676b99877c73ebf659b4, type: 3}
+    - {fileID: 8300000, guid: e44dfa748cf49e67494fc07b11137678, type: 3}
+    - {fileID: 8300000, guid: fdda503f759f1b9d59bfac59e088ea8a, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: o_generator_2
+    group: o_generator
+    text: Heading for the generator.
+    clips:
+    - {fileID: 8300000, guid: 12941c14dcbc4357da1dfb5fa02b6f84, type: 3}
+    - {fileID: 8300000, guid: da3335b8ff3c2489d9075b7d58134ff3, type: 3}
+    - {fileID: 8300000, guid: 4653811432102264e8cbb2a4a62c32aa, type: 3}
+    - {fileID: 8300000, guid: 718835eba1708f28589e2825d35b3dce, type: 3}
+    - {fileID: 8300000, guid: 193ab16744796302484d0e2ee6ed2de3, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: o_follow_1
+    group: o_follow
+    text: Right behind you.
+    clips:
+    - {fileID: 8300000, guid: 72a5ac000f1139f68be25cb8b3cbee02, type: 3}
+    - {fileID: 8300000, guid: f4e066be57afac9d6bdfb1dd20832f3d, type: 3}
+    - {fileID: 8300000, guid: 5e6dbb9cc3314b51c9decbd0d99a17ba, type: 3}
+    - {fileID: 8300000, guid: cf91daa1c3ced898a8f2953d0e9298f3, type: 3}
+    - {fileID: 8300000, guid: dc8cc30a833a1811da4cf5e7dcd17898, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: o_follow_2
+    group: o_follow
+    text: On your six.
+    clips:
+    - {fileID: 8300000, guid: 361c7a276524c4589ac0e572d1364027, type: 3}
+    - {fileID: 8300000, guid: 5404d38056a0aa68b81ae548aebae26c, type: 3}
+    - {fileID: 8300000, guid: 8ee4a6cbaa782f9058f5cc3e02f37d5c, type: 3}
+    - {fileID: 8300000, guid: 415b99d479c539ba0911ea1bca8ee17c, type: 3}
+    - {fileID: 8300000, guid: 096dbbfcc343f33da9ef3c35a58eb12e, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: o_hold_1
+    group: o_hold
+    text: Holding here.
+    clips:
+    - {fileID: 8300000, guid: 47275330c7bbc80d9be21bbd761ba262, type: 3}
+    - {fileID: 8300000, guid: d83a82d2ce0cbf3a69f74bfdcb502514, type: 3}
+    - {fileID: 8300000, guid: f51701a27264d6c78ae41bb66e1e53fd, type: 3}
+    - {fileID: 8300000, guid: 08b82eec195806c899999e9c447a2e8b, type: 3}
+    - {fileID: 8300000, guid: e05fe75925cd6610e8e64c5e63dfd4d4, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: o_hold_2
+    group: o_hold
+    text: Digging in right here.
+    clips:
+    - {fileID: 8300000, guid: 401c42e87ecd6cb308bf259644ed08a1, type: 3}
+    - {fileID: 8300000, guid: 0d2fe092dbbaf8455b429b82b7bb719f, type: 3}
+    - {fileID: 8300000, guid: 6d9e6067f45cc4060a50f618a3ef521f, type: 3}
+    - {fileID: 8300000, guid: 35586826f98c24aef95a6ef60a7f392c, type: 3}
+    - {fileID: 8300000, guid: 417a9ff25fa6a481ca1ca3ed0133cbcf, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: o_respond_shelter_1
+    group: o_respond_shelter
+    text: Shelter's in trouble, I'm going.
+    clips:
+    - {fileID: 8300000, guid: 965af0f0c7cbdcd308803c9047350250, type: 3}
+    - {fileID: 8300000, guid: 6e990b4d439173afe8c65af39a134a75, type: 3}
+    - {fileID: 8300000, guid: 566d3baec5e439e86b7d89935ce3181f, type: 3}
+    - {fileID: 8300000, guid: 2557e321d4796820bacfd5faf29bca78, type: 3}
+    - {fileID: 8300000, guid: 077e8052d8948eb2d8532fc36296cc5d, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: o_respond_shelter_2
+    group: o_respond_shelter
+    text: They're on the shelter. Moving!
+    clips:
+    - {fileID: 8300000, guid: 45a96777a96e80723bf6c9637e120213, type: 3}
+    - {fileID: 8300000, guid: 21deb870e6aa7354a9d70e156f72fb72, type: 3}
+    - {fileID: 8300000, guid: e6ed5f5822180019393d8de6b9fb7569, type: 3}
+    - {fileID: 8300000, guid: d68d9d6640713d051950f201a73a8a2f, type: 3}
+    - {fileID: 8300000, guid: 8872d97b7d4b05edd88a7a3764a7495c, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: o_respond_generator_1
+    group: o_respond_generator
+    text: Generator's under attack, moving!
+    clips:
+    - {fileID: 8300000, guid: e7e33b8ade16764c2814ff08137e3c69, type: 3}
+    - {fileID: 8300000, guid: 17d4c7b58675c4d678378bd1fd30d7fd, type: 3}
+    - {fileID: 8300000, guid: b8f3ddc26868dda0ab80a94a7f6d88ae, type: 3}
+    - {fileID: 8300000, guid: 66d3850a91006f4d49a31f9ea494dd91, type: 3}
+    - {fileID: 8300000, guid: 4488a10e4ef600644b6f41945ef311b7, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: o_respond_generator_2
+    group: o_respond_generator
+    text: They're on the generator. I've got it.
+    clips:
+    - {fileID: 8300000, guid: 95b72b7ab4e05285c95aea227d43ddba, type: 3}
+    - {fileID: 8300000, guid: 48ac3d661262b29688441d7b61ac5808, type: 3}
+    - {fileID: 8300000, guid: a4d8c6f2797d369c99dcccdb97b8f511, type: 3}
+    - {fileID: 8300000, guid: a14ff087ac5cd9c179978dc7f98fcbf8, type: 3}
+    - {fileID: 8300000, guid: b60cd7f4f29f74a058f0804e6fae4161, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: o_respond_mast_1
+    group: o_respond_mast
+    text: Mast's under attack, moving!
+    clips:
+    - {fileID: 8300000, guid: 66aefd20984e43c5b92ccad2f15460fb, type: 3}
+    - {fileID: 8300000, guid: e37f9b61f2774a3db1720b64c0187087, type: 3}
+    - {fileID: 8300000, guid: 1605b74d4f96447c83c23b051c80b0f4, type: 3}
+    - {fileID: 8300000, guid: 0ba07934bfc7446f9a719ef7faf98a02, type: 3}
+    - {fileID: 8300000, guid: cbbe11f18aee4a8bb199946b9385b4ba, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: o_respond_mast_2
+    group: o_respond_mast
+    text: They're on the mast. I've got it.
+    clips:
+    - {fileID: 8300000, guid: 3a1a8c44181740bbbf49bf2de2610553, type: 3}
+    - {fileID: 8300000, guid: 67ce5c34bdcc4288a976c8f431b0882a, type: 3}
+    - {fileID: 8300000, guid: 985d5177b26e4cf3803721c990c738d9, type: 3}
+    - {fileID: 8300000, guid: 0dc8cf347b434c44a813613187aecfd2, type: 3}
+    - {fileID: 8300000, guid: 705a6e8350f14ba48075dfc39e8a6280, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: o_respond_turret_1
+    group: o_respond_turret
+    text: Turret's taking a beating, moving!
+    clips:
+    - {fileID: 8300000, guid: 4d144f77dd518a0a39d2e375818ed40c, type: 3}
+    - {fileID: 8300000, guid: 4f85de6e4853c28a8972b7e2f4249504, type: 3}
+    - {fileID: 8300000, guid: 2f73cc8498e0d6df1a9480a079f645c7, type: 3}
+    - {fileID: 8300000, guid: 5dd2deef2f1792b24b074dfccea6f459, type: 3}
+    - {fileID: 8300000, guid: 140c2293971cef2beb686f989aa2fcce, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: o_respond_turret_2
+    group: o_respond_turret
+    text: They're on the turret. I've got it.
+    clips:
+    - {fileID: 8300000, guid: 42be26518a21485febde67350a2c4dcf, type: 3}
+    - {fileID: 8300000, guid: 8489ffcc64416b50f82b002fa7dd1c87, type: 3}
+    - {fileID: 8300000, guid: 844be055621e280c69dff88878318775, type: 3}
+    - {fileID: 8300000, guid: 51e7b520d493d926ab2b6ae0881a050e, type: 3}
+    - {fileID: 8300000, guid: 9bfd0c3c1bb3177879c9d8abd43728f2, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: o_respond_mate_1
+    group: o_respond_mate
+    text: Hang on, coming to you!
+    clips:
+    - {fileID: 8300000, guid: 64af18f9ba8e6afe6803178b390d84af, type: 3}
+    - {fileID: 8300000, guid: 867baf8787c80d84ea67a157167d16bd, type: 3}
+    - {fileID: 8300000, guid: 5c2521a5f79ea1d808b576656761e8bb, type: 3}
+    - {fileID: 8300000, guid: 65264188b05555a779988f5c7f9e8eda, type: 3}
+    - {fileID: 8300000, guid: 7ce0bc7b09710728cb450a6240942579, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: o_respond_mate_2
+    group: o_respond_mate
+    text: Hold on, I'm coming!
+    clips:
+    - {fileID: 8300000, guid: 6565b8a6c1800b2bc89e673893d760f3, type: 3}
+    - {fileID: 8300000, guid: 29a7d86777b82fab1853bfc10a334f9c, type: 3}
+    - {fileID: 8300000, guid: 8bff2c37ea1b9c92c845e154f37c8ee8, type: 3}
+    - {fileID: 8300000, guid: ec825c68018c8e65ba54f575669b21db, type: 3}
+    - {fileID: 8300000, guid: f10d00878148eca798c39ee593446fb5, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: o_return_1
+    group: o_return
+    text: Clear here. Back to the gate.
+    clips:
+    - {fileID: 8300000, guid: da9b742f94dab129e89af27455790377, type: 3}
+    - {fileID: 8300000, guid: e6db40f7a3c08978eb9b2c5d7a4bc9b0, type: 3}
+    - {fileID: 8300000, guid: 1950a7dbd8a86e829808a0084bc5a8ba, type: 3}
+    - {fileID: 8300000, guid: 2f71a1a528049b2998cd2dafa9306dd4, type: 3}
+    - {fileID: 8300000, guid: b14ab6b9dad46c0c8b07d6e89fd6d48e, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: o_return_2
+    group: o_return
+    text: All quiet. Heading back.
+    clips:
+    - {fileID: 8300000, guid: fc2c578bd614b47f393e41dcbdf4d6e3, type: 3}
+    - {fileID: 8300000, guid: 777992154b8b796119afe56d1b559883, type: 3}
+    - {fileID: 8300000, guid: 9d291b6c06adf1ad2a103ce02339557f, type: 3}
+    - {fileID: 8300000, guid: 55829f7c87ddc1f968e6443f7e9637e0, type: 3}
+    - {fileID: 8300000, guid: 79740ce27ccc99cdc9b809932bb013ab, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: e_evacuation_1
+    group: e_evacuation
+    text: Ship's on the ground. All colonists to the landing pad. You held it, marines.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: d1c4dc97f11141ba79e755858cfcf881, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: e_stay_1
+    group: e_stay
+    text: Company's on the line. The mine stays open, and they'll pay anyone who stays. Your call.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 065c13b00f1b6a005b4d6f3fcc4b1659, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+  - id: s_welcome_1
+    group: s_welcome
+    text: Garrett Shale, company liaison. On behalf of the company, thank you for your service. Keep the colonists safe until the ship comes. Anything else, you bring to me.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: fd8dda82892c45a38101aff0573fdcde, type: 3}
+  - id: i_logs_1
+    group: i_logs
+    text: Every night after midnight, something pulls forty kilowatts off the main line. It isn't the lights and it isn't your turrets.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: f72b2143a7e542bc890d05ebb38c9f2f, type: 3}
+    - {fileID: 0}
+  - id: i_logs_2
+    group: i_logs
+    text: Next time you're on shift, take a meter to the breaker boxes. I want to know where that power goes.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: fb59d4bbe5ee42c9a555ff00fca176b0, type: 3}
+    - {fileID: 0}
+  - id: n_q1_start_1
+    group: n_q1_start
+    text: Meter's in your kit. Check both breaker boxes, northeast and southwest.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 45beb7bc695b4c1abd79558df2bb5f87, type: 3}
+    - {fileID: 0}
+  - id: n_q1_half_1
+    group: n_q1_half
+    text: Same reading as I get. Now the other box.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 6687f8b7e5554dca84a32dfecb97dfc4, type: 3}
+    - {fileID: 0}
+  - id: n_q1_done_1
+    group: n_q1_done
+    text: It's not on either circuit. Something under the mine head is pulling it.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: a92cb07b43c94ab29a42ae388ee357e3, type: 3}
+    - {fileID: 0}
+  - id: s_wiring_1
+    group: s_wiring
+    text: Old survey wiring, I expect. I'll send a report to head office. Please keep your marines at their posts.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: af6d945df20a48859bc2c9a6786b866f, type: 3}
+  - id: i_wiring_1
+    group: i_wiring
+    text: He never asked how much it was drawing.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: a2ae1957dffa4a999acc7ba0a7e4396d, type: 3}
+    - {fileID: 0}
+  - id: n_q2_start_1
+    group: n_q2_start
+    text: My cutter's in the south warehouse. Bring it to the generator, please. I'm not walking out there in the dark.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 55d895bf108948beb0785b1e14217bc4, type: 3}
+    - {fileID: 0}
+  - id: n_q2_done_1
+    group: n_q2_done
+    text: Got it. Thank you. Now we wait for him to get greedy.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: a54cf8558bd3481485597e3af0d58aa3, type: 3}
+    - {fileID: 0}
+  - id: n_q2_fail_1
+    group: n_q2_fail
+    text: No cutter tonight. We'll try again tomorrow.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: f67655da200349c3b26c5d446c8610b5, type: 3}
+    - {fileID: 0}
+  - id: i_follow_1
+    group: i_follow
+    text: Next time it spikes, it'll take the whole grid down. When it does, leave the breaker. Follow the line and cut it at the source.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 74f9a30d829b4d5384a0bb61a7e99c9a, type: 3}
+    - {fileID: 0}
+  - id: n_q3_start_1
+    group: n_q3_start
+    text: There goes the grid. Don't touch the breaker! Get to the hatch by the mine head.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: f89202a1edf14fecaf97fa67a75e7593, type: 3}
+    - {fileID: 0}
+  - id: n_q3_shale_1
+    group: n_q3_shale
+    text: Marines, this is Shale. The breaker is at the generator. Please reset it and return to your posts.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 7c3397eef6c0442a9af416f472308ae2, type: 3}
+  - id: n_q3_done_1
+    group: n_q3_done
+    text: Feed's cut. Lights are coming back. What is that down there?
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: e9b2777e9e3a4800923f3493d87fa7ba, type: 3}
+    - {fileID: 0}
+  - id: n_q3_fail_1
+    group: n_q3_fail
+    text: Power's back on its own. We missed it.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: b0e6f8ca3813451c9dca3538f955c1a6, type: 3}
+    - {fileID: 0}
+  - id: i_store_1
+    group: i_store
+    text: These came out of the shaft. He's been catching them. Keeping them cold for someone.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 2638c78f331c408bab8e72f25e049760, type: 3}
+    - {fileID: 0}
+  - id: s_offer_1
+    group: s_offer
+    text: I hear you've been under the mine head. That store is company property, and none of your concern.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 94dfd8304f42439c8a9c4e1cae84ab78, type: 3}
+  - id: s_offer_2
+    group: s_offer
+    text: There's a bonus for marines who know what isn't their concern. Three hundred, today. Think it over.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: d1e6b484879d45aa9fb7b6388715f707, type: 3}
+  - id: s_refused_1
+    group: s_refused
+    text: Your decision. It'll be in my report.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: d1e53df50ceb4731bede36ca97e2e9db, type: 3}
+  - id: s_taken_1
+    group: s_taken
+    text: Sensible. The company remembers its friends.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: eb85e5333ba5407bbddb4b42479bdf2e, type: 3}
+  - id: n_q4_start_1
+    group: n_q4_start
+    text: The store's logs are on a data core by the hatch. Get it to the comms building.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: ac10a7d8339b471bb71f18e1e5e26166, type: 3}
+    - {fileID: 0}
+  - id: n_q4_done_1
+    group: n_q4_done
+    text: It's all on the core. I'm copying it now.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 64daf986eeb64cc0ab7c7f35819ab7a4, type: 3}
+    - {fileID: 0}
+  - id: n_q4_fail_1
+    group: n_q4_fail
+    text: The core's still out there. We'll try tomorrow night.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: b7bb8a3f59d04cf0bfac200b4f214772, type: 3}
+    - {fileID: 0}
+  - id: i_manifest_1
+    group: i_manifest
+    text: Shipping dates. Specimen counts. A buyer. They knew what was in that ridge before we ever drilled it.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: eb52a2d134ea438892dd0c9e0b57a50b, type: 3}
+    - {fileID: 0}
+  - id: i_manifest_2
+    group: i_manifest
+    text: The ship's in range on the last night. I'll send all of it then. Keep that mast standing.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: cd1d99701eb148a496b5954813f36ae2, type: 3}
+    - {fileID: 0}
+  - id: n_q5_start_1
+    group: n_q5_start
+    text: Ship's in range. I'm sending everything. It'll take all night on this link, so keep the mast standing.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 0635e95067e04f2e864605cf40af1904, type: 3}
+    - {fileID: 0}
+  - id: n_q5_half_1
+    group: n_q5_half
+    text: Halfway there. Keep them off the mast.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 6ec85a68bff24e25a11083e6bfd1a98d, type: 3}
+    - {fileID: 0}
+  - id: n_q5_hit_1
+    group: n_q5_hit
+    text: They're on the mast! I'm losing signal!
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 9b55a9f9f21744be8e22c12d511701b8, type: 3}
+    - {fileID: 0}
+  - id: n_q5_done_1
+    group: n_q5_done
+    text: Sent. All of it. Let them try to bury that.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 352347744f4947a6be7daf77375b0d0e, type: 3}
+    - {fileID: 0}
+  - id: n_q5_fail_1
+    group: n_q5_fail
+    text: Mast's down. We lost the link.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: a650270c669a4eb5b848151dbe38866d, type: 3}
+    - {fileID: 0}
+  - id: i_lost_1
+    group: i_lost
+    text: That's it, then. Whatever's down there, he'll ship it out with us.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 7031160d0e824f54a29beb06cf9692ea, type: 3}
+    - {fileID: 0}
+  - id: i_lost_late_1
+    group: i_lost_late
+    text: He's welded it shut. Everything we found is under a ton of steel now.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: c4249b3d3f484689a1a1b7b1d6793f22, type: 3}
+    - {fileID: 0}
+  - id: i_end_full_1
+    group: i_end_full
+    text: We're going home. All of us. And he's going to answer for it.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 2dd3205f42494465bb7d7113765b99dd, type: 3}
+    - {fileID: 0}
+  - id: s_end_lesser_1
+    group: s_end_lesser
+    text: Handle that one gently.
+    clips:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 8300000, guid: 699ba70b3cde42bd9e0c76e9ed1be431, type: 3}
+  speakers:
+  - surname: Okafor
+    voice: 0
+  - surname: Lindqvist
+    voice: 1
+  - surname: Moreno
+    voice: 2
+  - surname: Nakamura
+    voice: 4
+  - surname: Achebe
+    voice: 3
+  - surname: Silva
+    voice: 3
+  - surname: Brandt
+    voice: 4
+  - surname: Kowal
+    voice: 4
+  - surname: Doyle
+    voice: 3
+  - surname: "Ili\u0107"
+    voice: 6
+  - surname: Shale
+    voice: 7
+  volume: 0.9

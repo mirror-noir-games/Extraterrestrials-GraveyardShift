@@ -1,0 +1,446 @@
+{
+  "_note": "Character sprites generated with PixelLab (Tools/Art/generate_sprites.py). The game is true top-down (seen straight from above) and rotates sprites, so each faces east. Text alone gives a 3/4 RPG angle, so each sprite starts from a top-down silhouette (init: a placeholder, scaled to fill the canvas, recoloured where noted) at a low strength. At most 2 versions each: one seed and one init strength per version. Round 1 (text only) is kept in Art/PixelLab/round1/.",
+  "defaults": {
+    "view": "high top-down",
+    "direction": "east",
+    "outline": "single color black outline",
+    "shading": "medium shading",
+    "detail": "medium detail",
+    "no_background": true
+  },
+  "sprites": [
+    {
+      "id": "marine",
+      "size": 32,
+      "seeds": [
+        7101,
+        7102
+      ],
+      "prompt": "high top-down view of a space marine seen from directly above: round olive-green combat helmet in the middle, broad armored shoulder plates to both sides, a backpack behind, both arms forward holding an assault rifle pointing right, gritty sci-fi, 16-bit pixel art",
+      "init": "Tools/Art/init/marine.png",
+      "init_scale": 1.0,
+      "init_strength": [
+        110,
+        140
+      ]
+    },
+    {
+      "id": "runner",
+      "size": 32,
+      "seeds": [
+        6201,
+        6202
+      ],
+      "prompt": "high top-down view of a small fast alien predator seen from above: lean six-legged insect body with thin legs splayed to the sides, short flat wedge-shaped head pointing right, pale grey-blue chitin plates, two small glowing orange eyes",
+      "init": "Assets/Art/Placeholder/Characters/runner.png",
+      "init_scale": 1.75,
+      "init_strength": [
+        100,
+        125
+      ]
+    },
+    {
+      "id": "crawler",
+      "size": 32,
+      "seeds": [
+        2301,
+        2302
+      ],
+      "prompt": "seen from directly overhead, orthographic top view of a low flat alien crawler like a giant tick: oval segmented dark green carapace, many short legs along both sides, head pointing right with small glowing yellow eyes",
+      "init": "Assets/Art/Placeholder/Characters/crawler.png",
+      "init_scale": 2.0,
+      "init_strength": [
+        110,
+        150
+      ]
+    },
+    {
+      "id": "brute",
+      "size": 48,
+      "seeds": [
+        6401,
+        6402
+      ],
+      "prompt": "high top-down view of a huge hulking alien beast seen from above: a hunched back covered in thick overlapping armor plates like a beetle, massive shoulders, two thick clawed arms reaching forward to the right, dark red-brown hide, small glowing yellow eyes at the front",
+      "init": "Assets/Art/Placeholder/Characters/brute.png",
+      "init_scale": 1.75,
+      "init_strength": [
+        100,
+        125
+      ]
+    },
+    {
+      "id": "turret_head",
+      "size": 32,
+      "seeds": [
+        2501,
+        2502
+      ],
+      "prompt": "seen from directly overhead, orthographic top view of an automated sentry gun turret head: round armored grey metal housing with two gun barrels pointing right, small red sensor light",
+      "init": "Assets/Art/Placeholder/Characters/turret_head.png",
+      "init_scale": 1.6,
+      "init_strength": [
+        110,
+        150
+      ]
+    },
+    {
+      "id": "turret_base",
+      "size": 32,
+      "seeds": [
+        1601,
+        1602
+      ],
+      "prompt": "top-down view from directly above of a square heavy metal turret mount plate bolted to the ground, hazard yellow corner markings, empty center"
+    },
+    {
+      "id": "generator",
+      "size": 48,
+      "seeds": [
+        5101,
+        5102
+      ],
+      "init": "Tools/Art/init/generator.png",
+      "init_strength": [
+        110,
+        150
+      ],
+      "prompt": "seen from directly overhead, orthographic top view of a small rectangular industrial generator building: flat metal roof with a big round cooling fan, exhaust pipes, cables running out to the side, a hazard-striped panel",
+      "w": 48,
+      "h": 32,
+      "init_scale": 1.0
+    },
+    {
+      "id": "shelter",
+      "size": 64,
+      "seeds": [
+        6501,
+        6502
+      ],
+      "prompt": "high top-down view of a fortified colonist shelter building seen from above: a rectangular reinforced bunker with a flat grey concrete roof and raised edges, a large red cross painted in the middle of the roof, two round ventilation fans, a roof hatch, a radio antenna, a heavy steel door on the south side with sandbags and warning stripes in front of it, gritty sci-fi colony",
+      "w": 64,
+      "h": 48
+    },
+    {
+      "id": "turret_wreck",
+      "size": 32,
+      "seeds": [
+        3301,
+        3302
+      ],
+      "init": "Assets/Art/Placeholder/Characters/turret_wreck.png",
+      "init_scale": 1.8,
+      "init_strength": [
+        110,
+        150
+      ],
+      "prompt": "seen from directly overhead, orthographic top view of a destroyed sentry turret mount: scorched broken square metal plate, a bent gun barrel, scattered debris and soot"
+    },
+    {
+      "id": "flame",
+      "size": 32,
+      "seeds": [
+        3401,
+        3402
+      ],
+      "init": "Assets/Art/Placeholder/Effects/flame.png",
+      "init_scale": 3.0,
+      "init_strength": [
+        110,
+        150
+      ],
+      "prompt": "seen from directly overhead, orthographic top view of a single burst of fire: bright orange and yellow flame puff with a hot white core and flickering edges"
+    },
+    {
+      "id": "muzzle_flash",
+      "size": 32,
+      "seeds": [
+        3501,
+        3502
+      ],
+      "init": "Assets/Art/Placeholder/Effects/muzzle_flash.png",
+      "init_scale": 3.0,
+      "init_strength": [
+        110,
+        150
+      ],
+      "prompt": "seen from directly overhead, orthographic top view of a gun muzzle flash pointing right: bright yellow and white star-shaped burst of light"
+    },
+    {
+      "id": "explosion",
+      "size": 48,
+      "seeds": [
+        5301,
+        5302
+      ],
+      "prompt": "pixel art explosion seen from directly above: chaotic irregular burst of fire and smoke, bright yellow-white core, orange and red flames licking outward, dark grey smoke puffs, sparks and debris flying out"
+    },
+    {
+      "id": "splat",
+      "size": 32,
+      "max_versions": 4,
+      "seeds": [
+        3701,
+        3702,
+        3703,
+        3704
+      ],
+      "init": "Assets/Art/Placeholder/Effects/splat.png",
+      "init_scale": 1.8,
+      "init_strength": [
+        110,
+        130,
+        150,
+        170
+      ],
+      "prompt": "seen from directly overhead, orthographic top view of a splatter of glowing acid-green alien blood on the floor: irregular puddle with droplets and streaks"
+    },
+    {
+      "id": "ui_panel",
+      "size": 48,
+      "seeds": [
+        3801,
+        3802
+      ],
+      "view": null,
+      "direction": null,
+      "prompt": "pixel art game UI panel frame, worn sci-fi terminal metal border with rivets and small hazard marks in the corners, dark empty screen inside, flat front view"
+    },
+    {
+      "id": "ui_button",
+      "w": 64,
+      "h": 32,
+      "seeds": [
+        3901,
+        3902
+      ],
+      "view": null,
+      "direction": null,
+      "prompt": "pixel art game UI button, worn sci-fi metal frame, dark green glowing screen face, flat front view, no text"
+    },
+    {
+      "id": "title_art",
+      "w": 384,
+      "h": 216,
+      "seeds": [
+        5601,
+        5602
+      ],
+      "view": "side",
+      "direction": null,
+      "no_background": false,
+      "outline": null,
+      "prompt": "night view of a fenced frontier colony with many buildings on a barren alien planet: corrugated metal barracks, warehouses, a water tower, a generator shed, floodlights on poles, a chain-link fence around it all, dark stormy sky, gritty sci-fi, no text, no characters"
+    },
+    {
+      "id": "icon_rifle",
+      "size": 32,
+      "seeds": [
+        4120,
+        4121
+      ],
+      "view": "side",
+      "direction": null,
+      "prompt": "side view pixel art icon of a gritty sci-fi assault rifle, pointing right, dark outline"
+    },
+    {
+      "id": "icon_shotgun",
+      "size": 32,
+      "seeds": [
+        4122,
+        4123
+      ],
+      "view": "side",
+      "direction": null,
+      "prompt": "side view pixel art icon of a gritty sci-fi pump shotgun, pointing right, dark outline"
+    },
+    {
+      "id": "icon_machinegun",
+      "size": 32,
+      "seeds": [
+        5401,
+        5402
+      ],
+      "view": "side",
+      "direction": null,
+      "prompt": "side view pixel art icon of a big heavy sci-fi machine gun: bulky multi-barrel rotary gatling gun with an ammo belt and a large ammo box, pointing right, dark outline"
+    },
+    {
+      "id": "icon_flamethrower",
+      "size": 32,
+      "seeds": [
+        5501,
+        5502
+      ],
+      "view": "side",
+      "direction": null,
+      "prompt": "side view pixel art icon of a sci-fi flamethrower: long nozzle with a small blue pilot flame at the tip, a round fuel tank under the gun, a hose from the tank to the nozzle, pointing right, dark outline"
+    },
+    {
+      "id": "portrait_1",
+      "size": 32,
+      "seeds": [
+        4302,
+        4303
+      ],
+      "view": "side",
+      "direction": null,
+      "prompt": "pixel art head and shoulders portrait of a tired male trooper with a scar and stubble, olive military armor, helmet visor up, face visible, facing the viewer, gritty sci-fi"
+    },
+    {
+      "id": "portrait_2",
+      "size": 32,
+      "seeds": [
+        4304,
+        4305
+      ],
+      "view": "side",
+      "direction": null,
+      "prompt": "pixel art head and shoulders portrait of a female trooper with short dark hair, olive military armor, helmet visor up, face visible, facing the viewer, gritty sci-fi"
+    },
+    {
+      "id": "portrait_3",
+      "size": 32,
+      "seeds": [
+        4306,
+        4307
+      ],
+      "view": "side",
+      "direction": null,
+      "prompt": "pixel art head and shoulders portrait of a young trooper with a buzz cut, olive military armor, helmet visor up, face visible, facing the viewer, gritty sci-fi"
+    },
+    {
+      "id": "bld_barracks",
+      "size": 80,
+      "seeds": [
+        8001,
+        8002
+      ],
+      "init": "Tools/Art/init/bld_barracks.png",
+      "init_scale": 1.0,
+      "init_strength": [
+        105,
+        120
+      ],
+      "direction": null,
+      "prompt": "high top-down view, seen from directly above, of a long colony barracks building: flat corrugated metal roof with a row of vents and skylights, air conditioning units, cables, weathered and rusty, gritty sci-fi frontier colony",
+      "w": 80,
+      "h": 48
+    },
+    {
+      "id": "bld_warehouse",
+      "size": 96,
+      "seeds": [
+        8011,
+        8012
+      ],
+      "init": "Tools/Art/init/bld_warehouse.png",
+      "init_scale": 1.0,
+      "init_strength": [
+        105,
+        120
+      ],
+      "direction": null,
+      "prompt": "high top-down view, seen from directly above, of a large colony warehouse: wide ribbed metal roof with skylight strips, a big roof fan, hazard markings at the loading bay edge, crates stacked against one wall, gritty sci-fi",
+      "w": 96,
+      "h": 64
+    },
+    {
+      "id": "bld_workshop",
+      "size": 64,
+      "seeds": [
+        8021,
+        8022
+      ],
+      "init": "Tools/Art/init/bld_workshop.png",
+      "init_scale": 1.0,
+      "init_strength": [
+        105,
+        120
+      ],
+      "direction": null,
+      "prompt": "high top-down view, seen from directly above, of a vehicle workshop and garage: flat metal roof with an exhaust chimney, a big rolling door on one side with oil stains in front, tool lockers, gritty sci-fi",
+      "w": 64,
+      "h": 48
+    },
+    {
+      "id": "bld_comms",
+      "size": 48,
+      "seeds": [
+        8031,
+        8032
+      ],
+      "init": "Tools/Art/init/bld_comms.png",
+      "init_scale": 1.0,
+      "init_strength": [
+        105,
+        120
+      ],
+      "direction": null,
+      "prompt": "high top-down view, seen from directly above, of a communications building: concrete roof with a large satellite dish, antennas, blinking lights and cable runs, gritty sci-fi colony"
+    },
+    {
+      "id": "bld_messhall",
+      "size": 64,
+      "seeds": [
+        8041,
+        8042
+      ],
+      "init": "Tools/Art/init/bld_messhall.png",
+      "init_scale": 1.0,
+      "init_strength": [
+        105,
+        120
+      ],
+      "direction": null,
+      "prompt": "high top-down view, seen from directly above, of an L-shaped colony mess hall building: flat roof with kitchen exhaust vents, a chimney, water tanks and air units, gritty sci-fi"
+    },
+    {
+      "id": "bld_shed",
+      "size": 32,
+      "seeds": [
+        8051,
+        8052
+      ],
+      "init": "Tools/Art/init/bld_shed.png",
+      "init_scale": 1.0,
+      "init_strength": [
+        105,
+        120
+      ],
+      "direction": null,
+      "prompt": "high top-down view, seen from directly above, of a small storage shed: flat metal roof with a vent, a few dents and rust patches, gritty sci-fi"
+    },
+    {
+      "id": "bld_tank",
+      "size": 32,
+      "seeds": [
+        8061,
+        8062
+      ],
+      "init": "Tools/Art/init/bld_tank.png",
+      "init_scale": 1.0,
+      "init_strength": [
+        105,
+        120
+      ],
+      "direction": null,
+      "prompt": "high top-down view, seen from directly above, of a round fuel or water storage tank: circular metal top with a central hatch, ladder, pipes and hazard stripes, gritty sci-fi"
+    },
+    {
+      "id": "lamp_post",
+      "size": 32,
+      "seeds": [
+        8401,
+        8402
+      ],
+      "prompt": "seen from directly overhead, orthographic top view of a street lamp post: round metal base plate with the pole top in the middle, a short metal arm reaching right to a round lamp head with a glowing warm white lens, gritty sci-fi colony, 16-bit pixel art, no ground",
+      "init": "Tools/Art/init/lamp_post.png",
+      "init_scale": 1.0,
+      "init_strength": [
+        105,
+        120
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8f217c1168481d62bc374e96afee02a, type: 3}
+  m_Name: Leaper
+  m_EditorClassIdentifier: Assembly-CSharp::GraveyardShift.Aliens.AlienData
+  maxHealth: 40
+  moveSpeed: 3.8
+  speedVariance: 0.15
+  acceleration: 20
+  damage: 8
+  buildingDamage: 0.333
+  attackRange: 0.3
+  attackCooldown: 0.9
+  aggroRange: 12
+  targetsStructures: 0
+  nearerBuilding: 1
+  provokeDamage: 0
+  provokeWindow: 4
+  provokeRange: 0
+  provokeSeconds: 6
+  routeVariety: 1
+  alleyPreference: 0.3
+  escortKind: {fileID: 0}
+  escortFromNight: 5
+  escortCount: 4
+  escortMaxCount: 8
+  escortGap: 0.35
+  snatcher: 0
+  digs: 0
+  grabSound: {fileID: 0}
+  firstSightingHint: 'New tonight: Hoppers. When one crouches and flashes red, it''s about to jump at you. Dive roll aside.'
+  special: 2
+  specialRange: 6
+  windup: 0.75
+  specialCooldown: 3
+  specialDamage: 28
+  specialSpeed: 16
+  leapHitRadius: 0.7
+  recover: 0.9
+  puddleRadius: 0.9
+  puddleSeconds: 3
+  puddleDamagePerSecond: 12
+  globSprite: {fileID: 0}
+  puddleSprite: {fileID: 0}
+  windupSound: {fileID: 11400000, guid: 8ed513f36ad76f445bb56c672249f387, type: 2}
+  specialSound: {fileID: 11400000, guid: 101fb831360fda89bae696c44bf976a5, type: 2}
+  splashSound: {fileID: 0}
+  attackSound: {fileID: 11400000, guid: 264fd01728602f25f827da2c9ffc5c33, type: 2}
+  deathSound: {fileID: 11400000, guid: 2d863f800689211d5bc6a67ebd1445c2, type: 2}
+  moveSound: {fileID: 11400000, guid: 910aa865a38560e2fb8b6dd711a9777d, type: 2}
+  moveSoundInterval: {x: 2.5, y: 6}
